@@ -1,7 +1,7 @@
 {
   "toolName": "AIT Stock Strength Ranker",
-  "updatedAt": "09-Dec-2026 00:19 IST",
-  "generatedAt": "09-Dec-2026 00:19 IST",
+  "updatedAt": "09-Dec-2026 03:50 IST",
+  "generatedAt": "09-Dec-2026 03:52 IST",
   "universeCount": 217,
   "sourceNote": "Generated from existing Automation In Trade 52-week high-low JSON files. Strength score combines daily move percentile, 52-week high proximity, distance from 52-week low, and index membership. Educational use only.",
   "stocks": [
@@ -26,14 +26,51 @@
       "rank": 1
     },
     {
+      "symbol": "BOSCHLTD",
+      "stockName": "Bosch Ltd.",
+      "cmp": 57100.0,
+      "high52": 57300.0,
+      "low52": 28610.0,
+      "changePct": 1.11,
+      "downFromHighPct": -0.35,
+      "aboveLowPct": 99.58,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY AUTO",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 91.5,
+      "signal": "Strong Momentum",
+      "rank": 2
+    },
+    {
+      "symbol": "ETERNAL",
+      "stockName": "Eternal Ltd.",
+      "cmp": 390.2,
+      "high52": 390.2,
+      "low52": 212.6,
+      "changePct": 2.85,
+      "downFromHighPct": 0.0,
+      "aboveLowPct": 83.54,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50"
+      ],
+      "strengthScore": 91.0,
+      "signal": "Strong Momentum",
+      "rank": 3
+    },
+    {
       "symbol": "DLF",
       "stockName": "DLF Ltd.",
-      "cmp": 798.95,
+      "cmp": 800.35,
       "high52": 816.0,
       "low52": 489.4,
-      "changePct": 1.65,
-      "downFromHighPct": -2.09,
-      "aboveLowPct": 63.25,
+      "changePct": 1.83,
+      "downFromHighPct": -1.92,
+      "aboveLowPct": 63.54,
       "status": "Near 52W High",
       "indices": [
         "NIFTY 100",
@@ -41,150 +78,204 @@
         "NIFTY NEXT 50",
         "NIFTY REALTY"
       ],
-      "strengthScore": 87.4,
-      "signal": "Strong Momentum",
-      "rank": 2
-    },
-    {
-      "symbol": "GAIL",
-      "stockName": "GAIL (India) Ltd.",
-      "cmp": 199.86,
-      "high52": 199.9,
-      "low52": 134.36,
-      "changePct": 1.76,
-      "downFromHighPct": -0.02,
-      "aboveLowPct": 48.75,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 86.0,
-      "signal": "Strong Momentum",
-      "rank": 3
-    },
-    {
-      "symbol": "MAHABANK",
-      "stockName": "Bank of Maharashtra",
-      "cmp": 101.14,
-      "high52": 102.63,
-      "low52": 55.51,
-      "changePct": 2.26,
-      "downFromHighPct": -1.45,
-      "aboveLowPct": 82.2,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 85.6,
+      "strengthScore": 89.8,
       "signal": "Strong Momentum",
       "rank": 4
     },
     {
-      "symbol": "HCLTECH",
-      "stockName": "HCL Technologies Ltd.",
-      "cmp": 1554.0,
-      "high52": 1780.1,
-      "low52": 1030.0,
-      "changePct": 2.78,
-      "downFromHighPct": -12.7,
-      "aboveLowPct": 50.87,
-      "status": "Mid Range",
+      "symbol": "MAHABANK",
+      "stockName": "Bank of Maharashtra",
+      "cmp": 102.89,
+      "high52": 103.29,
+      "low52": 55.51,
+      "changePct": 2.77,
+      "downFromHighPct": -0.39,
+      "aboveLowPct": 85.35,
+      "status": "Near 52W High",
       "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY IT",
-        "S&P BSE SENSEX"
+        "NIFTY PSU BANK"
       ],
-      "strengthScore": 84.6,
+      "strengthScore": 88.5,
       "signal": "Strong Momentum",
       "rank": 5
     },
     {
       "symbol": "SAILIFE",
       "stockName": "Sai Life Sciences Ltd.",
-      "cmp": 2007.7,
-      "high52": 2017.7,
+      "cmp": 2015.0,
+      "high52": 2028.9,
       "low52": 783.85,
-      "changePct": 1.28,
-      "downFromHighPct": -0.5,
-      "aboveLowPct": 156.13,
+      "changePct": 1.65,
+      "downFromHighPct": -0.69,
+      "aboveLowPct": 157.06,
       "status": "Near 52W High",
       "indices": [
         "NIFTY PHARMA"
       ],
-      "strengthScore": 84.1,
+      "strengthScore": 88.4,
       "signal": "Strong Momentum",
       "rank": 6
     },
     {
-      "symbol": "BOSCHLTD",
-      "stockName": "Bosch Ltd.",
-      "cmp": 56650.0,
-      "high52": 57290.0,
-      "low52": 28610.0,
-      "changePct": 0.62,
-      "downFromHighPct": -1.12,
-      "aboveLowPct": 98.01,
-      "status": "Near 52W High",
+      "symbol": "POWERINDIA",
+      "stockName": "Hitachi Energy India Ltd.",
+      "cmp": 31800.0,
+      "high52": 38785.0,
+      "low52": 16111.0,
+      "changePct": 1.76,
+      "downFromHighPct": -18.01,
+      "aboveLowPct": 97.38,
+      "status": "Corrected",
       "indices": [
         "NIFTY 100",
-        "NIFTY AUTO",
+        "NIFTY ENERGY",
         "NIFTY NEXT 50"
       ],
-      "strengthScore": 82.9,
+      "strengthScore": 87.7,
       "signal": "Strong Momentum",
       "rank": 7
     },
     {
-      "symbol": "BHARATFORG",
-      "stockName": "Bharat Forge Ltd.",
-      "cmp": 1966.0,
-      "high52": 2295.0,
-      "low52": 1347.5,
-      "changePct": 6.73,
-      "downFromHighPct": -14.34,
-      "aboveLowPct": 45.9,
-      "status": "Mid Range",
+      "symbol": "PNB",
+      "stockName": "Punjab National Bank",
+      "cmp": 152.59,
+      "high52": 156.49,
+      "low52": 98.5,
+      "changePct": 1.66,
+      "downFromHighPct": -2.49,
+      "aboveLowPct": 54.91,
+      "status": "Near 52W High",
       "indices": [
-        "NIFTY AUTO",
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
+        "NIFTY 100",
+        "NIFTY BANK",
+        "NIFTY NEXT 50",
+        "NIFTY PSU BANK"
       ],
-      "strengthScore": 82.5,
+      "strengthScore": 87.3,
       "signal": "Strong Momentum",
       "rank": 8
     },
     {
-      "symbol": "INDIGO",
-      "stockName": "InterGlobe Aviation Ltd.",
-      "cmp": 5669.5,
-      "high52": 5765.0,
-      "low52": 3895.2,
-      "changePct": 1.6,
-      "downFromHighPct": -1.66,
-      "aboveLowPct": 45.55,
+      "symbol": "INDHOTEL",
+      "stockName": "Indian Hotels Co. Ltd.",
+      "cmp": 927.5,
+      "high52": 927.5,
+      "low52": 565.0,
+      "changePct": 2.54,
+      "downFromHighPct": 0.0,
+      "aboveLowPct": 64.16,
       "status": "Near 52W High",
       "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY INFRA"
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 81.5,
+      "strengthScore": 87.1,
       "signal": "Strong Momentum",
       "rank": 9
     },
     {
+      "symbol": "ICICIBANK",
+      "stockName": "ICICI Bank Ltd.",
+      "cmp": 1675.7,
+      "high52": 1685.1,
+      "low52": 1187.6,
+      "changePct": 1.42,
+      "downFromHighPct": -0.56,
+      "aboveLowPct": 41.1,
+      "status": "Near 52W High",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY BANK",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY PVT BANK"
+      ],
+      "strengthScore": 84.5,
+      "signal": "Strong Momentum",
+      "rank": 10
+    },
+    {
+      "symbol": "BSE",
+      "stockName": "BSE Ltd.",
+      "cmp": 4090.0,
+      "high52": 4446.8,
+      "low52": 2530.0,
+      "changePct": 1.04,
+      "downFromHighPct": -8.02,
+      "aboveLowPct": 61.66,
+      "status": "Mid Range",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "strengthScore": 84.4,
+      "signal": "Strong Momentum",
+      "rank": 11
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "stockName": "TD Power Systems Ltd.",
+      "cmp": 702.1,
+      "high52": 856.1,
+      "low52": 301.2,
+      "changePct": 2.16,
+      "downFromHighPct": -17.99,
+      "aboveLowPct": 133.1,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 84.4,
+      "signal": "Strong Momentum",
+      "rank": 12
+    },
+    {
+      "symbol": "GLAND",
+      "stockName": "Gland Pharma Ltd.",
+      "cmp": 3483.1,
+      "high52": 3533.9,
+      "low52": 1573.6,
+      "changePct": 0.89,
+      "downFromHighPct": -1.44,
+      "aboveLowPct": 121.35,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 84.4,
+      "signal": "Strong Momentum",
+      "rank": 13
+    },
+    {
+      "symbol": "PRESTIGE",
+      "stockName": "Prestige Estates Projects Ltd.",
+      "cmp": 1786.0,
+      "high52": 1891.9,
+      "low52": 1090.0,
+      "changePct": 1.89,
+      "downFromHighPct": -5.6,
+      "aboveLowPct": 63.85,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MIDCAP 50",
+        "NIFTY REALTY"
+      ],
+      "strengthScore": 83.8,
+      "signal": "Strong Momentum",
+      "rank": 14
+    },
+    {
       "symbol": "CHOLAFIN",
       "stockName": "Cholamandalam Investment and Finance Company Ltd.",
-      "cmp": 1752.0,
+      "cmp": 1757.7,
       "high52": 1952.5,
       "low52": 1299.4,
-      "changePct": 2.05,
-      "downFromHighPct": -10.27,
-      "aboveLowPct": 34.83,
+      "changePct": 2.38,
+      "downFromHighPct": -9.98,
+      "aboveLowPct": 35.27,
       "status": "Mid Range",
       "indices": [
         "FINNIFTY",
@@ -192,136 +283,155 @@
         "NIFTY FINANCIAL SERVICES",
         "NIFTY NEXT 50"
       ],
-      "strengthScore": 81.3,
+      "strengthScore": 83.4,
       "signal": "Strong Momentum",
-      "rank": 10
+      "rank": 15
     },
     {
-      "symbol": "RADICO",
-      "stockName": "Radico Khaitan Ltd",
-      "cmp": 4710.0,
-      "high52": 4808.6,
-      "low52": 2500.0,
-      "changePct": 1.25,
-      "downFromHighPct": -2.05,
-      "aboveLowPct": 88.4,
+      "symbol": "INDUSINDBK",
+      "stockName": "IndusInd Bank Ltd.",
+      "cmp": 966.25,
+      "high52": 1077.85,
+      "low52": 750.5,
+      "changePct": 3.07,
+      "downFromHighPct": -10.35,
+      "aboveLowPct": 28.75,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY BANK",
+        "NIFTY MIDCAP 50",
+        "NIFTY PVT BANK",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 82.8,
+      "signal": "Strong Momentum",
+      "rank": 16
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "stockName": "Phoenix Mills Ltd.",
+      "cmp": 2284.2,
+      "high52": 2564.7,
+      "low52": 1465.6,
+      "changePct": 3.83,
+      "downFromHighPct": -10.94,
+      "aboveLowPct": 55.85,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MIDCAP 50",
+        "NIFTY REALTY"
+      ],
+      "strengthScore": 82.8,
+      "signal": "Strong Momentum",
+      "rank": 17
+    },
+    {
+      "symbol": "INDIGO",
+      "stockName": "InterGlobe Aviation Ltd.",
+      "cmp": 5659.5,
+      "high52": 5765.0,
+      "low52": 3895.2,
+      "changePct": 1.42,
+      "downFromHighPct": -1.83,
+      "aboveLowPct": 45.29,
       "status": "Near 52W High",
       "indices": [
-        "NIFTY FMCG"
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY INFRA"
       ],
-      "strengthScore": 81.3,
+      "strengthScore": 82.3,
       "signal": "Strong Momentum",
-      "rank": 11
+      "rank": 18
     },
     {
-      "symbol": "POWERINDIA",
-      "stockName": "Hitachi Energy India Ltd.",
-      "cmp": 31605.0,
-      "high52": 38785.0,
-      "low52": 16111.0,
-      "changePct": 1.14,
-      "downFromHighPct": -18.51,
-      "aboveLowPct": 96.17,
-      "status": "Corrected",
+      "symbol": "WOCKPHARMA",
+      "stockName": "Wockhardt Ltd.",
+      "cmp": 2418.1,
+      "high52": 2596.0,
+      "low52": 1086.7,
+      "changePct": 0.83,
+      "downFromHighPct": -6.85,
+      "aboveLowPct": 122.52,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 81.9,
+      "signal": "Strong Momentum",
+      "rank": 19
+    },
+    {
+      "symbol": "PETRONET",
+      "stockName": "Petronet LNG Ltd.",
+      "cmp": 344.85,
+      "high52": 345.0,
+      "low52": 235.35,
+      "changePct": 2.36,
+      "downFromHighPct": -0.04,
+      "aboveLowPct": 46.53,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 81.1,
+      "signal": "Strong Momentum",
+      "rank": 20
+    },
+    {
+      "symbol": "AEGISLOG",
+      "stockName": "Aegis Logistics Ltd.",
+      "cmp": 1419.5,
+      "high52": 1528.7,
+      "low52": 576.1,
+      "changePct": 0.77,
+      "downFromHighPct": -7.14,
+      "aboveLowPct": 146.4,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 80.9,
+      "signal": "Strong Momentum",
+      "rank": 21
+    },
+    {
+      "symbol": "ABB",
+      "stockName": "ABB India Ltd.",
+      "cmp": 7493.0,
+      "high52": 7924.5,
+      "low52": 4637.5,
+      "changePct": 0.78,
+      "downFromHighPct": -5.45,
+      "aboveLowPct": 61.57,
+      "status": "Mid Range",
       "indices": [
         "NIFTY 100",
         "NIFTY ENERGY",
         "NIFTY NEXT 50"
       ],
-      "strengthScore": 81.0,
+      "strengthScore": 79.9,
       "signal": "Strong Momentum",
-      "rank": 12
+      "rank": 22
     },
     {
-      "symbol": "PRESTIGE",
-      "stockName": "Prestige Estates Projects Ltd.",
-      "cmp": 1780.6,
-      "high52": 1891.9,
-      "low52": 1090.0,
-      "changePct": 1.59,
-      "downFromHighPct": -5.88,
-      "aboveLowPct": 63.36,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MIDCAP 50",
-        "NIFTY REALTY"
-      ],
-      "strengthScore": 80.6,
-      "signal": "Strong Momentum",
-      "rank": 13
-    },
-    {
-      "symbol": "TITAN",
-      "stockName": "Titan Company Ltd.",
-      "cmp": 4817.0,
-      "high52": 5186.7,
-      "low52": 3751.0,
-      "changePct": 3.18,
-      "downFromHighPct": -7.13,
-      "aboveLowPct": 28.42,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 80.1,
-      "signal": "Strong Momentum",
-      "rank": 14
-    },
-    {
-      "symbol": "PHOENIXLTD",
-      "stockName": "Phoenix Mills Ltd.",
-      "cmp": 2250.0,
-      "high52": 2564.7,
-      "low52": 1465.6,
-      "changePct": 2.27,
-      "downFromHighPct": -12.27,
-      "aboveLowPct": 53.52,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MIDCAP 50",
-        "NIFTY REALTY"
-      ],
-      "strengthScore": 79.5,
-      "signal": "Strong Momentum",
-      "rank": 15
-    },
-    {
-      "symbol": "NYKAA",
-      "stockName": "FSN E-Commerce Ventures Ltd.",
-      "cmp": 368.9,
-      "high52": 371.15,
-      "low52": 232.0,
-      "changePct": 1.63,
-      "downFromHighPct": -0.61,
-      "aboveLowPct": 59.01,
+      "symbol": "ZYDUSLIFE",
+      "stockName": "Zydus Lifesciences Ltd.",
+      "cmp": 1217.0,
+      "high52": 1266.6,
+      "low52": 835.5,
+      "changePct": 1.0,
+      "downFromHighPct": -3.92,
+      "aboveLowPct": 45.66,
       "status": "Near 52W High",
       "indices": [
-        "NIFTY MIDCAP 50"
+        "NIFTY 100",
+        "NIFTY NEXT 50",
+        "NIFTY PHARMA"
       ],
-      "strengthScore": 79.5,
+      "strengthScore": 79.7,
       "signal": "Strong Momentum",
-      "rank": 16
-    },
-    {
-      "symbol": "GVT&D",
-      "stockName": "GE Vernova T&D India Ltd.",
-      "cmp": 4229.0,
-      "high52": 5650.0,
-      "low52": 2523.2,
-      "changePct": 2.03,
-      "downFromHighPct": -25.15,
-      "aboveLowPct": 67.6,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 79.4,
-      "signal": "Strong Momentum",
-      "rank": 17
+      "rank": 23
     },
     {
       "symbol": "POLICYBZR",
@@ -336,891 +446,906 @@
       "indices": [
         "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 79.3,
+      "strengthScore": 79.7,
       "signal": "Strong Momentum",
-      "rank": 18
-    },
-    {
-      "symbol": "JINDALSTEL",
-      "stockName": "Jindal Steel Ltd.",
-      "cmp": 1145.7,
-      "high52": 1306.2,
-      "low52": 977.1,
-      "changePct": 3.22,
-      "downFromHighPct": -12.29,
-      "aboveLowPct": 17.26,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY METAL",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 79.2,
-      "signal": "Strong Momentum",
-      "rank": 19
-    },
-    {
-      "symbol": "MCX",
-      "stockName": "Multi Commodity Exchange of India Ltd.",
-      "cmp": 4100.3,
-      "high52": 4137.7,
-      "low52": 1950.0,
-      "changePct": 0.69,
-      "downFromHighPct": -0.9,
-      "aboveLowPct": 110.27,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 79.0,
-      "signal": "Strong Momentum",
-      "rank": 20
+      "rank": 24
     },
     {
       "symbol": "PPLPHARMA",
       "stockName": "Piramal Pharma Ltd.",
-      "cmp": 256.8,
-      "high52": 257.2,
+      "cmp": 256.65,
+      "high52": 257.5,
       "low52": 132.3,
-      "changePct": 0.67,
-      "downFromHighPct": -0.16,
-      "aboveLowPct": 94.1,
+      "changePct": 0.62,
+      "downFromHighPct": -0.33,
+      "aboveLowPct": 93.99,
       "status": "Near 52W High",
       "indices": [
         "NIFTY PHARMA"
       ],
-      "strengthScore": 78.0,
+      "strengthScore": 79.5,
       "signal": "Strong Momentum",
-      "rank": 21
+      "rank": 25
     },
     {
-      "symbol": "ULTRACEMCO",
-      "stockName": "UltraTech Cement Ltd.",
-      "cmp": 12260.0,
-      "high52": 13110.0,
-      "low52": 10325.0,
-      "changePct": 1.57,
-      "downFromHighPct": -6.48,
-      "aboveLowPct": 18.74,
+      "symbol": "LODHA",
+      "stockName": "Lodha Developers Ltd.",
+      "cmp": 1209.0,
+      "high52": 1344.95,
+      "low52": 650.8,
+      "changePct": 0.92,
+      "downFromHighPct": -10.11,
+      "aboveLowPct": 85.77,
       "status": "Mid Range",
       "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY INFRA",
-        "S&P BSE SENSEX"
+        "NIFTY REALTY"
       ],
-      "strengthScore": 77.0,
-      "signal": "Positive Watchlist",
-      "rank": 22
+      "strengthScore": 79.3,
+      "signal": "Strong Momentum",
+      "rank": 26
+    },
+    {
+      "symbol": "NYKAA",
+      "stockName": "FSN E-Commerce Ventures Ltd.",
+      "cmp": 374.05,
+      "high52": 374.75,
+      "low52": 232.0,
+      "changePct": 0.99,
+      "downFromHighPct": -0.19,
+      "aboveLowPct": 61.23,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 78.6,
+      "signal": "Strong Momentum",
+      "rank": 27
     },
     {
       "symbol": "EICHERMOT",
       "stockName": "Eicher Motors Ltd.",
-      "cmp": 8225.5,
+      "cmp": 8211.5,
       "high52": 8360.0,
       "low52": 6442.0,
-      "changePct": 1.42,
-      "downFromHighPct": -1.61,
-      "aboveLowPct": 27.69,
+      "changePct": 1.25,
+      "downFromHighPct": -1.78,
+      "aboveLowPct": 27.47,
       "status": "Near 52W High",
       "indices": [
         "NIFTY 100",
         "NIFTY 50",
         "NIFTY AUTO"
       ],
-      "strengthScore": 76.9,
-      "signal": "Positive Watchlist",
-      "rank": 23
-    },
-    {
-      "symbol": "GODREJPROP",
-      "stockName": "Godrej Properties Ltd.",
-      "cmp": 1868.0,
-      "high52": 2180.0,
-      "low52": 1434.0,
-      "changePct": 4.3,
-      "downFromHighPct": -14.31,
-      "aboveLowPct": 30.26,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MIDCAP 50",
-        "NIFTY REALTY"
-      ],
-      "strengthScore": 76.7,
-      "signal": "Positive Watchlist",
-      "rank": 24
-    },
-    {
-      "symbol": "ENRIN",
-      "stockName": "Siemens Energy India Ltd.",
-      "cmp": 3328.0,
-      "high52": 3968.0,
-      "low52": 2115.0,
-      "changePct": 1.31,
-      "downFromHighPct": -16.13,
-      "aboveLowPct": 57.35,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY ENERGY",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 76.4,
-      "signal": "Positive Watchlist",
-      "rank": 25
-    },
-    {
-      "symbol": "ABB",
-      "stockName": "ABB India Ltd.",
-      "cmp": 7495.0,
-      "high52": 7924.5,
-      "low52": 4637.5,
-      "changePct": 0.81,
-      "downFromHighPct": -5.42,
-      "aboveLowPct": 61.62,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY ENERGY",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 76.4,
-      "signal": "Positive Watchlist",
-      "rank": 26
-    },
-    {
-      "symbol": "ICICIBANK",
-      "stockName": "ICICI Bank Ltd.",
-      "cmp": 1665.2,
-      "high52": 1685.1,
-      "low52": 1187.6,
-      "changePct": 0.79,
-      "downFromHighPct": -1.18,
-      "aboveLowPct": 40.22,
-      "status": "Near 52W High",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY BANK",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 76.3,
-      "signal": "Positive Watchlist",
-      "rank": 27
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "stockName": "Oberoi Realty Ltd.",
-      "cmp": 1944.0,
-      "high52": 2002.3,
-      "low52": 1391.2,
-      "changePct": 1.78,
-      "downFromHighPct": -2.91,
-      "aboveLowPct": 39.74,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY REALTY"
-      ],
-      "strengthScore": 76.3,
-      "signal": "Positive Watchlist",
+      "strengthScore": 78.4,
+      "signal": "Strong Momentum",
       "rank": 28
-    },
-    {
-      "symbol": "MPSLTD",
-      "stockName": "MPS Ltd.",
-      "cmp": 2159.4,
-      "high52": 2979.0,
-      "low52": 1336.1,
-      "changePct": 8.33,
-      "downFromHighPct": -27.51,
-      "aboveLowPct": 61.62,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY MEDIA"
-      ],
-      "strengthScore": 76.1,
-      "signal": "Positive Watchlist",
-      "rank": 29
-    },
-    {
-      "symbol": "PAYTM",
-      "stockName": "One 97 Communications Ltd.",
-      "cmp": 1751.4,
-      "high52": 1960.0,
-      "low52": 930.6,
-      "changePct": 0.95,
-      "downFromHighPct": -10.64,
-      "aboveLowPct": 88.2,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 75.9,
-      "signal": "Positive Watchlist",
-      "rank": 30
-    },
-    {
-      "symbol": "BAJAJFINSV",
-      "stockName": "Bajaj Finserv Ltd.",
-      "cmp": 1831.0,
-      "high52": 2118.5,
-      "low52": 1597.0,
-      "changePct": 1.77,
-      "downFromHighPct": -13.57,
-      "aboveLowPct": 14.65,
-      "status": "Mid Range",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FINANCIAL SERVICES",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 75.4,
-      "signal": "Positive Watchlist",
-      "rank": 31
-    },
-    {
-      "symbol": "UNOMINDA",
-      "stockName": "UNO Minda Ltd.",
-      "cmp": 1440.0,
-      "high52": 1456.0,
-      "low52": 994.0,
-      "changePct": 1.42,
-      "downFromHighPct": -1.1,
-      "aboveLowPct": 44.87,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY AUTO"
-      ],
-      "strengthScore": 75.2,
-      "signal": "Positive Watchlist",
-      "rank": 32
-    },
-    {
-      "symbol": "SRF",
-      "stockName": "SRF Ltd.",
-      "cmp": 2711.7,
-      "high52": 3143.0,
-      "low52": 2178.3,
-      "changePct": 3.4,
-      "downFromHighPct": -13.72,
-      "aboveLowPct": 24.49,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 75.2,
-      "signal": "Positive Watchlist",
-      "rank": 33
-    },
-    {
-      "symbol": "BRIGADE",
-      "stockName": "Brigade Enterprises Ltd.",
-      "cmp": 626.1,
-      "high52": 735.0,
-      "low52": 450.75,
-      "changePct": 3.43,
-      "downFromHighPct": -14.82,
-      "aboveLowPct": 38.9,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY REALTY"
-      ],
-      "strengthScore": 75.1,
-      "signal": "Positive Watchlist",
-      "rank": 34
-    },
-    {
-      "symbol": "PIDILITIND",
-      "stockName": "Pidilite Industries Ltd.",
-      "cmp": 1575.6,
-      "high52": 1707.5,
-      "low52": 1259.0,
-      "changePct": 1.46,
-      "downFromHighPct": -7.72,
-      "aboveLowPct": 25.15,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 74.9,
-      "signal": "Positive Watchlist",
-      "rank": 35
-    },
-    {
-      "symbol": "HAL",
-      "stockName": "Hindustan Aeronautics Ltd.",
-      "cmp": 5490.0,
-      "high52": 5573.0,
-      "low52": 3479.1,
-      "changePct": 0.83,
-      "downFromHighPct": -1.49,
-      "aboveLowPct": 57.8,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 74.8,
-      "signal": "Positive Watchlist",
-      "rank": 36
-    },
-    {
-      "symbol": "IPCALAB",
-      "stockName": "Ipca Laboratories Ltd.",
-      "cmp": 1842.4,
-      "high52": 2038.0,
-      "low52": 1361.7,
-      "changePct": 2.42,
-      "downFromHighPct": -9.6,
-      "aboveLowPct": 35.3,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 74.8,
-      "signal": "Positive Watchlist",
-      "rank": 37
-    },
-    {
-      "symbol": "SOLARINDS",
-      "stockName": "Solar Industries India Ltd.",
-      "cmp": 20040.0,
-      "high52": 22700.0,
-      "low52": 11646.0,
-      "changePct": 0.88,
-      "downFromHighPct": -11.72,
-      "aboveLowPct": 72.08,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 74.2,
-      "signal": "Positive Watchlist",
-      "rank": 38
-    },
-    {
-      "symbol": "PETRONET",
-      "stockName": "Petronet LNG Ltd.",
-      "cmp": 341.0,
-      "high52": 345.0,
-      "low52": 235.35,
-      "changePct": 1.22,
-      "downFromHighPct": -1.16,
-      "aboveLowPct": 44.89,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 73.6,
-      "signal": "Positive Watchlist",
-      "rank": 39
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "stockName": "Hero MotoCorp Ltd.",
-      "cmp": 5549.0,
-      "high52": 6351.0,
-      "low52": 4671.5,
-      "changePct": 2.47,
-      "downFromHighPct": -12.63,
-      "aboveLowPct": 18.78,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY AUTO",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 73.4,
-      "signal": "Positive Watchlist",
-      "rank": 40
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "stockName": "TD Power Systems Ltd.",
-      "cmp": 687.25,
-      "high52": 856.1,
-      "low52": 301.2,
-      "changePct": 0.73,
-      "downFromHighPct": -19.72,
-      "aboveLowPct": 128.17,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 73.0,
-      "signal": "Positive Watchlist",
-      "rank": 41
-    },
-    {
-      "symbol": "COFORGE",
-      "stockName": "Coforge Ltd.",
-      "cmp": 2256.2,
-      "high52": 2279.7,
-      "low52": 1008.1,
-      "changePct": 0.19,
-      "downFromHighPct": -1.03,
-      "aboveLowPct": 123.81,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY IT"
-      ],
-      "strengthScore": 73.0,
-      "signal": "Positive Watchlist",
-      "rank": 42
-    },
-    {
-      "symbol": "HINDUNILVR",
-      "stockName": "Hindustan Unilever Ltd.",
-      "cmp": 2248.5,
-      "high52": 2479.6,
-      "low52": 1758.2,
-      "changePct": 0.92,
-      "downFromHighPct": -9.32,
-      "aboveLowPct": 27.89,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FMCG",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 72.8,
-      "signal": "Positive Watchlist",
-      "rank": 43
-    },
-    {
-      "symbol": "GRASIM",
-      "stockName": "Grasim Industries Ltd.",
-      "cmp": 3105.2,
-      "high52": 3411.1,
-      "low52": 2502.5,
-      "changePct": 0.98,
-      "downFromHighPct": -8.97,
-      "aboveLowPct": 24.08,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY INFRA"
-      ],
-      "strengthScore": 72.7,
-      "signal": "Positive Watchlist",
-      "rank": 44
-    },
-    {
-      "symbol": "TATACONSUM",
-      "stockName": "Tata Consumer Products Ltd.",
-      "cmp": 1152.0,
-      "high52": 1282.7,
-      "low52": 916.0,
-      "changePct": 1.28,
-      "downFromHighPct": -10.19,
-      "aboveLowPct": 25.76,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FMCG"
-      ],
-      "strengthScore": 72.4,
-      "signal": "Positive Watchlist",
-      "rank": 45
-    },
-    {
-      "symbol": "LLOYDSME",
-      "stockName": "Lloyds Metals And Energy Ltd.",
-      "cmp": 1553.3,
-      "high52": 2125.0,
-      "low52": 1042.9,
-      "changePct": 2.68,
-      "downFromHighPct": -26.9,
-      "aboveLowPct": 48.94,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY METAL"
-      ],
-      "strengthScore": 71.7,
-      "signal": "Positive Watchlist",
-      "rank": 46
-    },
-    {
-      "symbol": "MANKIND",
-      "stockName": "Mankind Pharma Ltd.",
-      "cmp": 2768.9,
-      "high52": 2789.6,
-      "low52": 1909.7,
-      "changePct": 0.69,
-      "downFromHighPct": -0.74,
-      "aboveLowPct": 44.99,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY MIDCAP 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 71.7,
-      "signal": "Positive Watchlist",
-      "rank": 47
-    },
-    {
-      "symbol": "DRREDDY",
-      "stockName": "Dr. Reddy's Laboratories Ltd.",
-      "cmp": 1446.0,
-      "high52": 1452.1,
-      "low52": 1101.0,
-      "changePct": 0.63,
-      "downFromHighPct": -0.42,
-      "aboveLowPct": 31.34,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 71.5,
-      "signal": "Positive Watchlist",
-      "rank": 48
-    },
-    {
-      "symbol": "HINDPETRO",
-      "stockName": "Hindustan Petroleum Corporation Ltd.",
-      "cmp": 387.05,
-      "high52": 508.45,
-      "low52": 316.2,
-      "changePct": 1.45,
-      "downFromHighPct": -23.88,
-      "aboveLowPct": 22.41,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 71.2,
-      "signal": "Positive Watchlist",
-      "rank": 49
-    },
-    {
-      "symbol": "MFSL",
-      "stockName": "Max Financial Services Ltd.",
-      "cmp": 1414.8,
-      "high52": 1892.5,
-      "low52": 1172.6,
-      "changePct": 2.0,
-      "downFromHighPct": -25.24,
-      "aboveLowPct": 20.65,
-      "status": "Corrected",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 70.8,
-      "signal": "Positive Watchlist",
-      "rank": 50
     },
     {
       "symbol": "BHEL",
       "stockName": "Bharat Heavy Electricals Ltd.",
-      "cmp": 434.95,
+      "cmp": 439.45,
       "high52": 464.0,
       "low52": 239.17,
-      "changePct": 0.23,
-      "downFromHighPct": -6.26,
-      "aboveLowPct": 81.86,
+      "changePct": 0.61,
+      "downFromHighPct": -5.29,
+      "aboveLowPct": 83.74,
       "status": "Mid Range",
       "indices": [
         "NIFTY ENERGY",
         "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 70.8,
-      "signal": "Positive Watchlist",
-      "rank": 51
+      "strengthScore": 78.3,
+      "signal": "Strong Momentum",
+      "rank": 29
     },
     {
-      "symbol": "BIOCON",
-      "stockName": "Biocon Ltd.",
-      "cmp": 388.2,
-      "high52": 447.15,
-      "low52": 318.4,
-      "changePct": 2.13,
-      "downFromHighPct": -13.18,
-      "aboveLowPct": 21.92,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 70.6,
-      "signal": "Positive Watchlist",
-      "rank": 52
-    },
-    {
-      "symbol": "MUTHOOTFIN",
-      "stockName": "Muthoot Finance Ltd.",
-      "cmp": 2630.0,
-      "high52": 4149.5,
-      "low52": 2305.0,
-      "changePct": 3.2,
-      "downFromHighPct": -36.62,
-      "aboveLowPct": 14.1,
-      "status": "Deep Correction",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 70.2,
-      "signal": "Positive Watchlist",
-      "rank": 53
-    },
-    {
-      "symbol": "IOC",
-      "stockName": "Indian Oil Corporation Ltd.",
-      "cmp": 146.98,
-      "high52": 188.96,
-      "low52": 124.92,
-      "changePct": 1.37,
-      "downFromHighPct": -22.22,
-      "aboveLowPct": 17.66,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 70.2,
-      "signal": "Positive Watchlist",
-      "rank": 54
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "stockName": "Asian Paints Ltd.",
-      "cmp": 2584.0,
-      "high52": 2974.5,
-      "low52": 2115.0,
-      "changePct": 1.21,
-      "downFromHighPct": -13.13,
-      "aboveLowPct": 22.17,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 70.1,
-      "signal": "Positive Watchlist",
-      "rank": 55
-    },
-    {
-      "symbol": "BPCL",
-      "stockName": "Bharat Petroleum Corporation Ltd.",
-      "cmp": 298.25,
-      "high52": 391.65,
-      "low52": 266.6,
-      "changePct": 1.58,
-      "downFromHighPct": -23.85,
-      "aboveLowPct": 11.87,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 70.0,
-      "signal": "Positive Watchlist",
-      "rank": 56
-    },
-    {
-      "symbol": "POLYCAB",
-      "stockName": "Polycab India Ltd.",
-      "cmp": 7609.0,
-      "high52": 10126.0,
-      "low52": 6663.0,
-      "changePct": 4.1,
-      "downFromHighPct": -24.86,
-      "aboveLowPct": 14.2,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 69.9,
-      "signal": "Positive Watchlist",
-      "rank": 57
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "stockName": "Bajaj Auto Ltd.",
-      "cmp": 10290.0,
-      "high52": 12470.0,
-      "low52": 8624.0,
-      "changePct": 1.38,
-      "downFromHighPct": -17.48,
-      "aboveLowPct": 19.32,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY AUTO"
-      ],
-      "strengthScore": 69.8,
-      "signal": "Positive Watchlist",
-      "rank": 58
-    },
-    {
-      "symbol": "FORTIS",
-      "stockName": "Fortis Healthcare Ltd.",
-      "cmp": 882.55,
-      "high52": 1010.1,
-      "low52": 704.95,
-      "changePct": 1.33,
-      "downFromHighPct": -12.63,
-      "aboveLowPct": 25.19,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 69.7,
-      "signal": "Positive Watchlist",
-      "rank": 59
-    },
-    {
-      "symbol": "PFOCUS",
-      "stockName": "Prime Focus Ltd.",
-      "cmp": 245.65,
-      "high52": 367.0,
-      "low52": 178.6,
-      "changePct": 5.49,
-      "downFromHighPct": -33.07,
-      "aboveLowPct": 37.54,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY MEDIA"
-      ],
-      "strengthScore": 69.5,
-      "signal": "Positive Watchlist",
-      "rank": 60
-    },
-    {
-      "symbol": "TATASTEEL",
-      "stockName": "Tata Steel Ltd.",
-      "cmp": 165.26,
-      "high52": 224.4,
-      "low52": 156.7,
-      "changePct": 1.7,
-      "downFromHighPct": -26.35,
-      "aboveLowPct": 5.46,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY METAL",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 69.1,
-      "signal": "Positive Watchlist",
-      "rank": 61
-    },
-    {
-      "symbol": "VBL",
-      "stockName": "Varun Beverages Ltd.",
-      "cmp": 442.05,
-      "high52": 555.8,
-      "low52": 381.0,
-      "changePct": 1.53,
-      "downFromHighPct": -20.47,
-      "aboveLowPct": 16.02,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY FMCG",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 69.1,
-      "signal": "Positive Watchlist",
-      "rank": 62
-    },
-    {
-      "symbol": "CIPLA",
-      "stockName": "Cipla Ltd.",
-      "cmp": 1496.0,
-      "high52": 1539.7,
-      "low52": 1165.7,
-      "changePct": 0.54,
-      "downFromHighPct": -2.84,
-      "aboveLowPct": 28.33,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 69.0,
-      "signal": "Positive Watchlist",
-      "rank": 63
-    },
-    {
-      "symbol": "SONACOMS",
-      "stockName": "Sona BLW Precision Forgings Ltd.",
-      "cmp": 977.6,
-      "high52": 994.0,
-      "low52": 437.7,
-      "changePct": -0.14,
-      "downFromHighPct": -1.65,
-      "aboveLowPct": 123.35,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY AUTO"
-      ],
-      "strengthScore": 68.9,
-      "signal": "Positive Watchlist",
-      "rank": 64
-    },
-    {
-      "symbol": "ZYDUSLIFE",
-      "stockName": "Zydus Lifesciences Ltd.",
-      "cmp": 1208.8,
-      "high52": 1266.6,
-      "low52": 835.5,
-      "changePct": 0.32,
-      "downFromHighPct": -4.56,
-      "aboveLowPct": 44.68,
+      "symbol": "DIVISLAB",
+      "stockName": "Divi's Laboratories Ltd.",
+      "cmp": 12731.0,
+      "high52": 12990.0,
+      "low52": 5647.5,
+      "changePct": 0.2,
+      "downFromHighPct": -1.99,
+      "aboveLowPct": 125.43,
       "status": "Near 52W High",
       "indices": [
         "NIFTY 100",
         "NIFTY NEXT 50",
         "NIFTY PHARMA"
       ],
-      "strengthScore": 68.6,
+      "strengthScore": 78.2,
+      "signal": "Strong Momentum",
+      "rank": 30
+    },
+    {
+      "symbol": "HAL",
+      "stockName": "Hindustan Aeronautics Ltd.",
+      "cmp": 5487.0,
+      "high52": 5520.0,
+      "low52": 3479.1,
+      "changePct": 0.77,
+      "downFromHighPct": -0.6,
+      "aboveLowPct": 57.71,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 78.0,
+      "signal": "Strong Momentum",
+      "rank": 31
+    },
+    {
+      "symbol": "BANKINDIA",
+      "stockName": "Bank of India",
+      "cmp": 179.0,
+      "high52": 183.47,
+      "low52": 123.64,
+      "changePct": 1.66,
+      "downFromHighPct": -2.44,
+      "aboveLowPct": 44.78,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY PSU BANK"
+      ],
+      "strengthScore": 78.0,
+      "signal": "Strong Momentum",
+      "rank": 32
+    },
+    {
+      "symbol": "TITAN",
+      "stockName": "Titan Company Ltd.",
+      "cmp": 4890.6,
+      "high52": 5186.7,
+      "low52": 3751.0,
+      "changePct": 1.28,
+      "downFromHighPct": -5.71,
+      "aboveLowPct": 30.38,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 77.9,
+      "signal": "Positive Watchlist",
+      "rank": 33
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "stockName": "UltraTech Cement Ltd.",
+      "cmp": 12222.0,
+      "high52": 13110.0,
+      "low52": 10325.0,
+      "changePct": 1.26,
+      "downFromHighPct": -6.77,
+      "aboveLowPct": 18.37,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY INFRA",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 77.7,
+      "signal": "Positive Watchlist",
+      "rank": 34
+    },
+    {
+      "symbol": "PERSISTENT",
+      "stockName": "Persistent Systems Ltd.",
+      "cmp": 6457.0,
+      "high52": 6599.0,
+      "low52": 4244.5,
+      "changePct": 0.87,
+      "downFromHighPct": -2.15,
+      "aboveLowPct": 52.13,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY IT",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 77.7,
+      "signal": "Positive Watchlist",
+      "rank": 35
+    },
+    {
+      "symbol": "GVT&D",
+      "stockName": "GE Vernova T&D India Ltd.",
+      "cmp": 4316.9,
+      "high52": 5650.0,
+      "low52": 2523.2,
+      "changePct": 0.98,
+      "downFromHighPct": -23.59,
+      "aboveLowPct": 71.09,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 77.2,
+      "signal": "Positive Watchlist",
+      "rank": 36
+    },
+    {
+      "symbol": "SUNTV",
+      "stockName": "Sun TV Network Ltd.",
+      "cmp": 648.15,
+      "high52": 713.85,
+      "low52": 447.2,
+      "changePct": 2.03,
+      "downFromHighPct": -9.2,
+      "aboveLowPct": 44.94,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MEDIA"
+      ],
+      "strengthScore": 76.8,
+      "signal": "Positive Watchlist",
+      "rank": 37
+    },
+    {
+      "symbol": "RADICO",
+      "stockName": "Radico Khaitan Ltd",
+      "cmp": 4741.5,
+      "high52": 4808.6,
+      "low52": 2500.0,
+      "changePct": 0.5,
+      "downFromHighPct": -1.4,
+      "aboveLowPct": 89.66,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY FMCG"
+      ],
+      "strengthScore": 76.4,
+      "signal": "Positive Watchlist",
+      "rank": 38
+    },
+    {
+      "symbol": "SONACOMS",
+      "stockName": "Sona BLW Precision Forgings Ltd.",
+      "cmp": 981.2,
+      "high52": 994.0,
+      "low52": 437.7,
+      "changePct": 0.36,
+      "downFromHighPct": -1.29,
+      "aboveLowPct": 124.17,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY AUTO"
+      ],
+      "strengthScore": 76.1,
+      "signal": "Positive Watchlist",
+      "rank": 39
+    },
+    {
+      "symbol": "SRF",
+      "stockName": "SRF Ltd.",
+      "cmp": 2712.1,
+      "high52": 3143.0,
+      "low52": 2178.3,
+      "changePct": 3.41,
+      "downFromHighPct": -13.71,
+      "aboveLowPct": 24.51,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 76.0,
+      "signal": "Positive Watchlist",
+      "rank": 40
+    },
+    {
+      "symbol": "MPSLTD",
+      "stockName": "MPS Ltd.",
+      "cmp": 2130.1,
+      "high52": 2979.0,
+      "low52": 1336.1,
+      "changePct": 6.86,
+      "downFromHighPct": -28.5,
+      "aboveLowPct": 59.43,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY MEDIA"
+      ],
+      "strengthScore": 75.3,
+      "signal": "Positive Watchlist",
+      "rank": 41
+    },
+    {
+      "symbol": "HYUNDAI",
+      "stockName": "Hyundai Motor India Ltd.",
+      "cmp": 1981.3,
+      "high52": 2366.8,
+      "low52": 1658.0,
+      "changePct": 2.13,
+      "downFromHighPct": -16.29,
+      "aboveLowPct": 19.5,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY AUTO",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 75.2,
+      "signal": "Positive Watchlist",
+      "rank": 42
+    },
+    {
+      "symbol": "SBIN",
+      "stockName": "State Bank of India",
+      "cmp": 1132.5,
+      "high52": 1234.7,
+      "low52": 933.9,
+      "changePct": 0.85,
+      "downFromHighPct": -8.28,
+      "aboveLowPct": 21.27,
+      "status": "Mid Range",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY BANK",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY PSU BANK"
+      ],
+      "strengthScore": 74.9,
+      "signal": "Positive Watchlist",
+      "rank": 43
+    },
+    {
+      "symbol": "UNIONBANK",
+      "stockName": "Union Bank of India",
+      "cmp": 213.16,
+      "high52": 219.72,
+      "low52": 145.87,
+      "changePct": 0.45,
+      "downFromHighPct": -2.99,
+      "aboveLowPct": 46.13,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY BANK",
+        "NIFTY NEXT 50",
+        "NIFTY PSU BANK"
+      ],
+      "strengthScore": 74.9,
+      "signal": "Positive Watchlist",
+      "rank": 44
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "stockName": "Hero MotoCorp Ltd.",
+      "cmp": 5527.5,
+      "high52": 6164.0,
+      "low52": 4671.5,
+      "changePct": 2.08,
+      "downFromHighPct": -10.33,
+      "aboveLowPct": 18.32,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY AUTO",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 74.3,
+      "signal": "Positive Watchlist",
+      "rank": 45
+    },
+    {
+      "symbol": "HDFCAMC",
+      "stockName": "HDFC Asset Management Company Ltd.",
+      "cmp": 2673.0,
+      "high52": 2901.5,
+      "low52": 2205.6,
+      "changePct": 1.63,
+      "downFromHighPct": -7.88,
+      "aboveLowPct": 21.19,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 74.1,
+      "signal": "Positive Watchlist",
+      "rank": 46
+    },
+    {
+      "symbol": "SAREGAMA",
+      "stockName": "Saregama India Ltd",
+      "cmp": 591.85,
+      "high52": 693.4,
+      "low52": 307.05,
+      "changePct": 0.59,
+      "downFromHighPct": -14.65,
+      "aboveLowPct": 92.75,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MEDIA"
+      ],
+      "strengthScore": 73.9,
+      "signal": "Positive Watchlist",
+      "rank": 47
+    },
+    {
+      "symbol": "LT",
+      "stockName": "Larsen & Toubro Ltd.",
+      "cmp": 4186.0,
+      "high52": 4440.0,
+      "low52": 3288.1,
+      "changePct": 0.62,
+      "downFromHighPct": -5.72,
+      "aboveLowPct": 27.31,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY INFRA",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 73.2,
+      "signal": "Positive Watchlist",
+      "rank": 48
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "stockName": "Asian Paints Ltd.",
+      "cmp": 2578.8,
+      "high52": 2914.5,
+      "low52": 2115.0,
+      "changePct": 1.01,
+      "downFromHighPct": -11.52,
+      "aboveLowPct": 21.93,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 73.0,
+      "signal": "Positive Watchlist",
+      "rank": 49
+    },
+    {
+      "symbol": "BHARATFORG",
+      "stockName": "Bharat Forge Ltd.",
+      "cmp": 1980.9,
+      "high52": 2295.0,
+      "low52": 1347.5,
+      "changePct": 0.7,
+      "downFromHighPct": -13.69,
+      "aboveLowPct": 47.01,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY AUTO",
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 72.8,
+      "signal": "Positive Watchlist",
+      "rank": 50
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "stockName": "IDFC First Bank Ltd.",
+      "cmp": 84.16,
+      "high52": 89.61,
+      "low52": 58.08,
+      "changePct": 0.56,
+      "downFromHighPct": -6.08,
+      "aboveLowPct": 44.9,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY BANK",
+        "NIFTY MIDCAP 50",
+        "NIFTY PVT BANK"
+      ],
+      "strengthScore": 72.7,
+      "signal": "Positive Watchlist",
+      "rank": 51
+    },
+    {
+      "symbol": "CANBK",
+      "stockName": "Canara Bank",
+      "cmp": 134.3,
+      "high52": 162.89,
+      "low52": 114.63,
+      "changePct": 1.01,
+      "downFromHighPct": -17.55,
+      "aboveLowPct": 17.16,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY BANK",
+        "NIFTY NEXT 50",
+        "NIFTY PSU BANK"
+      ],
+      "strengthScore": 72.6,
+      "signal": "Positive Watchlist",
+      "rank": 52
+    },
+    {
+      "symbol": "POWERGRID",
+      "stockName": "Power Grid Corporation of India Ltd.",
+      "cmp": 265.95,
+      "high52": 324.95,
+      "low52": 242.3,
+      "changePct": 1.28,
+      "downFromHighPct": -18.16,
+      "aboveLowPct": 9.76,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 72.5,
+      "signal": "Positive Watchlist",
+      "rank": 53
+    },
+    {
+      "symbol": "MOTHERSON",
+      "stockName": "Samvardhana Motherson International Ltd.",
+      "cmp": 165.28,
+      "high52": 173.27,
+      "low52": 102.82,
+      "changePct": 0.17,
+      "downFromHighPct": -4.61,
+      "aboveLowPct": 60.75,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY AUTO",
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 72.4,
+      "signal": "Positive Watchlist",
+      "rank": 54
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "stockName": "Bharti Airtel Ltd.",
+      "cmp": 2046.9,
+      "high52": 2172.9,
+      "low52": 1726.3,
+      "changePct": 0.64,
+      "downFromHighPct": -5.8,
+      "aboveLowPct": 18.57,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY INFRA",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 72.1,
+      "signal": "Positive Watchlist",
+      "rank": 55
+    },
+    {
+      "symbol": "CGPOWER",
+      "stockName": "CG Power and Industrial Solutions Ltd.",
+      "cmp": 813.1,
+      "high52": 980.9,
+      "low52": 525.5,
+      "changePct": 0.38,
+      "downFromHighPct": -17.11,
+      "aboveLowPct": 54.73,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 70.7,
+      "signal": "Positive Watchlist",
+      "rank": 56
+    },
+    {
+      "symbol": "TCS",
+      "stockName": "Tata Consultancy Services Ltd.",
+      "cmp": 2684.2,
+      "high52": 3350.0,
+      "low52": 1976.8,
+      "changePct": 0.64,
+      "downFromHighPct": -19.87,
+      "aboveLowPct": 35.79,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY IT",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 70.4,
+      "signal": "Positive Watchlist",
+      "rank": 57
+    },
+    {
+      "symbol": "DRREDDY",
+      "stockName": "Dr. Reddy's Laboratories Ltd.",
+      "cmp": 1443.2,
+      "high52": 1446.8,
+      "low52": 1101.0,
+      "changePct": 0.43,
+      "downFromHighPct": -0.25,
+      "aboveLowPct": 31.08,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 70.4,
+      "signal": "Positive Watchlist",
+      "rank": 58
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "stockName": "APL Apollo Tubes Ltd.",
+      "cmp": 1601.8,
+      "high52": 2312.3,
+      "low52": 1342.2,
+      "changePct": 2.14,
+      "downFromHighPct": -30.73,
+      "aboveLowPct": 19.34,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY METAL",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 70.4,
+      "signal": "Positive Watchlist",
+      "rank": 59
+    },
+    {
+      "symbol": "LTM",
+      "stockName": "LTM Ltd.",
+      "cmp": 4534.9,
+      "high52": 6429.5,
+      "low52": 3528.0,
+      "changePct": 1.44,
+      "downFromHighPct": -29.47,
+      "aboveLowPct": 28.54,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY IT",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 70.2,
+      "signal": "Positive Watchlist",
+      "rank": 60
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "stockName": "Apollo Hospitals Enterprise Ltd.",
+      "cmp": 9380.5,
+      "high52": 9415.0,
+      "low52": 6696.5,
+      "changePct": 0.33,
+      "downFromHighPct": -0.37,
+      "aboveLowPct": 40.08,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY INFRA"
+      ],
+      "strengthScore": 70.1,
+      "signal": "Positive Watchlist",
+      "rank": 61
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "stockName": "Abbott India Ltd.",
+      "cmp": 27910.0,
+      "high52": 29250.0,
+      "low52": 24650.0,
+      "changePct": 1.21,
+      "downFromHighPct": -4.58,
+      "aboveLowPct": 13.23,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 69.7,
+      "signal": "Positive Watchlist",
+      "rank": 62
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "stockName": "Oberoi Realty Ltd.",
+      "cmp": 1937.7,
+      "high52": 2002.3,
+      "low52": 1391.2,
+      "changePct": 0.68,
+      "downFromHighPct": -3.23,
+      "aboveLowPct": 39.28,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY REALTY"
+      ],
+      "strengthScore": 69.7,
+      "signal": "Positive Watchlist",
+      "rank": 63
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "stockName": "Aurobindo Pharma Ltd.",
+      "cmp": 1893.3,
+      "high52": 1956.4,
+      "low52": 1106.0,
+      "changePct": 0.14,
+      "downFromHighPct": -3.23,
+      "aboveLowPct": 71.18,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY MIDCAP 50",
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 69.4,
+      "signal": "Positive Watchlist",
+      "rank": 64
+    },
+    {
+      "symbol": "NAZARA",
+      "stockName": "Nazara Technologies Ltd.",
+      "cmp": 387.05,
+      "high52": 435.25,
+      "low52": 215.7,
+      "changePct": 0.35,
+      "downFromHighPct": -11.07,
+      "aboveLowPct": 79.44,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MEDIA"
+      ],
+      "strengthScore": 68.9,
       "signal": "Positive Watchlist",
       "rank": 65
     },
     {
-      "symbol": "GLENMARK",
-      "stockName": "Glenmark Pharmaceuticals Ltd.",
-      "cmp": 2982.0,
-      "high52": 3041.5,
-      "low52": 1842.0,
-      "changePct": 0.17,
-      "downFromHighPct": -1.96,
-      "aboveLowPct": 61.89,
+      "symbol": "SOLARINDS",
+      "stockName": "Solar Industries India Ltd.",
+      "cmp": 20300.0,
+      "high52": 22700.0,
+      "low52": 11646.0,
+      "changePct": 0.25,
+      "downFromHighPct": -10.57,
+      "aboveLowPct": 74.31,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 68.8,
+      "signal": "Positive Watchlist",
+      "rank": 66
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "stockName": "Federal Bank Ltd.",
+      "cmp": 359.4,
+      "high52": 378.05,
+      "low52": 242.3,
+      "changePct": 0.25,
+      "downFromHighPct": -4.93,
+      "aboveLowPct": 48.33,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY BANK",
+        "NIFTY MIDCAP 50",
+        "NIFTY PVT BANK"
+      ],
+      "strengthScore": 68.6,
+      "signal": "Positive Watchlist",
+      "rank": 67
+    },
+    {
+      "symbol": "BIOCON",
+      "stockName": "Biocon Ltd.",
+      "cmp": 393.8,
+      "high52": 447.15,
+      "low52": 318.4,
+      "changePct": 1.03,
+      "downFromHighPct": -11.93,
+      "aboveLowPct": 23.68,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 68.5,
+      "signal": "Positive Watchlist",
+      "rank": 68
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "stockName": "GMR Airports Ltd.",
+      "cmp": 98.71,
+      "high52": 115.64,
+      "low52": 84.11,
+      "changePct": 1.45,
+      "downFromHighPct": -14.64,
+      "aboveLowPct": 17.36,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 68.4,
+      "signal": "Positive Watchlist",
+      "rank": 69
+    },
+    {
+      "symbol": "ICICIGI",
+      "stockName": "ICICI Lombard General Insurance Company Ltd.",
+      "cmp": 1707.9,
+      "high52": 2021.5,
+      "low52": 1423.1,
+      "changePct": 0.76,
+      "downFromHighPct": -15.51,
+      "aboveLowPct": 20.01,
+      "status": "Corrected",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 68.3,
+      "signal": "Positive Watchlist",
+      "rank": 70
+    },
+    {
+      "symbol": "GODREJPROP",
+      "stockName": "Godrej Properties Ltd.",
+      "cmp": 1887.1,
+      "high52": 2180.0,
+      "low52": 1434.0,
+      "changePct": 0.75,
+      "downFromHighPct": -13.44,
+      "aboveLowPct": 31.6,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MIDCAP 50",
+        "NIFTY REALTY"
+      ],
+      "strengthScore": 68.3,
+      "signal": "Positive Watchlist",
+      "rank": 71
+    },
+    {
+      "symbol": "TIPSMUSIC",
+      "stockName": "Tips Music Ltd.",
+      "cmp": 800.35,
+      "high52": 834.5,
+      "low52": 481.15,
+      "changePct": 0.31,
+      "downFromHighPct": -4.09,
+      "aboveLowPct": 66.34,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY MEDIA"
+      ],
+      "strengthScore": 68.2,
+      "signal": "Positive Watchlist",
+      "rank": 72
+    },
+    {
+      "symbol": "MANKIND",
+      "stockName": "Mankind Pharma Ltd.",
+      "cmp": 2782.0,
+      "high52": 2789.7,
+      "low52": 1909.7,
+      "changePct": 0.3,
+      "downFromHighPct": -0.28,
+      "aboveLowPct": 45.68,
       "status": "Near 52W High",
       "indices": [
         "NIFTY MIDCAP 50",
@@ -1228,75 +1353,52 @@
       ],
       "strengthScore": 67.9,
       "signal": "Positive Watchlist",
-      "rank": 66
+      "rank": 73
     },
     {
-      "symbol": "INFY",
-      "stockName": "Infosys Ltd.",
-      "cmp": 1236.0,
-      "high52": 1728.0,
-      "low52": 980.4,
-      "changePct": 1.15,
-      "downFromHighPct": -28.47,
-      "aboveLowPct": 26.07,
+      "symbol": "IDEA",
+      "stockName": "Vodafone Idea Ltd.",
+      "cmp": 12.04,
+      "high52": 15.79,
+      "low52": 8.13,
+      "changePct": 0.75,
+      "downFromHighPct": -23.75,
+      "aboveLowPct": 48.09,
       "status": "Corrected",
       "indices": [
         "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY IT",
-        "S&P BSE SENSEX"
+        "NIFTY NEXT 50"
       ],
       "strengthScore": 67.7,
       "signal": "Positive Watchlist",
-      "rank": 67
+      "rank": 74
     },
     {
-      "symbol": "ADANIGREEN",
-      "stockName": "Adani Green Energy Ltd.",
-      "cmp": 1209.9,
-      "high52": 1631.5,
-      "low52": 765.0,
-      "changePct": 0.41,
-      "downFromHighPct": -25.84,
-      "aboveLowPct": 58.16,
-      "status": "Corrected",
+      "symbol": "UNOMINDA",
+      "stockName": "UNO Minda Ltd.",
+      "cmp": 1439.5,
+      "high52": 1456.5,
+      "low52": 994.0,
+      "changePct": 0.45,
+      "downFromHighPct": -1.17,
+      "aboveLowPct": 44.82,
+      "status": "Near 52W High",
       "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
+        "NIFTY AUTO"
       ],
-      "strengthScore": 67.5,
+      "strengthScore": 67.7,
       "signal": "Positive Watchlist",
-      "rank": 68
+      "rank": 75
     },
     {
-      "symbol": "DIXON",
-      "stockName": "Dixon Technologies (India) Ltd.",
-      "cmp": 13600.0,
-      "high52": 15000.0,
-      "low52": 9600.0,
-      "changePct": 0.91,
-      "downFromHighPct": -9.33,
-      "aboveLowPct": 41.67,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 67.4,
-      "signal": "Positive Watchlist",
-      "rank": 69
-    },
-    {
-      "symbol": "SHRIRAMFIN",
-      "stockName": "Shriram Finance Ltd.",
-      "cmp": 909.4,
-      "high52": 1153.7,
-      "low52": 810.1,
-      "changePct": 1.05,
-      "downFromHighPct": -21.18,
-      "aboveLowPct": 12.26,
+      "symbol": "HDFCLIFE",
+      "stockName": "HDFC Life Insurance Company Ltd.",
+      "cmp": 587.25,
+      "high52": 782.2,
+      "low52": 508.05,
+      "changePct": 0.78,
+      "downFromHighPct": -24.92,
+      "aboveLowPct": 15.59,
       "status": "Corrected",
       "indices": [
         "FINNIFTY",
@@ -1304,336 +1406,41 @@
         "NIFTY 50",
         "NIFTY FINANCIAL SERVICES"
       ],
-      "strengthScore": 67.2,
-      "signal": "Positive Watchlist",
-      "rank": 70
-    },
-    {
-      "symbol": "LT",
-      "stockName": "Larsen & Toubro Ltd.",
-      "cmp": 4162.6,
-      "high52": 4440.0,
-      "low52": 3288.1,
-      "changePct": 0.3,
-      "downFromHighPct": -6.25,
-      "aboveLowPct": 26.6,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY INFRA",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 66.9,
-      "signal": "Positive Watchlist",
-      "rank": 71
-    },
-    {
-      "symbol": "M&M",
-      "stockName": "Mahindra & Mahindra Ltd.",
-      "cmp": 3385.1,
-      "high52": 3839.9,
-      "low52": 2744.3,
-      "changePct": 0.45,
-      "downFromHighPct": -11.84,
-      "aboveLowPct": 23.35,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY AUTO",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 66.7,
-      "signal": "Positive Watchlist",
-      "rank": 72
-    },
-    {
-      "symbol": "UNIONBANK",
-      "stockName": "Union Bank of India",
-      "cmp": 211.94,
-      "high52": 219.72,
-      "low52": 145.87,
-      "changePct": -0.12,
-      "downFromHighPct": -3.54,
-      "aboveLowPct": 45.29,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY BANK",
-        "NIFTY NEXT 50",
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 66.6,
-      "signal": "Positive Watchlist",
-      "rank": 73
-    },
-    {
-      "symbol": "ETERNAL",
-      "stockName": "Eternal Ltd.",
-      "cmp": 378.2,
-      "high52": 383.3,
-      "low52": 212.6,
-      "changePct": -0.21,
-      "downFromHighPct": -1.33,
-      "aboveLowPct": 77.89,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50"
-      ],
-      "strengthScore": 66.5,
-      "signal": "Positive Watchlist",
-      "rank": 74
-    },
-    {
-      "symbol": "BANKINDIA",
-      "stockName": "Bank of India",
-      "cmp": 176.28,
-      "high52": 183.45,
-      "low52": 123.64,
-      "changePct": 0.56,
-      "downFromHighPct": -3.91,
-      "aboveLowPct": 42.58,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 66.4,
-      "signal": "Positive Watchlist",
-      "rank": 75
-    },
-    {
-      "symbol": "AEGISLOG",
-      "stockName": "Aegis Logistics Ltd.",
-      "cmp": 1406.0,
-      "high52": 1528.7,
-      "low52": 576.1,
-      "changePct": -0.18,
-      "downFromHighPct": -8.03,
-      "aboveLowPct": 144.05,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 66.0,
+      "strengthScore": 67.5,
       "signal": "Positive Watchlist",
       "rank": 76
     },
     {
-      "symbol": "ADANIENSOL",
-      "stockName": "Adani Energy Solutions Ltd.",
-      "cmp": 1337.3,
-      "high52": 1789.0,
-      "low52": 803.1,
-      "changePct": 0.17,
-      "downFromHighPct": -25.25,
-      "aboveLowPct": 66.52,
+      "symbol": "ADANIPOWER",
+      "stockName": "Adani Power Ltd.",
+      "cmp": 187.82,
+      "high52": 254.2,
+      "low52": 128.1,
+      "changePct": 0.47,
+      "downFromHighPct": -26.11,
+      "aboveLowPct": 46.62,
       "status": "Corrected",
       "indices": [
         "NIFTY 100",
         "NIFTY COMMODITIES",
         "NIFTY ENERGY",
+        "NIFTY INFRA",
         "NIFTY NEXT 50"
       ],
-      "strengthScore": 65.9,
+      "strengthScore": 67.4,
       "signal": "Positive Watchlist",
       "rank": 77
     },
     {
-      "symbol": "INDUSINDBK",
-      "stockName": "IndusInd Bank Ltd.",
-      "cmp": 935.5,
-      "high52": 1077.85,
-      "low52": 750.5,
-      "changePct": 0.38,
-      "downFromHighPct": -13.21,
-      "aboveLowPct": 24.65,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY BANK",
-        "NIFTY MIDCAP 50",
-        "NIFTY PVT BANK",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 65.4,
-      "signal": "Positive Watchlist",
-      "rank": 78
-    },
-    {
-      "symbol": "IGL",
-      "stockName": "Indraprastha Gas Ltd.",
-      "cmp": 149.0,
-      "high52": 199.2,
-      "low52": 125.63,
-      "changePct": 1.98,
-      "downFromHighPct": -25.2,
-      "aboveLowPct": 18.6,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 65.1,
-      "signal": "Positive Watchlist",
-      "rank": 79
-    },
-    {
-      "symbol": "NATIONALUM",
-      "stockName": "National Aluminium Co. Ltd.",
-      "cmp": 310.9,
-      "high52": 445.15,
-      "low52": 259.3,
-      "changePct": 1.65,
-      "downFromHighPct": -30.16,
-      "aboveLowPct": 19.9,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY METAL",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 65.0,
-      "signal": "Positive Watchlist",
-      "rank": 80
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "stockName": "Apollo Hospitals Enterprise Ltd.",
-      "cmp": 9345.0,
-      "high52": 9415.0,
-      "low52": 6696.5,
-      "changePct": -0.03,
-      "downFromHighPct": -0.74,
-      "aboveLowPct": 39.55,
+      "symbol": "KOTAKBANK",
+      "stockName": "Kotak Mahindra Bank Ltd.",
+      "cmp": 518.6,
+      "high52": 537.05,
+      "low52": 345.5,
+      "changePct": -0.04,
+      "downFromHighPct": -3.44,
+      "aboveLowPct": 50.1,
       "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY INFRA"
-      ],
-      "strengthScore": 64.9,
-      "signal": "Neutral / Stable",
-      "rank": 81
-    },
-    {
-      "symbol": "WAAREEENER",
-      "stockName": "Waaree Energies Ltd.",
-      "cmp": 2440.0,
-      "high52": 3557.0,
-      "low52": 2161.5,
-      "changePct": 4.1,
-      "downFromHighPct": -31.4,
-      "aboveLowPct": 12.88,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 64.9,
-      "signal": "Neutral / Stable",
-      "rank": 82
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "stockName": "Laurus Labs Ltd.",
-      "cmp": 2735.9,
-      "high52": 2776.6,
-      "low52": 917.95,
-      "changePct": -0.59,
-      "downFromHighPct": -1.47,
-      "aboveLowPct": 198.04,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY MIDCAP 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 64.8,
-      "signal": "Neutral / Stable",
-      "rank": 83
-    },
-    {
-      "symbol": "PERSISTENT",
-      "stockName": "Persistent Systems Ltd.",
-      "cmp": 6403.0,
-      "high52": 6599.0,
-      "low52": 4244.5,
-      "changePct": 0.03,
-      "downFromHighPct": -2.97,
-      "aboveLowPct": 50.85,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY IT",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 64.7,
-      "signal": "Neutral / Stable",
-      "rank": 84
-    },
-    {
-      "symbol": "TATACAP",
-      "stockName": "Tata Capital Ltd.",
-      "cmp": 338.0,
-      "high52": 390.2,
-      "low52": 296.0,
-      "changePct": 0.96,
-      "downFromHighPct": -13.38,
-      "aboveLowPct": 14.19,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 64.3,
-      "signal": "Neutral / Stable",
-      "rank": 85
-    },
-    {
-      "symbol": "TCS",
-      "stockName": "Tata Consultancy Services Ltd.",
-      "cmp": 2673.0,
-      "high52": 3350.0,
-      "low52": 1976.8,
-      "changePct": 0.32,
-      "downFromHighPct": -20.21,
-      "aboveLowPct": 35.22,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY IT",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 64.1,
-      "signal": "Neutral / Stable",
-      "rank": 86
-    },
-    {
-      "symbol": "SIEMENS",
-      "stockName": "Siemens Ltd.",
-      "cmp": 3684.0,
-      "high52": 4149.4,
-      "low52": 2826.0,
-      "changePct": 0.33,
-      "downFromHighPct": -11.22,
-      "aboveLowPct": 30.36,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY ENERGY",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 64.1,
-      "signal": "Neutral / Stable",
-      "rank": 87
-    },
-    {
-      "symbol": "HDFCBANK",
-      "stockName": "HDFC Bank Ltd.",
-      "cmp": 871.0,
-      "high52": 1006.5,
-      "low52": 669.2,
-      "changePct": 0.23,
-      "downFromHighPct": -13.46,
-      "aboveLowPct": 30.16,
-      "status": "Mid Range",
       "indices": [
         "FINNIFTY",
         "NIFTY 100",
@@ -1642,38 +1449,246 @@
         "NIFTY FINANCIAL SERVICES",
         "NIFTY PVT BANK"
       ],
-      "strengthScore": 64.0,
+      "strengthScore": 66.8,
+      "signal": "Positive Watchlist",
+      "rank": 78
+    },
+    {
+      "symbol": "GAIL",
+      "stockName": "GAIL (India) Ltd.",
+      "cmp": 200.74,
+      "high52": 201.84,
+      "low52": 134.36,
+      "changePct": -0.13,
+      "downFromHighPct": -0.54,
+      "aboveLowPct": 49.4,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 66.1,
+      "signal": "Positive Watchlist",
+      "rank": 79
+    },
+    {
+      "symbol": "IGL",
+      "stockName": "Indraprastha Gas Ltd.",
+      "cmp": 148.62,
+      "high52": 199.2,
+      "low52": 125.63,
+      "changePct": 1.72,
+      "downFromHighPct": -25.39,
+      "aboveLowPct": 18.3,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 65.8,
+      "signal": "Positive Watchlist",
+      "rank": 80
+    },
+    {
+      "symbol": "AXISBANK",
+      "stockName": "Axis Bank Ltd.",
+      "cmp": 1428.7,
+      "high52": 1462.7,
+      "low52": 1150.3,
+      "changePct": 0.12,
+      "downFromHighPct": -2.32,
+      "aboveLowPct": 24.2,
+      "status": "Near 52W High",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY BANK",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY PVT BANK"
+      ],
+      "strengthScore": 65.7,
+      "signal": "Positive Watchlist",
+      "rank": 81
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "stockName": "Bajaj Auto Ltd.",
+      "cmp": 10312.0,
+      "high52": 12470.0,
+      "low52": 8624.0,
+      "changePct": 0.6,
+      "downFromHighPct": -17.31,
+      "aboveLowPct": 19.57,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY AUTO"
+      ],
+      "strengthScore": 65.0,
+      "signal": "Positive Watchlist",
+      "rank": 82
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "stockName": "TVS Motor Company Ltd.",
+      "cmp": 4384.2,
+      "high52": 4636.1,
+      "low52": 3228.0,
+      "changePct": 0.15,
+      "downFromHighPct": -5.43,
+      "aboveLowPct": 35.82,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY AUTO",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 64.9,
+      "signal": "Neutral / Stable",
+      "rank": 83
+    },
+    {
+      "symbol": "MFSL",
+      "stockName": "Max Financial Services Ltd.",
+      "cmp": 1397.6,
+      "high52": 1892.5,
+      "low52": 1172.6,
+      "changePct": 0.76,
+      "downFromHighPct": -26.15,
+      "aboveLowPct": 19.19,
+      "status": "Corrected",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 64.6,
+      "signal": "Neutral / Stable",
+      "rank": 84
+    },
+    {
+      "symbol": "COFORGE",
+      "stockName": "Coforge Ltd.",
+      "cmp": 2260.9,
+      "high52": 2279.7,
+      "low52": 1008.1,
+      "changePct": -0.34,
+      "downFromHighPct": -0.82,
+      "aboveLowPct": 124.27,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY IT"
+      ],
+      "strengthScore": 63.7,
+      "signal": "Neutral / Stable",
+      "rank": 85
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "stockName": "Laurus Labs Ltd.",
+      "cmp": 2736.7,
+      "high52": 2776.6,
+      "low52": 917.95,
+      "changePct": -0.48,
+      "downFromHighPct": -1.44,
+      "aboveLowPct": 198.13,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY MIDCAP 50",
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 63.2,
+      "signal": "Neutral / Stable",
+      "rank": 86
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "stockName": "Max Healthcare Institute Ltd.",
+      "cmp": 1073.4,
+      "high52": 1167.9,
+      "low52": 797.0,
+      "changePct": 0.11,
+      "downFromHighPct": -8.09,
+      "aboveLowPct": 34.68,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY INFRA"
+      ],
+      "strengthScore": 62.6,
+      "signal": "Neutral / Stable",
+      "rank": 87
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "stockName": "Shriram Finance Ltd.",
+      "cmp": 917.35,
+      "high52": 1153.7,
+      "low52": 810.1,
+      "changePct": 0.38,
+      "downFromHighPct": -20.49,
+      "aboveLowPct": 13.24,
+      "status": "Corrected",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "strengthScore": 62.1,
       "signal": "Neutral / Stable",
       "rank": 88
     },
     {
-      "symbol": "LTM",
-      "stockName": "LTM Ltd.",
-      "cmp": 4514.9,
-      "high52": 6429.5,
-      "low52": 3528.0,
-      "changePct": 0.99,
-      "downFromHighPct": -29.78,
-      "aboveLowPct": 27.97,
+      "symbol": "CENTRALBK",
+      "stockName": "Central Bank of India",
+      "cmp": 33.83,
+      "high52": 40.92,
+      "low52": 28.26,
+      "changePct": 0.74,
+      "downFromHighPct": -17.33,
+      "aboveLowPct": 19.71,
       "status": "Corrected",
       "indices": [
-        "NIFTY 100",
-        "NIFTY IT",
-        "NIFTY NEXT 50"
+        "NIFTY PSU BANK"
       ],
-      "strengthScore": 64.0,
+      "strengthScore": 62.1,
       "signal": "Neutral / Stable",
       "rank": 89
     },
     {
+      "symbol": "JIOFIN",
+      "stockName": "Jio Financial Services Ltd.",
+      "cmp": 215.66,
+      "high52": 306.0,
+      "low52": 202.51,
+      "changePct": 0.63,
+      "downFromHighPct": -29.52,
+      "aboveLowPct": 6.49,
+      "status": "Corrected",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "strengthScore": 61.7,
+      "signal": "Neutral / Stable",
+      "rank": 90
+    },
+    {
       "symbol": "SUNPHARMA",
       "stockName": "Sun Pharmaceutical Industries Ltd.",
-      "cmp": 1918.0,
+      "cmp": 1916.0,
       "high52": 2046.9,
       "low52": 1583.7,
-      "changePct": 0.16,
-      "downFromHighPct": -6.3,
-      "aboveLowPct": 21.11,
+      "changePct": 0.05,
+      "downFromHighPct": -6.4,
+      "aboveLowPct": 20.98,
       "status": "Mid Range",
       "indices": [
         "NIFTY 100",
@@ -1681,1802 +1696,1680 @@
         "NIFTY PHARMA",
         "S&P BSE SENSEX"
       ],
-      "strengthScore": 64.0,
-      "signal": "Neutral / Stable",
-      "rank": 90
-    },
-    {
-      "symbol": "CGPOWER",
-      "stockName": "CG Power and Industrial Solutions Ltd.",
-      "cmp": 809.4,
-      "high52": 980.9,
-      "low52": 525.5,
-      "changePct": -0.07,
-      "downFromHighPct": -17.48,
-      "aboveLowPct": 54.02,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 63.8,
+      "strengthScore": 61.4,
       "signal": "Neutral / Stable",
       "rank": 91
     },
     {
-      "symbol": "ABBOTINDIA",
-      "stockName": "Abbott India Ltd.",
-      "cmp": 27825.0,
-      "high52": 29250.0,
-      "low52": 24650.0,
-      "changePct": 0.91,
-      "downFromHighPct": -4.87,
-      "aboveLowPct": 12.88,
-      "status": "Near 52W High",
+      "symbol": "ADANIENSOL",
+      "stockName": "Adani Energy Solutions Ltd.",
+      "cmp": 1342.5,
+      "high52": 1789.0,
+      "low52": 803.1,
+      "changePct": -0.13,
+      "downFromHighPct": -24.96,
+      "aboveLowPct": 67.16,
+      "status": "Corrected",
       "indices": [
-        "NIFTY PHARMA"
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY NEXT 50"
       ],
-      "strengthScore": 63.7,
+      "strengthScore": 61.0,
       "signal": "Neutral / Stable",
       "rank": 92
     },
     {
-      "symbol": "LODHA",
-      "stockName": "Lodha Developers Ltd.",
-      "cmp": 1198.6,
-      "high52": 1344.95,
-      "low52": 650.8,
-      "changePct": -0.13,
-      "downFromHighPct": -10.88,
-      "aboveLowPct": 84.17,
-      "status": "Mid Range",
+      "symbol": "BANDHANBNK",
+      "stockName": "Bandhan Bank Ltd.",
+      "cmp": 159.32,
+      "high52": 220.76,
+      "low52": 134.25,
+      "changePct": 0.9,
+      "downFromHighPct": -27.83,
+      "aboveLowPct": 18.67,
+      "status": "Corrected",
       "indices": [
-        "NIFTY REALTY"
+        "NIFTY PVT BANK"
       ],
-      "strengthScore": 63.4,
+      "strengthScore": 61.0,
       "signal": "Neutral / Stable",
       "rank": 93
     },
     {
-      "symbol": "JSWSTEEL",
-      "stockName": "JSW Steel Ltd.",
-      "cmp": 1345.0,
-      "high52": 1370.0,
-      "low52": 1073.2,
-      "changePct": -0.14,
-      "downFromHighPct": -1.82,
-      "aboveLowPct": 25.33,
-      "status": "Near 52W High",
+      "symbol": "TORNTPHARM",
+      "stockName": "Torrent Pharmaceuticals Ltd.",
+      "cmp": 4927.0,
+      "high52": 5250.0,
+      "low52": 3695.0,
+      "changePct": 0.04,
+      "downFromHighPct": -6.15,
+      "aboveLowPct": 33.34,
+      "status": "Mid Range",
       "indices": [
         "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY METAL",
-        "S&P BSE SENSEX"
+        "NIFTY NEXT 50",
+        "NIFTY PHARMA"
       ],
-      "strengthScore": 62.9,
+      "strengthScore": 60.9,
       "signal": "Neutral / Stable",
       "rank": 94
     },
     {
-      "symbol": "SAREGAMA",
-      "stockName": "Saregama India Ltd",
-      "cmp": 588.35,
-      "high52": 693.4,
-      "low52": 307.05,
-      "changePct": -0.17,
-      "downFromHighPct": -15.15,
-      "aboveLowPct": 91.61,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY MEDIA"
-      ],
-      "strengthScore": 62.4,
-      "signal": "Neutral / Stable",
-      "rank": 95
-    },
-    {
-      "symbol": "HDFCAMC",
-      "stockName": "HDFC Asset Management Company Ltd.",
-      "cmp": 2642.0,
-      "high52": 2901.5,
-      "low52": 2205.6,
-      "changePct": 0.46,
-      "downFromHighPct": -8.94,
-      "aboveLowPct": 19.79,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 62.2,
-      "signal": "Neutral / Stable",
-      "rank": 96
-    },
-    {
-      "symbol": "NHPC",
-      "stockName": "NHPC Ltd.",
-      "cmp": 79.25,
-      "high52": 86.83,
-      "low52": 68.79,
-      "changePct": 0.33,
-      "downFromHighPct": -8.73,
-      "aboveLowPct": 15.21,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 62.2,
-      "signal": "Neutral / Stable",
-      "rank": 97
-    },
-    {
-      "symbol": "DIVISLAB",
-      "stockName": "Divi's Laboratories Ltd.",
-      "cmp": 12696.0,
-      "high52": 12989.0,
-      "low52": 5647.5,
-      "changePct": -1.39,
-      "downFromHighPct": -2.26,
-      "aboveLowPct": 124.81,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 62.1,
-      "signal": "Neutral / Stable",
-      "rank": 98
-    },
-    {
-      "symbol": "TORNTPOWER",
-      "stockName": "Torrent Power Ltd.",
-      "cmp": 1194.6,
-      "high52": 1824.1,
-      "low52": 1147.5,
-      "changePct": 1.99,
-      "downFromHighPct": -34.51,
-      "aboveLowPct": 4.1,
-      "status": "Near 52W Low",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 62.0,
-      "signal": "Neutral / Stable",
-      "rank": 99
-    },
-    {
-      "symbol": "HINDALCO",
-      "stockName": "Hindalco Industries Ltd.",
-      "cmp": 929.95,
-      "high52": 1176.0,
-      "low52": 803.1,
-      "changePct": 0.44,
-      "downFromHighPct": -20.92,
-      "aboveLowPct": 15.8,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY METAL"
-      ],
-      "strengthScore": 61.9,
-      "signal": "Neutral / Stable",
-      "rank": 100
-    },
-    {
-      "symbol": "YESBANK",
-      "stockName": "Yes Bank Ltd.",
-      "cmp": 17.69,
-      "high52": 25.78,
-      "low52": 15.1,
-      "changePct": 1.03,
-      "downFromHighPct": -31.38,
-      "aboveLowPct": 17.15,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY BANK",
-        "NIFTY MIDCAP 50",
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 61.7,
-      "signal": "Neutral / Stable",
-      "rank": 101
-    },
-    {
-      "symbol": "BANKBARODA",
-      "stockName": "Bank of Baroda",
-      "cmp": 291.95,
-      "high52": 325.5,
-      "low52": 223.82,
-      "changePct": -0.14,
-      "downFromHighPct": -10.31,
-      "aboveLowPct": 30.44,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY BANK",
-        "NIFTY NEXT 50",
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 60.9,
-      "signal": "Neutral / Stable",
-      "rank": 102
-    },
-    {
-      "symbol": "ALKEM",
-      "stockName": "Alkem Laboratories Ltd.",
-      "cmp": 5135.0,
-      "high52": 5933.5,
-      "low52": 4811.0,
-      "changePct": 1.03,
-      "downFromHighPct": -13.46,
-      "aboveLowPct": 6.73,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 60.9,
-      "signal": "Neutral / Stable",
-      "rank": 103
-    },
-    {
-      "symbol": "FEDERALBNK",
-      "stockName": "Federal Bank Ltd.",
-      "cmp": 357.3,
-      "high52": 378.05,
-      "low52": 242.3,
-      "changePct": -0.33,
-      "downFromHighPct": -5.49,
-      "aboveLowPct": 47.46,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY BANK",
-        "NIFTY MIDCAP 50",
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 60.8,
-      "signal": "Neutral / Stable",
-      "rank": 104
-    },
-    {
-      "symbol": "MARUTI",
-      "stockName": "Maruti Suzuki India Ltd.",
-      "cmp": 13625.0,
-      "high52": 17370.0,
-      "low52": 10985.0,
-      "changePct": 0.25,
-      "downFromHighPct": -21.56,
-      "aboveLowPct": 24.03,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY AUTO",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 60.7,
-      "signal": "Neutral / Stable",
-      "rank": 105
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "stockName": "Kotak Mahindra Bank Ltd.",
-      "cmp": 519.3,
-      "high52": 537.05,
-      "low52": 345.5,
-      "changePct": -0.59,
-      "downFromHighPct": -3.31,
-      "aboveLowPct": 50.3,
-      "status": "Near 52W High",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY BANK",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 60.2,
-      "signal": "Neutral / Stable",
-      "rank": 106
-    },
-    {
-      "symbol": "AMBUJACEM",
-      "stockName": "Ambuja Cements Ltd.",
-      "cmp": 371.55,
-      "high52": 573.1,
-      "low52": 341.0,
-      "changePct": 1.21,
-      "downFromHighPct": -35.17,
-      "aboveLowPct": 8.96,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 60.2,
-      "signal": "Neutral / Stable",
-      "rank": 107
-    },
-    {
-      "symbol": "CENTRALBK",
-      "stockName": "Central Bank of India",
-      "cmp": 33.58,
-      "high52": 40.92,
-      "low52": 28.26,
-      "changePct": 0.9,
-      "downFromHighPct": -17.94,
-      "aboveLowPct": 18.83,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 60.2,
-      "signal": "Neutral / Stable",
-      "rank": 108
-    },
-    {
-      "symbol": "GLAND",
-      "stockName": "Gland Pharma Ltd.",
-      "cmp": 3425.0,
-      "high52": 3533.9,
-      "low52": 1573.6,
-      "changePct": -0.79,
-      "downFromHighPct": -3.08,
-      "aboveLowPct": 117.65,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 60.1,
-      "signal": "Neutral / Stable",
-      "rank": 109
-    },
-    {
-      "symbol": "UPL",
-      "stockName": "UPL Ltd.",
-      "cmp": 561.95,
-      "high52": 812.2,
-      "low52": 476.45,
-      "changePct": 1.05,
-      "downFromHighPct": -30.81,
-      "aboveLowPct": 17.95,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 59.9,
-      "signal": "Neutral / Stable",
-      "rank": 110
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "stockName": "Bajaj Finance Ltd.",
-      "cmp": 1083.3,
-      "high52": 1176.4,
-      "low52": 787.9,
-      "changePct": -0.42,
-      "downFromHighPct": -7.91,
-      "aboveLowPct": 37.49,
-      "status": "Mid Range",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FINANCIAL SERVICES",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 59.3,
-      "signal": "Neutral / Stable",
-      "rank": 111
-    },
-    {
-      "symbol": "UNITDSPR",
-      "stockName": "United Spirits Ltd.",
-      "cmp": 1478.4,
-      "high52": 1563.4,
-      "low52": 1210.8,
-      "changePct": 0.09,
-      "downFromHighPct": -5.44,
-      "aboveLowPct": 22.1,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY FMCG",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 59.2,
-      "signal": "Neutral / Stable",
-      "rank": 112
-    },
-    {
-      "symbol": "LUPIN",
-      "stockName": "Lupin Ltd.",
-      "cmp": 2112.0,
-      "high52": 2529.5,
-      "low52": 1892.9,
-      "changePct": 0.57,
-      "downFromHighPct": -16.51,
-      "aboveLowPct": 11.57,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY MIDCAP 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 59.2,
-      "signal": "Neutral / Stable",
-      "rank": 113
-    },
-    {
-      "symbol": "SBIN",
-      "stockName": "State Bank of India",
-      "cmp": 1127.5,
-      "high52": 1234.7,
-      "low52": 933.9,
-      "changePct": -0.2,
-      "downFromHighPct": -8.68,
-      "aboveLowPct": 20.73,
-      "status": "Mid Range",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY BANK",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 58.9,
-      "signal": "Neutral / Stable",
-      "rank": 114
-    },
-    {
-      "symbol": "TVSMOTOR",
-      "stockName": "TVS Motor Company Ltd.",
-      "cmp": 4353.2,
-      "high52": 4636.1,
-      "low52": 3228.0,
-      "changePct": -0.27,
-      "downFromHighPct": -6.1,
-      "aboveLowPct": 34.86,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY AUTO",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 58.9,
-      "signal": "Neutral / Stable",
-      "rank": 115
-    },
-    {
-      "symbol": "HAVELLS",
-      "stockName": "Havells India Ltd.",
-      "cmp": 1123.0,
-      "high52": 1514.7,
-      "low52": 999.2,
-      "changePct": 1.19,
-      "downFromHighPct": -25.86,
-      "aboveLowPct": 12.39,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 58.8,
-      "signal": "Neutral / Stable",
-      "rank": 116
-    },
-    {
-      "symbol": "SBICARD",
-      "stockName": "SBI Cards and Payment Services Ltd.",
-      "cmp": 570.0,
-      "high52": 906.4,
-      "low52": 519.05,
-      "changePct": 1.32,
-      "downFromHighPct": -37.11,
-      "aboveLowPct": 9.82,
-      "status": "Deep Correction",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY FINANCIAL SERVICES"
-      ],
-      "strengthScore": 58.4,
-      "signal": "Neutral / Stable",
-      "rank": 117
-    },
-    {
-      "symbol": "HYUNDAI",
-      "stockName": "Hyundai Motor India Ltd.",
-      "cmp": 1935.2,
-      "high52": 2366.8,
-      "low52": 1658.0,
-      "changePct": 0.27,
-      "downFromHighPct": -18.24,
-      "aboveLowPct": 16.72,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY AUTO",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 58.2,
-      "signal": "Neutral / Stable",
-      "rank": 118
-    },
-    {
-      "symbol": "INDHOTEL",
-      "stockName": "Indian Hotels Co. Ltd.",
-      "cmp": 902.15,
-      "high52": 925.75,
-      "low52": 565.0,
-      "changePct": -0.52,
-      "downFromHighPct": -2.55,
-      "aboveLowPct": 59.67,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 58.2,
-      "signal": "Neutral / Stable",
-      "rank": 119
-    },
-    {
-      "symbol": "PNB",
-      "stockName": "Punjab National Bank",
-      "cmp": 150.39,
-      "high52": 156.49,
-      "low52": 98.5,
-      "changePct": -0.93,
-      "downFromHighPct": -3.9,
-      "aboveLowPct": 52.68,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY BANK",
-        "NIFTY NEXT 50",
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 58.0,
-      "signal": "Neutral / Stable",
-      "rank": 120
-    },
-    {
-      "symbol": "NESTLEIND",
-      "stockName": "Nestle India Ltd.",
-      "cmp": 1310.0,
-      "high52": 1553.0,
-      "low52": 1147.4,
-      "changePct": 0.0,
-      "downFromHighPct": -15.65,
-      "aboveLowPct": 14.17,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FMCG",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 57.9,
-      "signal": "Neutral / Stable",
-      "rank": 121
-    },
-    {
-      "symbol": "BSE",
-      "stockName": "BSE Ltd.",
-      "cmp": 4041.0,
-      "high52": 4446.8,
-      "low52": 2530.0,
-      "changePct": -0.93,
-      "downFromHighPct": -9.13,
-      "aboveLowPct": 59.72,
-      "status": "Mid Range",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FINANCIAL SERVICES"
-      ],
-      "strengthScore": 57.5,
-      "signal": "Neutral / Stable",
-      "rank": 122
-    },
-    {
-      "symbol": "MARICO",
-      "stockName": "Marico Ltd.",
-      "cmp": 939.0,
-      "high52": 950.45,
-      "low52": 708.3,
-      "changePct": -0.29,
-      "downFromHighPct": -1.2,
-      "aboveLowPct": 32.57,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY FMCG",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 57.5,
-      "signal": "Neutral / Stable",
-      "rank": 123
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "stockName": "Ashok Leyland Ltd.",
-      "cmp": 151.1,
-      "high52": 215.42,
-      "low52": 138.03,
-      "changePct": 0.6,
-      "downFromHighPct": -29.86,
-      "aboveLowPct": 9.47,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY AUTO",
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 57.0,
-      "signal": "Neutral / Stable",
-      "rank": 124
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "stockName": "Aurobindo Pharma Ltd.",
-      "cmp": 1895.2,
-      "high52": 1925.7,
-      "low52": 1106.0,
-      "changePct": -1.03,
-      "downFromHighPct": -1.58,
-      "aboveLowPct": 71.36,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY MIDCAP 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 56.8,
-      "signal": "Neutral / Stable",
-      "rank": 125
-    },
-    {
-      "symbol": "ICICIGI",
-      "stockName": "ICICI Lombard General Insurance Company Ltd.",
-      "cmp": 1695.0,
-      "high52": 2021.5,
-      "low52": 1423.1,
-      "changePct": 0.0,
-      "downFromHighPct": -16.15,
-      "aboveLowPct": 19.11,
-      "status": "Corrected",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 56.2,
-      "signal": "Neutral / Stable",
-      "rank": 126
-    },
-    {
-      "symbol": "NAVA",
-      "stockName": "Nava Ltd.",
-      "cmp": 539.8,
-      "high52": 739.4,
-      "low52": 456.0,
-      "changePct": 0.77,
-      "downFromHighPct": -26.99,
-      "aboveLowPct": 18.38,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 56.0,
-      "signal": "Neutral / Stable",
-      "rank": 127
-    },
-    {
-      "symbol": "MOTHERSON",
-      "stockName": "Samvardhana Motherson International Ltd.",
-      "cmp": 164.52,
-      "high52": 173.27,
-      "low52": 102.82,
-      "changePct": -1.49,
-      "downFromHighPct": -5.05,
-      "aboveLowPct": 60.01,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY AUTO",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 55.9,
-      "signal": "Neutral / Stable",
-      "rank": 128
-    },
-    {
-      "symbol": "APLAPOLLO",
-      "stockName": "APL Apollo Tubes Ltd.",
-      "cmp": 1566.8,
-      "high52": 2312.3,
-      "low52": 1342.2,
-      "changePct": 0.44,
-      "downFromHighPct": -32.24,
-      "aboveLowPct": 16.73,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY METAL",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 55.7,
-      "signal": "Neutral / Stable",
-      "rank": 129
-    },
-    {
-      "symbol": "WIPRO",
-      "stockName": "Wipro Ltd.",
-      "cmp": 201.03,
-      "high52": 273.1,
-      "low52": 156.79,
-      "changePct": 0.06,
-      "downFromHighPct": -26.39,
-      "aboveLowPct": 28.22,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY IT",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 55.4,
-      "signal": "Neutral / Stable",
-      "rank": 130
-    },
-    {
-      "symbol": "BRITANNIA",
-      "stockName": "Britannia Industries Ltd.",
-      "cmp": 4953.6,
-      "high52": 6271.0,
-      "low52": 4499.9,
-      "changePct": 0.19,
-      "downFromHighPct": -21.01,
-      "aboveLowPct": 10.08,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY FMCG",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 55.0,
-      "signal": "Neutral / Stable",
-      "rank": 131
-    },
-    {
-      "symbol": "OIL",
-      "stockName": "Oil India Ltd.",
-      "cmp": 434.0,
-      "high52": 531.0,
-      "low52": 395.6,
-      "changePct": 0.08,
-      "downFromHighPct": -18.27,
-      "aboveLowPct": 9.71,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 55.0,
-      "signal": "Neutral / Stable",
-      "rank": 132
-    },
-    {
       "symbol": "SOBHA",
       "stockName": "Sobha Ltd.",
-      "cmp": 1308.2,
+      "cmp": 1311.9,
       "high52": 1601.8,
       "low52": 1112.1,
-      "changePct": 0.38,
-      "downFromHighPct": -18.33,
-      "aboveLowPct": 17.63,
+      "changePct": 0.67,
+      "downFromHighPct": -18.1,
+      "aboveLowPct": 17.97,
       "status": "Corrected",
       "indices": [
         "NIFTY REALTY"
       ],
-      "strengthScore": 54.9,
+      "strengthScore": 60.7,
       "signal": "Neutral / Stable",
-      "rank": 133
+      "rank": 95
     },
     {
-      "symbol": "IDFCFIRSTB",
-      "stockName": "IDFC First Bank Ltd.",
-      "cmp": 83.46,
-      "high52": 89.61,
-      "low52": 58.08,
-      "changePct": -0.62,
-      "downFromHighPct": -6.86,
-      "aboveLowPct": 43.7,
+      "symbol": "BANKBARODA",
+      "stockName": "Bank of Baroda",
+      "cmp": 292.25,
+      "high52": 325.5,
+      "low52": 223.82,
+      "changePct": -0.07,
+      "downFromHighPct": -10.22,
+      "aboveLowPct": 30.57,
       "status": "Mid Range",
-      "indices": [
-        "NIFTY BANK",
-        "NIFTY MIDCAP 50",
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 54.8,
-      "signal": "Neutral / Stable",
-      "rank": 134
-    },
-    {
-      "symbol": "JSL",
-      "stockName": "Jindal Stainless Ltd.",
-      "cmp": 712.25,
-      "high52": 884.0,
-      "low52": 652.25,
-      "changePct": 0.48,
-      "downFromHighPct": -19.43,
-      "aboveLowPct": 9.2,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY METAL"
-      ],
-      "strengthScore": 54.6,
-      "signal": "Neutral / Stable",
-      "rank": 135
-    },
-    {
-      "symbol": "CANBK",
-      "stockName": "Canara Bank",
-      "cmp": 133.65,
-      "high52": 162.89,
-      "low52": 114.63,
-      "changePct": -0.26,
-      "downFromHighPct": -17.95,
-      "aboveLowPct": 16.59,
-      "status": "Corrected",
       "indices": [
         "NIFTY 100",
         "NIFTY BANK",
         "NIFTY NEXT 50",
         "NIFTY PSU BANK"
       ],
-      "strengthScore": 54.4,
+      "strengthScore": 60.5,
       "signal": "Neutral / Stable",
-      "rank": 136
+      "rank": 96
     },
     {
-      "symbol": "PSB",
-      "stockName": "Punjab & Sind Bank",
-      "cmp": 21.19,
-      "high52": 29.79,
-      "low52": 18.0,
-      "changePct": 0.62,
-      "downFromHighPct": -28.87,
-      "aboveLowPct": 17.72,
+      "symbol": "ADANIPORTS",
+      "stockName": "Adani Ports and Special Economic Zone Ltd.",
+      "cmp": 1903.3,
+      "high52": 1979.0,
+      "low52": 1292.0,
+      "changePct": -0.2,
+      "downFromHighPct": -3.83,
+      "aboveLowPct": 47.31,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY INFRA"
+      ],
+      "strengthScore": 60.5,
+      "signal": "Neutral / Stable",
+      "rank": 97
+    },
+    {
+      "symbol": "BEL",
+      "stockName": "Bharat Electronics Ltd.",
+      "cmp": 410.9,
+      "high52": 473.45,
+      "low52": 354.55,
+      "changePct": 0.4,
+      "downFromHighPct": -13.21,
+      "aboveLowPct": 15.89,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50"
+      ],
+      "strengthScore": 60.4,
+      "signal": "Neutral / Stable",
+      "rank": 98
+    },
+    {
+      "symbol": "LUPIN",
+      "stockName": "Lupin Ltd.",
+      "cmp": 2111.7,
+      "high52": 2529.5,
+      "low52": 1892.9,
+      "changePct": 0.55,
+      "downFromHighPct": -16.52,
+      "aboveLowPct": 11.56,
       "status": "Corrected",
       "indices": [
-        "NIFTY PSU BANK"
+        "NIFTY MIDCAP 50",
+        "NIFTY PHARMA"
       ],
-      "strengthScore": 54.0,
+      "strengthScore": 60.4,
       "signal": "Neutral / Stable",
-      "rank": 137
+      "rank": 99
     },
     {
-      "symbol": "IOB",
-      "stockName": "Indian Overseas Bank",
-      "cmp": 30.09,
-      "high52": 38.02,
-      "low52": 28.32,
-      "changePct": 0.5,
-      "downFromHighPct": -20.86,
-      "aboveLowPct": 6.25,
+      "symbol": "NAVA",
+      "stockName": "Nava Ltd.",
+      "cmp": 539.95,
+      "high52": 739.4,
+      "low52": 456.0,
+      "changePct": 0.79,
+      "downFromHighPct": -26.97,
+      "aboveLowPct": 18.41,
       "status": "Corrected",
       "indices": [
-        "NIFTY PSU BANK"
+        "NIFTY ENERGY"
       ],
-      "strengthScore": 53.8,
+      "strengthScore": 60.2,
       "signal": "Neutral / Stable",
-      "rank": 138
+      "rank": 100
     },
     {
-      "symbol": "COALINDIA",
-      "stockName": "Coal India Ltd.",
-      "cmp": 390.2,
-      "high52": 491.25,
-      "low52": 373.35,
-      "changePct": -0.08,
-      "downFromHighPct": -20.57,
-      "aboveLowPct": 4.51,
-      "status": "Near 52W Low",
+      "symbol": "BAJFINANCE",
+      "stockName": "Bajaj Finance Ltd.",
+      "cmp": 1085.7,
+      "high52": 1176.4,
+      "low52": 787.9,
+      "changePct": -0.2,
+      "downFromHighPct": -7.71,
+      "aboveLowPct": 37.8,
+      "status": "Mid Range",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FINANCIAL SERVICES",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 60.0,
+      "signal": "Neutral / Stable",
+      "rank": 101
+    },
+    {
+      "symbol": "MCX",
+      "stockName": "Multi Commodity Exchange of India Ltd.",
+      "cmp": 4093.3,
+      "high52": 4137.7,
+      "low52": 1950.0,
+      "changePct": -0.55,
+      "downFromHighPct": -1.07,
+      "aboveLowPct": 109.91,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 59.8,
+      "signal": "Neutral / Stable",
+      "rank": 102
+    },
+    {
+      "symbol": "HINDALCO",
+      "stockName": "Hindalco Industries Ltd.",
+      "cmp": 926.9,
+      "high52": 1176.0,
+      "low52": 803.1,
+      "changePct": 0.24,
+      "downFromHighPct": -21.18,
+      "aboveLowPct": 15.42,
+      "status": "Corrected",
       "indices": [
         "NIFTY 100",
         "NIFTY 50",
         "NIFTY COMMODITIES",
-        "NIFTY ENERGY"
+        "NIFTY METAL"
       ],
-      "strengthScore": 53.7,
+      "strengthScore": 59.5,
       "signal": "Neutral / Stable",
-      "rank": 139
+      "rank": 103
+    },
+    {
+      "symbol": "DIXON",
+      "stockName": "Dixon Technologies (India) Ltd.",
+      "cmp": 13684.0,
+      "high52": 15000.0,
+      "low52": 9600.0,
+      "changePct": 0.13,
+      "downFromHighPct": -8.77,
+      "aboveLowPct": 42.54,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 59.5,
+      "signal": "Neutral / Stable",
+      "rank": 104
+    },
+    {
+      "symbol": "MPHASIS",
+      "stockName": "MphasiS Ltd.",
+      "cmp": 2471.0,
+      "high52": 2975.0,
+      "low52": 2013.0,
+      "changePct": 0.5,
+      "downFromHighPct": -16.94,
+      "aboveLowPct": 22.75,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY IT"
+      ],
+      "strengthScore": 59.1,
+      "signal": "Neutral / Stable",
+      "rank": 105
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "stockName": "JSW Steel Ltd.",
+      "cmp": 1349.0,
+      "high52": 1370.0,
+      "low52": 1073.2,
+      "changePct": -0.32,
+      "downFromHighPct": -1.53,
+      "aboveLowPct": 25.7,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY METAL",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 58.3,
+      "signal": "Neutral / Stable",
+      "rank": 106
+    },
+    {
+      "symbol": "INFY",
+      "stockName": "Infosys Ltd.",
+      "cmp": 1231.2,
+      "high52": 1728.0,
+      "low52": 980.4,
+      "changePct": 0.19,
+      "downFromHighPct": -28.75,
+      "aboveLowPct": 25.58,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY IT",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 58.0,
+      "signal": "Neutral / Stable",
+      "rank": 107
     },
     {
       "symbol": "TIINDIA",
       "stockName": "Tube Investments of India Ltd.",
-      "cmp": 2260.2,
+      "cmp": 2265.5,
       "high52": 3335.2,
       "low52": 2005.2,
-      "changePct": 0.47,
-      "downFromHighPct": -32.23,
-      "aboveLowPct": 12.72,
+      "changePct": 0.7,
+      "downFromHighPct": -32.07,
+      "aboveLowPct": 12.98,
       "status": "Deep Correction",
       "indices": [
         "NIFTY AUTO",
         "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 53.2,
+      "strengthScore": 57.9,
       "signal": "Neutral / Stable",
-      "rank": 140
+      "rank": 108
     },
     {
-      "symbol": "ADANIPORTS",
-      "stockName": "Adani Ports and Special Economic Zone Ltd.",
-      "cmp": 1901.0,
-      "high52": 1979.0,
-      "low52": 1292.0,
-      "changePct": -1.12,
-      "downFromHighPct": -3.94,
-      "aboveLowPct": 47.14,
-      "status": "Near 52W High",
+      "symbol": "CUMMINSIND",
+      "stockName": "Cummins India Ltd.",
+      "cmp": 4295.0,
+      "high52": 6100.0,
+      "low52": 3883.1,
+      "changePct": 0.5,
+      "downFromHighPct": -29.59,
+      "aboveLowPct": 10.61,
+      "status": "Corrected",
       "indices": [
         "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY INFRA"
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
       ],
-      "strengthScore": 53.0,
+      "strengthScore": 57.6,
       "signal": "Neutral / Stable",
-      "rank": 141
+      "rank": 109
     },
     {
-      "symbol": "BHARTIARTL",
-      "stockName": "Bharti Airtel Ltd.",
-      "cmp": 2041.0,
-      "high52": 2172.9,
-      "low52": 1726.3,
-      "changePct": -0.68,
-      "downFromHighPct": -6.07,
-      "aboveLowPct": 18.23,
+      "symbol": "HINDZINC",
+      "stockName": "Hindustan Zinc Ltd.",
+      "cmp": 550.3,
+      "high52": 733.0,
+      "low52": 482.0,
+      "changePct": 0.36,
+      "downFromHighPct": -24.92,
+      "aboveLowPct": 14.17,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY METAL",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 57.6,
+      "signal": "Neutral / Stable",
+      "rank": 110
+    },
+    {
+      "symbol": "M&M",
+      "stockName": "Mahindra & Mahindra Ltd.",
+      "cmp": 3397.7,
+      "high52": 3839.9,
+      "low52": 2744.3,
+      "changePct": -0.16,
+      "downFromHighPct": -11.52,
+      "aboveLowPct": 23.81,
       "status": "Mid Range",
       "indices": [
         "NIFTY 100",
         "NIFTY 50",
-        "NIFTY INFRA",
+        "NIFTY AUTO",
         "S&P BSE SENSEX"
       ],
-      "strengthScore": 52.8,
+      "strengthScore": 57.2,
       "signal": "Neutral / Stable",
-      "rank": 142
+      "rank": 111
     },
     {
-      "symbol": "PVRINOX",
-      "stockName": "PVR INOX Ltd.",
-      "cmp": 1669.4,
-      "high52": 1747.0,
-      "low52": 907.4,
-      "changePct": -1.55,
-      "downFromHighPct": -4.44,
-      "aboveLowPct": 83.98,
-      "status": "Near 52W High",
+      "symbol": "TMCV",
+      "stockName": "Tata Motors Ltd.",
+      "cmp": 420.75,
+      "high52": 509.0,
+      "low52": 353.5,
+      "changePct": 0.29,
+      "downFromHighPct": -17.34,
+      "aboveLowPct": 19.02,
+      "status": "Corrected",
       "indices": [
-        "NIFTY MEDIA"
+        "NIFTY 100",
+        "NIFTY NEXT 50"
       ],
-      "strengthScore": 52.4,
+      "strengthScore": 57.1,
       "signal": "Neutral / Stable",
-      "rank": 143
+      "rank": 112
     },
     {
-      "symbol": "WOCKPHARMA",
-      "stockName": "Wockhardt Ltd.",
-      "cmp": 2409.0,
-      "high52": 2596.0,
-      "low52": 1086.7,
-      "changePct": -3.72,
-      "downFromHighPct": -7.2,
-      "aboveLowPct": 121.68,
+      "symbol": "ALKEM",
+      "stockName": "Alkem Laboratories Ltd.",
+      "cmp": 5107.5,
+      "high52": 5933.5,
+      "low52": 4811.0,
+      "changePct": 0.49,
+      "downFromHighPct": -13.92,
+      "aboveLowPct": 6.16,
       "status": "Mid Range",
       "indices": [
         "NIFTY PHARMA"
       ],
-      "strengthScore": 52.2,
+      "strengthScore": 57.0,
       "signal": "Neutral / Stable",
-      "rank": 144
+      "rank": 113
+    },
+    {
+      "symbol": "ABREL",
+      "stockName": "Aditya Birla Real Estate Ltd.",
+      "cmp": 1260.5,
+      "high52": 1769.0,
+      "low52": 995.0,
+      "changePct": 0.57,
+      "downFromHighPct": -28.75,
+      "aboveLowPct": 26.68,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY REALTY"
+      ],
+      "strengthScore": 57.0,
+      "signal": "Neutral / Stable",
+      "rank": 114
+    },
+    {
+      "symbol": "ADANIENT",
+      "stockName": "Adani Enterprises Ltd.",
+      "cmp": 2564.0,
+      "high52": 3245.0,
+      "low52": 1753.0,
+      "changePct": -0.11,
+      "downFromHighPct": -20.99,
+      "aboveLowPct": 46.26,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY METAL"
+      ],
+      "strengthScore": 56.9,
+      "signal": "Neutral / Stable",
+      "rank": 115
+    },
+    {
+      "symbol": "PVRINOX",
+      "stockName": "PVR INOX Ltd.",
+      "cmp": 1686.9,
+      "high52": 1747.0,
+      "low52": 907.4,
+      "changePct": -0.51,
+      "downFromHighPct": -3.44,
+      "aboveLowPct": 85.9,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY MEDIA"
+      ],
+      "strengthScore": 56.8,
+      "signal": "Neutral / Stable",
+      "rank": 116
+    },
+    {
+      "symbol": "MARUTI",
+      "stockName": "Maruti Suzuki India Ltd.",
+      "cmp": 13594.0,
+      "high52": 17370.0,
+      "low52": 10985.0,
+      "changePct": 0.02,
+      "downFromHighPct": -21.74,
+      "aboveLowPct": 23.75,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY AUTO",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 56.2,
+      "signal": "Neutral / Stable",
+      "rank": 117
+    },
+    {
+      "symbol": "MARICO",
+      "stockName": "Marico Ltd.",
+      "cmp": 940.85,
+      "high52": 950.5,
+      "low52": 708.3,
+      "changePct": -0.23,
+      "downFromHighPct": -1.02,
+      "aboveLowPct": 32.83,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY FMCG",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 56.0,
+      "signal": "Neutral / Stable",
+      "rank": 118
+    },
+    {
+      "symbol": "HCLTECH",
+      "stockName": "HCL Technologies Ltd.",
+      "cmp": 1548.1,
+      "high52": 1780.1,
+      "low52": 1030.0,
+      "changePct": -0.44,
+      "downFromHighPct": -13.03,
+      "aboveLowPct": 50.3,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY IT",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 55.8,
+      "signal": "Neutral / Stable",
+      "rank": 119
+    },
+    {
+      "symbol": "JSL",
+      "stockName": "Jindal Stainless Ltd.",
+      "cmp": 712.4,
+      "high52": 884.0,
+      "low52": 652.25,
+      "changePct": 0.5,
+      "downFromHighPct": -19.41,
+      "aboveLowPct": 9.22,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY METAL"
+      ],
+      "strengthScore": 55.8,
+      "signal": "Neutral / Stable",
+      "rank": 120
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "stockName": "Muthoot Finance Ltd.",
+      "cmp": 2628.8,
+      "high52": 4149.5,
+      "low52": 2305.0,
+      "changePct": 0.34,
+      "downFromHighPct": -36.65,
+      "aboveLowPct": 14.05,
+      "status": "Deep Correction",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 55.7,
+      "signal": "Neutral / Stable",
+      "rank": 121
+    },
+    {
+      "symbol": "SIEMENS",
+      "stockName": "Siemens Ltd.",
+      "cmp": 3689.3,
+      "high52": 4149.4,
+      "low52": 2826.0,
+      "changePct": -0.18,
+      "downFromHighPct": -11.09,
+      "aboveLowPct": 30.55,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY ENERGY",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 55.4,
+      "signal": "Neutral / Stable",
+      "rank": 122
+    },
+    {
+      "symbol": "OFSS",
+      "stockName": "Oracle Financial Services Software Ltd.",
+      "cmp": 9750.0,
+      "high52": 12540.0,
+      "low52": 6234.5,
+      "changePct": 0.06,
+      "downFromHighPct": -22.25,
+      "aboveLowPct": 56.39,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY IT"
+      ],
+      "strengthScore": 55.4,
+      "signal": "Neutral / Stable",
+      "rank": 123
+    },
+    {
+      "symbol": "SAIL",
+      "stockName": "Steel Authority of India Ltd.",
+      "cmp": 162.05,
+      "high52": 209.7,
+      "low52": 124.0,
+      "changePct": 0.31,
+      "downFromHighPct": -22.72,
+      "aboveLowPct": 30.69,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY METAL"
+      ],
+      "strengthScore": 55.4,
+      "signal": "Neutral / Stable",
+      "rank": 124
+    },
+    {
+      "symbol": "PIDILITIND",
+      "stockName": "Pidilite Industries Ltd.",
+      "cmp": 1568.6,
+      "high52": 1707.5,
+      "low52": 1259.0,
+      "changePct": -0.18,
+      "downFromHighPct": -8.13,
+      "aboveLowPct": 24.59,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 55.3,
+      "signal": "Neutral / Stable",
+      "rank": 125
+    },
+    {
+      "symbol": "LLOYDSME",
+      "stockName": "Lloyds Metals And Energy Ltd.",
+      "cmp": 1563.4,
+      "high52": 2125.0,
+      "low52": 1042.9,
+      "changePct": 0.13,
+      "downFromHighPct": -26.43,
+      "aboveLowPct": 49.91,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY METAL"
+      ],
+      "strengthScore": 54.8,
+      "signal": "Neutral / Stable",
+      "rank": 126
+    },
+    {
+      "symbol": "UCOBANK",
+      "stockName": "UCO Bank",
+      "cmp": 24.03,
+      "high52": 31.25,
+      "low52": 21.34,
+      "changePct": 0.42,
+      "downFromHighPct": -23.1,
+      "aboveLowPct": 12.61,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY PSU BANK"
+      ],
+      "strengthScore": 54.1,
+      "signal": "Neutral / Stable",
+      "rank": 127
+    },
+    {
+      "symbol": "TATACAP",
+      "stockName": "Tata Capital Ltd.",
+      "cmp": 338.15,
+      "high52": 390.2,
+      "low52": 296.0,
+      "changePct": 0.07,
+      "downFromHighPct": -13.34,
+      "aboveLowPct": 14.24,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 53.9,
+      "signal": "Neutral / Stable",
+      "rank": 128
+    },
+    {
+      "symbol": "GLENMARK",
+      "stockName": "Glenmark Pharmaceuticals Ltd.",
+      "cmp": 2963.4,
+      "high52": 3041.5,
+      "low52": 1842.0,
+      "changePct": -0.72,
+      "downFromHighPct": -2.57,
+      "aboveLowPct": 60.88,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY MIDCAP 50",
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 53.5,
+      "signal": "Neutral / Stable",
+      "rank": 129
+    },
+    {
+      "symbol": "INDIANB",
+      "stockName": "Indian Bank",
+      "cmp": 924.5,
+      "high52": 1000.9,
+      "low52": 764.05,
+      "changePct": 0.05,
+      "downFromHighPct": -7.63,
+      "aboveLowPct": 21.0,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY PSU BANK"
+      ],
+      "strengthScore": 53.5,
+      "signal": "Neutral / Stable",
+      "rank": 130
+    },
+    {
+      "symbol": "IOB",
+      "stockName": "Indian Overseas Bank",
+      "cmp": 30.2,
+      "high52": 38.02,
+      "low52": 28.32,
+      "changePct": 0.37,
+      "downFromHighPct": -20.57,
+      "aboveLowPct": 6.64,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY PSU BANK"
+      ],
+      "strengthScore": 53.0,
+      "signal": "Neutral / Stable",
+      "rank": 131
+    },
+    {
+      "symbol": "NTPC",
+      "stockName": "NTPC Ltd.",
+      "cmp": 322.35,
+      "high52": 414.4,
+      "low52": 292.05,
+      "changePct": -0.05,
+      "downFromHighPct": -22.21,
+      "aboveLowPct": 10.37,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 52.9,
+      "signal": "Neutral / Stable",
+      "rank": 132
+    },
+    {
+      "symbol": "PFC",
+      "stockName": "Power Finance Corporation Ltd.",
+      "cmp": 321.8,
+      "high52": 486.5,
+      "low52": 310.3,
+      "changePct": 0.22,
+      "downFromHighPct": -33.85,
+      "aboveLowPct": 3.71,
+      "status": "Near 52W Low",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 52.7,
+      "signal": "Neutral / Stable",
+      "rank": 133
+    },
+    {
+      "symbol": "VEDL",
+      "stockName": "Vedanta Ltd.",
+      "cmp": 244.46,
+      "high52": 795.0,
+      "low52": 221.6,
+      "changePct": 0.87,
+      "downFromHighPct": -69.25,
+      "aboveLowPct": 10.32,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY METAL",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 52.4,
+      "signal": "Neutral / Stable",
+      "rank": 134
+    },
+    {
+      "symbol": "NHPC",
+      "stockName": "NHPC Ltd.",
+      "cmp": 79.36,
+      "high52": 86.83,
+      "low52": 68.79,
+      "changePct": -0.3,
+      "downFromHighPct": -8.6,
+      "aboveLowPct": 15.37,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 52.4,
+      "signal": "Neutral / Stable",
+      "rank": 135
     },
     {
       "symbol": "CASTROLIND",
       "stockName": "Castrol India Ltd.",
-      "cmp": 191.04,
+      "cmp": 191.25,
       "high52": 203.4,
       "low52": 170.1,
-      "changePct": -0.18,
-      "downFromHighPct": -6.08,
-      "aboveLowPct": 12.31,
+      "changePct": 0.04,
+      "downFromHighPct": -5.97,
+      "aboveLowPct": 12.43,
       "status": "Mid Range",
       "indices": [
         "NIFTY ENERGY"
       ],
-      "strengthScore": 50.9,
+      "strengthScore": 52.2,
       "signal": "Neutral / Stable",
+      "rank": 136
+    },
+    {
+      "symbol": "BRITANNIA",
+      "stockName": "Britannia Industries Ltd.",
+      "cmp": 4907.0,
+      "high52": 6271.0,
+      "low52": 4499.9,
+      "changePct": 0.06,
+      "downFromHighPct": -21.75,
+      "aboveLowPct": 9.05,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY FMCG",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 52.1,
+      "signal": "Neutral / Stable",
+      "rank": 137
+    },
+    {
+      "symbol": "YESBANK",
+      "stockName": "Yes Bank Ltd.",
+      "cmp": 17.75,
+      "high52": 25.78,
+      "low52": 15.1,
+      "changePct": 0.11,
+      "downFromHighPct": -31.15,
+      "aboveLowPct": 17.55,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY BANK",
+        "NIFTY MIDCAP 50",
+        "NIFTY PVT BANK"
+      ],
+      "strengthScore": 51.7,
+      "signal": "Neutral / Stable",
+      "rank": 138
+    },
+    {
+      "symbol": "FORTIS",
+      "stockName": "Fortis Healthcare Ltd.",
+      "cmp": 883.8,
+      "high52": 1010.1,
+      "low52": 704.95,
+      "changePct": -0.23,
+      "downFromHighPct": -12.5,
+      "aboveLowPct": 25.37,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 50.8,
+      "signal": "Neutral / Stable",
+      "rank": 139
+    },
+    {
+      "symbol": "HAVELLS",
+      "stockName": "Havells India Ltd.",
+      "cmp": 1118.3,
+      "high52": 1514.7,
+      "low52": 999.2,
+      "changePct": 0.3,
+      "downFromHighPct": -26.17,
+      "aboveLowPct": 11.92,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 50.5,
+      "signal": "Neutral / Stable",
+      "rank": 140
+    },
+    {
+      "symbol": "CIPLA",
+      "stockName": "Cipla Ltd.",
+      "cmp": 1488.7,
+      "high52": 1539.7,
+      "low52": 1165.7,
+      "changePct": -0.68,
+      "downFromHighPct": -3.31,
+      "aboveLowPct": 27.71,
+      "status": "Near 52W High",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 50.3,
+      "signal": "Neutral / Stable",
+      "rank": 141
+    },
+    {
+      "symbol": "HDFCBANK",
+      "stockName": "HDFC Bank Ltd.",
+      "cmp": 866.1,
+      "high52": 1006.4,
+      "low52": 669.2,
+      "changePct": -0.55,
+      "downFromHighPct": -13.94,
+      "aboveLowPct": 29.42,
+      "status": "Mid Range",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY BANK",
+        "NIFTY FINANCIAL SERVICES",
+        "NIFTY PVT BANK"
+      ],
+      "strengthScore": 50.2,
+      "signal": "Neutral / Stable",
+      "rank": 142
+    },
+    {
+      "symbol": "IOC",
+      "stockName": "Indian Oil Corporation Ltd.",
+      "cmp": 147.22,
+      "high52": 188.96,
+      "low52": 124.92,
+      "changePct": -0.32,
+      "downFromHighPct": -22.09,
+      "aboveLowPct": 17.85,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 49.9,
+      "signal": "Weak / Corrected",
+      "rank": 143
+    },
+    {
+      "symbol": "TATASTEEL",
+      "stockName": "Tata Steel Ltd.",
+      "cmp": 165.4,
+      "high52": 224.4,
+      "low52": 156.7,
+      "changePct": -0.12,
+      "downFromHighPct": -26.29,
+      "aboveLowPct": 5.55,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY METAL",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 49.8,
+      "signal": "Weak / Corrected",
+      "rank": 144
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "stockName": "Adani Green Energy Ltd.",
+      "cmp": 1201.7,
+      "high52": 1631.5,
+      "low52": 765.0,
+      "changePct": -0.73,
+      "downFromHighPct": -26.34,
+      "aboveLowPct": 57.08,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 49.4,
+      "signal": "Weak / Corrected",
       "rank": 145
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "stockName": "Bajaj Finserv Ltd.",
+      "cmp": 1826.3,
+      "high52": 2118.5,
+      "low52": 1597.0,
+      "changePct": -0.44,
+      "downFromHighPct": -13.79,
+      "aboveLowPct": 14.36,
+      "status": "Mid Range",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FINANCIAL SERVICES",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 49.1,
+      "signal": "Weak / Corrected",
+      "rank": 146
+    },
+    {
+      "symbol": "ENRIN",
+      "stockName": "Siemens Energy India Ltd.",
+      "cmp": 3324.0,
+      "high52": 3968.0,
+      "low52": 2115.0,
+      "changePct": -0.92,
+      "downFromHighPct": -16.23,
+      "aboveLowPct": 57.16,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY ENERGY",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 48.9,
+      "signal": "Weak / Corrected",
+      "rank": 147
+    },
+    {
+      "symbol": "THERMAX",
+      "stockName": "Thermax Ltd.",
+      "cmp": 2765.5,
+      "high52": 5277.8,
+      "low52": 2648.0,
+      "changePct": 0.72,
+      "downFromHighPct": -47.6,
+      "aboveLowPct": 4.44,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 48.9,
+      "signal": "Weak / Corrected",
+      "rank": 148
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "stockName": "Bajaj Holdings & Investment Ltd.",
+      "cmp": 11550.0,
+      "high52": 12899.0,
+      "low52": 8588.0,
+      "changePct": -0.46,
+      "downFromHighPct": -10.46,
+      "aboveLowPct": 34.49,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 48.7,
+      "signal": "Weak / Corrected",
+      "rank": 149
+    },
+    {
+      "symbol": "NESTLEIND",
+      "stockName": "Nestle India Ltd.",
+      "cmp": 1300.7,
+      "high52": 1553.0,
+      "low52": 1147.4,
+      "changePct": -0.41,
+      "downFromHighPct": -16.25,
+      "aboveLowPct": 13.36,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FMCG",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 48.6,
+      "signal": "Weak / Corrected",
+      "rank": 150
+    },
+    {
+      "symbol": "ONGC",
+      "stockName": "Oil & Natural Gas Corporation Ltd.",
+      "cmp": 224.68,
+      "high52": 307.5,
+      "low52": 218.53,
+      "changePct": -0.14,
+      "downFromHighPct": -26.93,
+      "aboveLowPct": 2.81,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA"
+      ],
+      "strengthScore": 48.5,
+      "signal": "Weak / Corrected",
+      "rank": 151
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "stockName": "Jindal Steel Ltd.",
+      "cmp": 1145.2,
+      "high52": 1306.2,
+      "low52": 977.1,
+      "changePct": -0.58,
+      "downFromHighPct": -12.33,
+      "aboveLowPct": 17.2,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY METAL",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 48.2,
+      "signal": "Weak / Corrected",
+      "rank": 152
+    },
+    {
+      "symbol": "GRASIM",
+      "stockName": "Grasim Industries Ltd.",
+      "cmp": 3093.1,
+      "high52": 3411.1,
+      "low52": 2502.5,
+      "changePct": -0.83,
+      "downFromHighPct": -9.32,
+      "aboveLowPct": 23.6,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY INFRA"
+      ],
+      "strengthScore": 48.2,
+      "signal": "Weak / Corrected",
+      "rank": 153
+    },
+    {
+      "symbol": "RELIANCE",
+      "stockName": "Reliance Industries Ltd.",
+      "cmp": 1321.4,
+      "high52": 1611.8,
+      "low52": 1152.2,
+      "changePct": -0.43,
+      "downFromHighPct": -18.02,
+      "aboveLowPct": 14.68,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 48.1,
+      "signal": "Weak / Corrected",
+      "rank": 154
+    },
+    {
+      "symbol": "HINDPETRO",
+      "stockName": "Hindustan Petroleum Corporation Ltd.",
+      "cmp": 386.45,
+      "high52": 508.45,
+      "low52": 316.2,
+      "changePct": -0.4,
+      "downFromHighPct": -23.99,
+      "aboveLowPct": 22.22,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 47.9,
+      "signal": "Weak / Corrected",
+      "rank": 155
+    },
+    {
+      "symbol": "ATGL",
+      "stockName": "Adani Total Gas Ltd.",
+      "cmp": 545.9,
+      "high52": 859.85,
+      "low52": 462.8,
+      "changePct": 0.26,
+      "downFromHighPct": -36.51,
+      "aboveLowPct": 17.96,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 47.7,
+      "signal": "Weak / Corrected",
+      "rank": 156
+    },
+    {
+      "symbol": "COALINDIA",
+      "stockName": "Coal India Ltd.",
+      "cmp": 389.8,
+      "high52": 491.25,
+      "low52": 373.35,
+      "changePct": -0.33,
+      "downFromHighPct": -20.65,
+      "aboveLowPct": 4.41,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 47.4,
+      "signal": "Weak / Corrected",
+      "rank": 157
+    },
+    {
+      "symbol": "PAYTM",
+      "stockName": "One 97 Communications Ltd.",
+      "cmp": 1705.6,
+      "high52": 1960.0,
+      "low52": 930.6,
+      "changePct": -1.69,
+      "downFromHighPct": -12.98,
+      "aboveLowPct": 83.28,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 47.4,
+      "signal": "Weak / Corrected",
+      "rank": 158
+    },
+    {
+      "symbol": "JSWENERGY",
+      "stockName": "JSW Energy Ltd.",
+      "cmp": 489.7,
+      "high52": 617.35,
+      "low52": 427.75,
+      "changePct": -0.32,
+      "downFromHighPct": -20.68,
+      "aboveLowPct": 14.48,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 47.3,
+      "signal": "Weak / Corrected",
+      "rank": 159
     },
     {
       "symbol": "MAZDOCK",
       "stockName": "Mazagoan Dock Shipbuilders Ltd.",
-      "cmp": 1944.7,
+      "cmp": 1949.0,
       "high52": 2810.0,
       "low52": 1687.5,
-      "changePct": 0.24,
-      "downFromHighPct": -30.79,
-      "aboveLowPct": 15.24,
+      "changePct": 0.05,
+      "downFromHighPct": -30.64,
+      "aboveLowPct": 15.5,
       "status": "Deep Correction",
       "indices": [
         "NIFTY 100",
         "NIFTY NEXT 50"
       ],
-      "strengthScore": 50.8,
-      "signal": "Neutral / Stable",
-      "rank": 146
-    },
-    {
-      "symbol": "JSWENERGY",
-      "stockName": "JSW Energy Ltd.",
-      "cmp": 488.8,
-      "high52": 617.35,
-      "low52": 427.75,
-      "changePct": -0.24,
-      "downFromHighPct": -20.82,
-      "aboveLowPct": 14.27,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 50.7,
-      "signal": "Neutral / Stable",
-      "rank": 147
-    },
-    {
-      "symbol": "SHREECEM",
-      "stockName": "Shree Cement Ltd.",
-      "cmp": 24000.0,
-      "high52": 28090.0,
-      "low52": 21355.0,
-      "changePct": 0.0,
-      "downFromHighPct": -14.56,
-      "aboveLowPct": 12.39,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY COMMODITIES"
-      ],
-      "strengthScore": 50.5,
-      "signal": "Neutral / Stable",
-      "rank": 148
-    },
-    {
-      "symbol": "TMPV",
-      "stockName": "Tata Motors Passenger Vehicles Ltd.",
-      "cmp": 261.45,
-      "high52": 408.0,
-      "low52": 251.5,
-      "changePct": 0.31,
-      "downFromHighPct": -35.92,
-      "aboveLowPct": 3.96,
-      "status": "Near 52W Low",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY AUTO"
-      ],
-      "strengthScore": 50.4,
-      "signal": "Neutral / Stable",
-      "rank": 149
-    },
-    {
-      "symbol": "TIPSMUSIC",
-      "stockName": "Tips Music Ltd.",
-      "cmp": 797.9,
-      "high52": 834.5,
-      "low52": 481.15,
-      "changePct": -1.4,
-      "downFromHighPct": -4.39,
-      "aboveLowPct": 65.83,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY MEDIA"
-      ],
-      "strengthScore": 50.0,
-      "signal": "Neutral / Stable",
-      "rank": 150
-    },
-    {
-      "symbol": "OFSS",
-      "stockName": "Oracle Financial Services Software Ltd.",
-      "cmp": 9700.0,
-      "high52": 12540.0,
-      "low52": 6234.5,
-      "changePct": -0.45,
-      "downFromHighPct": -22.65,
-      "aboveLowPct": 55.59,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY IT"
-      ],
-      "strengthScore": 49.7,
-      "signal": "Weak / Corrected",
-      "rank": 151
-    },
-    {
-      "symbol": "AXISBANK",
-      "stockName": "Axis Bank Ltd.",
-      "cmp": 1430.3,
-      "high52": 1462.7,
-      "low52": 1150.3,
-      "changePct": -1.63,
-      "downFromHighPct": -2.22,
-      "aboveLowPct": 24.34,
-      "status": "Near 52W High",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY BANK",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 49.6,
-      "signal": "Weak / Corrected",
-      "rank": 152
-    },
-    {
-      "symbol": "MGL",
-      "stockName": "Mahanagar Gas Ltd.",
-      "cmp": 1067.4,
-      "high52": 1252.0,
-      "low52": 900.0,
-      "changePct": -0.16,
-      "downFromHighPct": -14.74,
-      "aboveLowPct": 18.6,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 49.6,
-      "signal": "Weak / Corrected",
-      "rank": 153
-    },
-    {
-      "symbol": "POWERGRID",
-      "stockName": "Power Grid Corporation of India Ltd.",
-      "cmp": 264.0,
-      "high52": 324.95,
-      "low52": 242.3,
-      "changePct": -0.49,
-      "downFromHighPct": -18.76,
-      "aboveLowPct": 8.96,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 49.3,
-      "signal": "Weak / Corrected",
-      "rank": 154
-    },
-    {
-      "symbol": "TORNTPHARM",
-      "stockName": "Torrent Pharmaceuticals Ltd.",
-      "cmp": 4940.5,
-      "high52": 5250.0,
-      "low52": 3695.0,
-      "changePct": -1.22,
-      "downFromHighPct": -5.9,
-      "aboveLowPct": 33.71,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50",
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 49.3,
-      "signal": "Weak / Corrected",
-      "rank": 155
-    },
-    {
-      "symbol": "AUBANK",
-      "stockName": "AU Small Finance Bank Ltd.",
-      "cmp": 968.5,
-      "high52": 1144.1,
-      "low52": 831.65,
-      "changePct": -0.34,
-      "downFromHighPct": -15.35,
-      "aboveLowPct": 16.46,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY BANK",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 49.2,
-      "signal": "Weak / Corrected",
-      "rank": 156
-    },
-    {
-      "symbol": "IDEA",
-      "stockName": "Vodafone Idea Ltd.",
-      "cmp": 11.97,
-      "high52": 15.79,
-      "low52": 8.13,
-      "changePct": -0.5,
-      "downFromHighPct": -24.19,
-      "aboveLowPct": 47.23,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 48.8,
-      "signal": "Weak / Corrected",
-      "rank": 157
-    },
-    {
-      "symbol": "NMDC",
-      "stockName": "NMDC Ltd.",
-      "cmp": 67.8,
-      "high52": 97.49,
-      "low52": 65.15,
-      "changePct": -0.0,
-      "downFromHighPct": -30.45,
-      "aboveLowPct": 4.07,
-      "status": "Near 52W Low",
-      "indices": [
-        "NIFTY COMMODITIES",
-        "NIFTY METAL",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 48.6,
-      "signal": "Weak / Corrected",
-      "rank": 158
-    },
-    {
-      "symbol": "NAZARA",
-      "stockName": "Nazara Technologies Ltd.",
-      "cmp": 385.7,
-      "high52": 435.25,
-      "low52": 215.7,
-      "changePct": -1.82,
-      "downFromHighPct": -11.38,
-      "aboveLowPct": 78.81,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MEDIA"
-      ],
-      "strengthScore": 48.4,
-      "signal": "Weak / Corrected",
-      "rank": 159
-    },
-    {
-      "symbol": "NTPCGREEN",
-      "stockName": "NTPC Green Energy Ltd.",
-      "cmp": 81.7,
-      "high52": 119.95,
-      "low52": 79.0,
-      "changePct": 0.43,
-      "downFromHighPct": -31.89,
-      "aboveLowPct": 3.42,
-      "status": "Near 52W Low",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 48.3,
+      "strengthScore": 47.2,
       "signal": "Weak / Corrected",
       "rank": 160
     },
     {
-      "symbol": "ITC",
-      "stockName": "ITC Ltd.",
-      "cmp": 302.85,
-      "high52": 409.5,
-      "low52": 252.8,
-      "changePct": -0.54,
-      "downFromHighPct": -26.04,
-      "aboveLowPct": 19.8,
+      "symbol": "PSB",
+      "stockName": "Punjab & Sind Bank",
+      "cmp": 21.21,
+      "high52": 29.79,
+      "low52": 18.0,
+      "changePct": 0.09,
+      "downFromHighPct": -28.8,
+      "aboveLowPct": 17.83,
       "status": "Corrected",
       "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FMCG",
-        "S&P BSE SENSEX"
+        "NIFTY PSU BANK"
       ],
-      "strengthScore": 47.7,
+      "strengthScore": 47.2,
       "signal": "Weak / Corrected",
       "rank": 161
     },
     {
-      "symbol": "THERMAX",
-      "stockName": "Thermax Ltd.",
-      "cmp": 2768.5,
-      "high52": 5277.8,
-      "low52": 2648.0,
-      "changePct": 0.83,
-      "downFromHighPct": -47.54,
-      "aboveLowPct": 4.55,
-      "status": "Near 52W Low",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 47.0,
-      "signal": "Weak / Corrected",
-      "rank": 162
-    },
-    {
-      "symbol": "COLPAL",
-      "stockName": "Colgate Palmolive (India) Ltd.",
-      "cmp": 1730.0,
-      "high52": 2301.6,
-      "low52": 1563.9,
-      "changePct": 0.0,
-      "downFromHighPct": -24.83,
-      "aboveLowPct": 10.62,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY FMCG"
-      ],
-      "strengthScore": 46.7,
-      "signal": "Weak / Corrected",
-      "rank": 163
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "stockName": "Max Healthcare Institute Ltd.",
-      "cmp": 1070.0,
-      "high52": 1167.9,
-      "low52": 797.0,
-      "changePct": -1.72,
-      "downFromHighPct": -8.38,
-      "aboveLowPct": 34.25,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY INFRA"
-      ],
-      "strengthScore": 46.6,
-      "signal": "Weak / Corrected",
-      "rank": 164
-    },
-    {
       "symbol": "RECLTD",
       "stockName": "REC Ltd.",
-      "cmp": 294.9,
+      "cmp": 295.5,
       "high52": 387.8,
       "low52": 281.9,
-      "changePct": -0.37,
-      "downFromHighPct": -23.96,
-      "aboveLowPct": 4.61,
+      "changePct": -0.17,
+      "downFromHighPct": -23.8,
+      "aboveLowPct": 4.82,
       "status": "Near 52W Low",
       "indices": [
         "FINNIFTY",
         "NIFTY FINANCIAL SERVICES",
         "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 46.5,
+      "strengthScore": 46.9,
+      "signal": "Weak / Corrected",
+      "rank": 162
+    },
+    {
+      "symbol": "TATACONSUM",
+      "stockName": "Tata Consumer Products Ltd.",
+      "cmp": 1146.5,
+      "high52": 1282.7,
+      "low52": 916.0,
+      "changePct": -0.72,
+      "downFromHighPct": -10.62,
+      "aboveLowPct": 25.16,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FMCG"
+      ],
+      "strengthScore": 46.8,
+      "signal": "Weak / Corrected",
+      "rank": 163
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "stockName": "Hindustan Unilever Ltd.",
+      "cmp": 2227.0,
+      "high52": 2479.6,
+      "low52": 1758.2,
+      "changePct": -1.17,
+      "downFromHighPct": -10.19,
+      "aboveLowPct": 26.66,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY FMCG",
+        "S&P BSE SENSEX"
+      ],
+      "strengthScore": 46.7,
+      "signal": "Weak / Corrected",
+      "rank": 164
+    },
+    {
+      "symbol": "AUBANK",
+      "stockName": "AU Small Finance Bank Ltd.",
+      "cmp": 967.8,
+      "high52": 1144.1,
+      "low52": 831.65,
+      "changePct": -0.33,
+      "downFromHighPct": -15.41,
+      "aboveLowPct": 16.37,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY BANK",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 46.4,
       "signal": "Weak / Corrected",
       "rank": 165
     },
     {
-      "symbol": "ONGC",
-      "stockName": "Oil & Natural Gas Corporation Ltd.",
-      "cmp": 225.0,
-      "high52": 307.5,
-      "low52": 218.53,
-      "changePct": -0.43,
-      "downFromHighPct": -26.83,
-      "aboveLowPct": 2.96,
-      "status": "Near 52W Low",
+      "symbol": "ITC",
+      "stockName": "ITC Ltd.",
+      "cmp": 300.55,
+      "high52": 409.5,
+      "low52": 252.8,
+      "changePct": -0.41,
+      "downFromHighPct": -26.61,
+      "aboveLowPct": 18.89,
+      "status": "Corrected",
       "indices": [
         "NIFTY 100",
         "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA"
+        "NIFTY FMCG",
+        "S&P BSE SENSEX"
       ],
-      "strengthScore": 46.5,
+      "strengthScore": 46.1,
       "signal": "Weak / Corrected",
       "rank": 166
     },
     {
-      "symbol": "SBILIFE",
-      "stockName": "SBI Life Insurance Company Ltd.",
-      "cmp": 1812.8,
-      "high52": 2132.0,
-      "low52": 1607.7,
-      "changePct": -1.05,
-      "downFromHighPct": -14.97,
-      "aboveLowPct": 12.76,
+      "symbol": "UNITDSPR",
+      "stockName": "United Spirits Ltd.",
+      "cmp": 1466.9,
+      "high52": 1563.4,
+      "low52": 1210.8,
+      "changePct": -0.68,
+      "downFromHighPct": -6.17,
+      "aboveLowPct": 21.15,
       "status": "Mid Range",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FINANCIAL SERVICES"
-      ],
-      "strengthScore": 46.3,
-      "signal": "Weak / Corrected",
-      "rank": 167
-    },
-    {
-      "symbol": "CUMMINSIND",
-      "stockName": "Cummins India Ltd.",
-      "cmp": 4307.1,
-      "high52": 6100.0,
-      "low52": 3883.1,
-      "changePct": -0.3,
-      "downFromHighPct": -29.39,
-      "aboveLowPct": 10.92,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 46.3,
-      "signal": "Weak / Corrected",
-      "rank": 168
-    },
-    {
-      "symbol": "RBLBANK",
-      "stockName": "RBL Bank Ltd.",
-      "cmp": 410.9,
-      "high52": 429.6,
-      "low52": 287.2,
-      "changePct": -1.42,
-      "downFromHighPct": -4.35,
-      "aboveLowPct": 43.07,
-      "status": "Near 52W High",
-      "indices": [
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 45.8,
-      "signal": "Weak / Corrected",
-      "rank": 169
-    },
-    {
-      "symbol": "LICHSGFIN",
-      "stockName": "LIC Housing Finance Ltd.",
-      "cmp": 603.05,
-      "high52": 625.8,
-      "low52": 458.9,
-      "changePct": -1.55,
-      "downFromHighPct": -3.64,
-      "aboveLowPct": 31.41,
-      "status": "Near 52W High",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY FINANCIAL SERVICES"
-      ],
-      "strengthScore": 45.7,
-      "signal": "Weak / Corrected",
-      "rank": 170
-    },
-    {
-      "symbol": "UBL",
-      "stockName": "United Breweries Ltd.",
-      "cmp": 1278.0,
-      "high52": 1779.1,
-      "low52": 1128.6,
-      "changePct": -0.04,
-      "downFromHighPct": -28.17,
-      "aboveLowPct": 13.24,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY FMCG"
-      ],
-      "strengthScore": 45.7,
-      "signal": "Weak / Corrected",
-      "rank": 171
-    },
-    {
-      "symbol": "HINDZINC",
-      "stockName": "Hindustan Zinc Ltd.",
-      "cmp": 550.1,
-      "high52": 733.0,
-      "low52": 482.0,
-      "changePct": -0.49,
-      "downFromHighPct": -24.95,
-      "aboveLowPct": 14.13,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY METAL",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 45.6,
-      "signal": "Weak / Corrected",
-      "rank": 172
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "stockName": "Bajaj Holdings & Investment Ltd.",
-      "cmp": 11469.0,
-      "high52": 12899.0,
-      "low52": 8588.0,
-      "changePct": -1.15,
-      "downFromHighPct": -11.09,
-      "aboveLowPct": 33.55,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 45.5,
-      "signal": "Weak / Corrected",
-      "rank": 173
-    },
-    {
-      "symbol": "DABUR",
-      "stockName": "Dabur India Ltd.",
-      "cmp": 406.4,
-      "high52": 534.0,
-      "low52": 354.3,
-      "changePct": -0.39,
-      "downFromHighPct": -23.9,
-      "aboveLowPct": 14.71,
-      "status": "Corrected",
       "indices": [
         "NIFTY FMCG",
         "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 45.5,
+      "strengthScore": 45.6,
       "signal": "Weak / Corrected",
-      "rank": 174
+      "rank": 167
     },
     {
-      "symbol": "HDFCLIFE",
-      "stockName": "HDFC Life Insurance Company Ltd.",
-      "cmp": 581.95,
-      "high52": 782.2,
-      "low52": 508.05,
-      "changePct": -0.72,
-      "downFromHighPct": -25.6,
-      "aboveLowPct": 14.55,
+      "symbol": "NMDC",
+      "stockName": "NMDC Ltd.",
+      "cmp": 67.65,
+      "high52": 97.49,
+      "low52": 65.15,
+      "changePct": -0.12,
+      "downFromHighPct": -30.61,
+      "aboveLowPct": 3.84,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY METAL",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 45.5,
+      "signal": "Weak / Corrected",
+      "rank": 168
+    },
+    {
+      "symbol": "VAML",
+      "stockName": "Vedanta Aluminium Metal Ltd.",
+      "cmp": 400.35,
+      "high52": 537.0,
+      "low52": 334.0,
+      "changePct": -0.5,
+      "downFromHighPct": -25.45,
+      "aboveLowPct": 19.87,
       "status": "Corrected",
       "indices": [
-        "FINNIFTY",
         "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY FINANCIAL SERVICES"
+        "NIFTY COMMODITIES",
+        "NIFTY METAL",
+        "NIFTY NEXT 50"
       ],
       "strengthScore": 45.3,
       "signal": "Weak / Corrected",
-      "rank": 175
+      "rank": 169
     },
     {
-      "symbol": "TATAPOWER",
-      "stockName": "Tata Power Co. Ltd.",
-      "cmp": 327.5,
-      "high52": 464.9,
-      "low52": 319.1,
-      "changePct": -0.46,
-      "downFromHighPct": -29.55,
-      "aboveLowPct": 2.63,
-      "status": "Near 52W Low",
+      "symbol": "AJANTPHARM",
+      "stockName": "Ajanta Pharmaceuticals Ltd.",
+      "cmp": 3276.8,
+      "high52": 3796.0,
+      "low52": 2545.8,
+      "changePct": -0.4,
+      "downFromHighPct": -13.68,
+      "aboveLowPct": 28.71,
+      "status": "Mid Range",
       "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
+        "NIFTY PHARMA"
       ],
-      "strengthScore": 44.8,
+      "strengthScore": 45.1,
       "signal": "Weak / Corrected",
-      "rank": 176
+      "rank": 170
     },
     {
-      "symbol": "TRENT",
-      "stockName": "Trent Ltd.",
-      "cmp": 3285.0,
-      "high52": 4338.4,
-      "low52": 2183.67,
-      "changePct": -1.09,
-      "downFromHighPct": -24.28,
-      "aboveLowPct": 50.43,
-      "status": "Corrected",
+      "symbol": "NETWORK18",
+      "stockName": "Network18 Media & Investments Ltd.",
+      "cmp": 24.39,
+      "high52": 44.6,
+      "low52": 22.86,
+      "changePct": 0.37,
+      "downFromHighPct": -45.31,
+      "aboveLowPct": 6.69,
+      "status": "Deep Correction",
       "indices": [
-        "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY MEDIA"
       ],
       "strengthScore": 44.6,
       "signal": "Weak / Corrected",
-      "rank": 177
+      "rank": 171
     },
     {
-      "symbol": "RELIANCE",
-      "stockName": "Reliance Industries Ltd.",
-      "cmp": 1323.0,
-      "high52": 1611.8,
-      "low52": 1152.2,
-      "changePct": -1.19,
-      "downFromHighPct": -17.92,
-      "aboveLowPct": 14.82,
-      "status": "Corrected",
+      "symbol": "RBLBANK",
+      "stockName": "RBL Bank Ltd.",
+      "cmp": 412.25,
+      "high52": 429.6,
+      "low52": 287.2,
+      "changePct": -1.09,
+      "downFromHighPct": -4.04,
+      "aboveLowPct": 43.54,
+      "status": "Near 52W High",
       "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "S&P BSE SENSEX"
+        "NIFTY PVT BANK"
       ],
-      "strengthScore": 44.4,
+      "strengthScore": 44.5,
       "signal": "Weak / Corrected",
-      "rank": 178
+      "rank": 172
     },
     {
-      "symbol": "NLCINDIA",
-      "stockName": "NLC India Ltd.",
-      "cmp": 228.42,
-      "high52": 387.8,
-      "low52": 222.3,
-      "changePct": 0.37,
-      "downFromHighPct": -41.1,
-      "aboveLowPct": 2.75,
-      "status": "Near 52W Low",
+      "symbol": "LICHSGFIN",
+      "stockName": "LIC Housing Finance Ltd.",
+      "cmp": 603.3,
+      "high52": 625.8,
+      "low52": 458.9,
+      "changePct": -1.51,
+      "downFromHighPct": -3.6,
+      "aboveLowPct": 31.47,
+      "status": "Near 52W High",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "strengthScore": 44.3,
+      "signal": "Weak / Corrected",
+      "rank": 173
+    },
+    {
+      "symbol": "MGL",
+      "stockName": "Mahanagar Gas Ltd.",
+      "cmp": 1063.9,
+      "high52": 1252.0,
+      "low52": 900.0,
+      "changePct": -0.33,
+      "downFromHighPct": -15.02,
+      "aboveLowPct": 18.21,
+      "status": "Corrected",
       "indices": [
         "NIFTY ENERGY"
       ],
       "strengthScore": 44.3,
       "signal": "Weak / Corrected",
+      "rank": 174
+    },
+    {
+      "symbol": "UPL",
+      "stockName": "UPL Ltd.",
+      "cmp": 564.0,
+      "high52": 812.2,
+      "low52": 476.45,
+      "changePct": -0.18,
+      "downFromHighPct": -30.56,
+      "aboveLowPct": 18.38,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 44.1,
+      "signal": "Weak / Corrected",
+      "rank": 175
+    },
+    {
+      "symbol": "UBL",
+      "stockName": "United Breweries Ltd.",
+      "cmp": 1277.9,
+      "high52": 1779.1,
+      "low52": 1128.6,
+      "changePct": -0.05,
+      "downFromHighPct": -28.17,
+      "aboveLowPct": 13.23,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY FMCG"
+      ],
+      "strengthScore": 43.9,
+      "signal": "Weak / Corrected",
+      "rank": 176
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "stockName": "Anant Raj Ltd.",
+      "cmp": 452.35,
+      "high52": 649.0,
+      "low52": 403.0,
+      "changePct": -0.01,
+      "downFromHighPct": -30.3,
+      "aboveLowPct": 12.25,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY REALTY"
+      ],
+      "strengthScore": 43.5,
+      "signal": "Weak / Corrected",
+      "rank": 177
+    },
+    {
+      "symbol": "OIL",
+      "stockName": "Oil India Ltd.",
+      "cmp": 431.5,
+      "high52": 531.0,
+      "low52": 395.6,
+      "changePct": -0.5,
+      "downFromHighPct": -18.74,
+      "aboveLowPct": 9.07,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 43.1,
+      "signal": "Weak / Corrected",
+      "rank": 178
+    },
+    {
+      "symbol": "TRENT",
+      "stockName": "Trent Ltd.",
+      "cmp": 3290.1,
+      "high52": 4338.4,
+      "low52": 2183.67,
+      "changePct": -0.93,
+      "downFromHighPct": -24.16,
+      "aboveLowPct": 50.67,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY 50"
+      ],
+      "strengthScore": 42.4,
+      "signal": "Weak / Corrected",
       "rank": 179
     },
     {
-      "symbol": "SAIL",
-      "stockName": "Steel Authority of India Ltd.",
-      "cmp": 161.69,
-      "high52": 209.7,
-      "low52": 124.0,
-      "changePct": -0.5,
-      "downFromHighPct": -22.89,
-      "aboveLowPct": 30.4,
+      "symbol": "ASHOKLEY",
+      "stockName": "Ashok Leyland Ltd.",
+      "cmp": 151.22,
+      "high52": 215.42,
+      "low52": 138.03,
+      "changePct": -0.38,
+      "downFromHighPct": -29.8,
+      "aboveLowPct": 9.56,
       "status": "Corrected",
       "indices": [
-        "NIFTY METAL"
+        "NIFTY AUTO",
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 43.7,
+      "strengthScore": 42.1,
       "signal": "Weak / Corrected",
       "rank": 180
     },
     {
-      "symbol": "ADANIENT",
-      "stockName": "Adani Enterprises Ltd.",
-      "cmp": 2558.5,
-      "high52": 3245.0,
-      "low52": 1753.0,
-      "changePct": -2.12,
-      "downFromHighPct": -21.16,
-      "aboveLowPct": 45.95,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY METAL"
-      ],
-      "strengthScore": 43.6,
-      "signal": "Weak / Corrected",
-      "rank": 181
-    },
-    {
-      "symbol": "INDIANB",
-      "stockName": "Indian Bank",
-      "cmp": 918.85,
-      "high52": 1000.9,
-      "low52": 764.05,
-      "changePct": -0.91,
-      "downFromHighPct": -8.2,
-      "aboveLowPct": 20.26,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 43.5,
-      "signal": "Weak / Corrected",
-      "rank": 182
-    },
-    {
-      "symbol": "AJANTPHARM",
-      "stockName": "Ajanta Pharmaceuticals Ltd.",
-      "cmp": 3262.5,
-      "high52": 3796.0,
-      "low52": 2545.8,
-      "changePct": -0.83,
-      "downFromHighPct": -14.05,
-      "aboveLowPct": 28.15,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY PHARMA"
-      ],
-      "strengthScore": 43.3,
-      "signal": "Weak / Corrected",
-      "rank": 183
-    },
-    {
-      "symbol": "ADANIPOWER",
-      "stockName": "Adani Power Ltd.",
-      "cmp": 186.6,
-      "high52": 254.2,
-      "low52": 128.1,
-      "changePct": -5.64,
-      "downFromHighPct": -26.59,
-      "aboveLowPct": 45.67,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 43.2,
-      "signal": "Weak / Corrected",
-      "rank": 184
-    },
-    {
-      "symbol": "GMRAIRPORT",
-      "stockName": "GMR Airports Ltd.",
-      "cmp": 98.1,
-      "high52": 115.64,
-      "low52": 84.11,
-      "changePct": -0.55,
-      "downFromHighPct": -15.17,
-      "aboveLowPct": 16.63,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 43.0,
-      "signal": "Weak / Corrected",
-      "rank": 185
-    },
-    {
-      "symbol": "ABREL",
-      "stockName": "Aditya Birla Real Estate Ltd.",
-      "cmp": 1253.4,
-      "high52": 1769.0,
-      "low52": 995.0,
-      "changePct": -0.4,
-      "downFromHighPct": -29.15,
-      "aboveLowPct": 25.97,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY REALTY"
-      ],
-      "strengthScore": 42.7,
-      "signal": "Weak / Corrected",
-      "rank": 186
-    },
-    {
       "symbol": "DMART",
       "stockName": "Avenue Supermarts Ltd.",
-      "cmp": 3492.9,
+      "cmp": 3480.6,
       "high52": 4644.0,
       "low52": 3102.3,
-      "changePct": -0.54,
-      "downFromHighPct": -24.79,
-      "aboveLowPct": 12.59,
+      "changePct": -0.35,
+      "downFromHighPct": -25.05,
+      "aboveLowPct": 12.19,
       "status": "Corrected",
       "indices": [
         "NIFTY 100",
@@ -3484,200 +3377,52 @@
       ],
       "strengthScore": 41.8,
       "signal": "Weak / Corrected",
-      "rank": 187
+      "rank": 181
     },
     {
-      "symbol": "INDUSTOWER",
-      "stockName": "Indus Towers Ltd.",
-      "cmp": 380.55,
-      "high52": 481.5,
-      "low52": 355.55,
-      "changePct": -0.6,
-      "downFromHighPct": -20.97,
-      "aboveLowPct": 7.03,
+      "symbol": "POLYCAB",
+      "stockName": "Polycab India Ltd.",
+      "cmp": 7618.5,
+      "high52": 10126.0,
+      "low52": 6663.0,
+      "changePct": -0.39,
+      "downFromHighPct": -24.76,
+      "aboveLowPct": 14.34,
       "status": "Corrected",
       "indices": [
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
+        "NIFTY 100",
+        "NIFTY NEXT 50"
       ],
-      "strengthScore": 41.2,
+      "strengthScore": 41.6,
       "signal": "Weak / Corrected",
-      "rank": 188
+      "rank": 182
     },
     {
-      "symbol": "PATANJALI",
-      "stockName": "Patanjali Foods Ltd.",
-      "cmp": 399.2,
-      "high52": 582.35,
-      "low52": 328.2,
-      "changePct": -0.4,
-      "downFromHighPct": -31.45,
-      "aboveLowPct": 21.63,
+      "symbol": "GODFRYPHLP",
+      "stockName": "Godfrey Phillips India Ltd.",
+      "cmp": 1762.5,
+      "high52": 2938.0,
+      "low52": 1641.2,
+      "changePct": 0.09,
+      "downFromHighPct": -40.01,
+      "aboveLowPct": 7.39,
       "status": "Deep Correction",
       "indices": [
         "NIFTY FMCG"
       ],
-      "strengthScore": 41.1,
+      "strengthScore": 41.5,
       "signal": "Weak / Corrected",
-      "rank": 189
+      "rank": 183
     },
     {
-      "symbol": "TMCV",
-      "stockName": "Tata Motors Ltd.",
-      "cmp": 420.1,
-      "high52": 509.0,
-      "low52": 353.5,
-      "changePct": -1.11,
-      "downFromHighPct": -17.47,
-      "aboveLowPct": 18.84,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 41.0,
-      "signal": "Weak / Corrected",
-      "rank": 190
-    },
-    {
-      "symbol": "NAUKRI",
-      "stockName": "Info Edge (India) Ltd.",
-      "cmp": 1213.0,
-      "high52": 1391.0,
-      "low52": 908.3,
+      "symbol": "SBILIFE",
+      "stockName": "SBI Life Insurance Company Ltd.",
+      "cmp": 1793.0,
+      "high52": 2132.0,
+      "low52": 1607.7,
       "changePct": -1.54,
-      "downFromHighPct": -12.8,
-      "aboveLowPct": 33.55,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 40.8,
-      "signal": "Weak / Corrected",
-      "rank": 191
-    },
-    {
-      "symbol": "SUNTV",
-      "stockName": "Sun TV Network Ltd.",
-      "cmp": 635.25,
-      "high52": 713.85,
-      "low52": 447.2,
-      "changePct": -3.49,
-      "downFromHighPct": -11.01,
-      "aboveLowPct": 42.05,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY MEDIA"
-      ],
-      "strengthScore": 40.7,
-      "signal": "Weak / Corrected",
-      "rank": 192
-    },
-    {
-      "symbol": "VMM",
-      "stockName": "Vishal Mega Mart Ltd.",
-      "cmp": 87.86,
-      "high52": 139.5,
-      "low52": 84.16,
-      "changePct": -0.07,
-      "downFromHighPct": -37.02,
-      "aboveLowPct": 4.4,
-      "status": "Near 52W Low",
-      "indices": [
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 40.7,
-      "signal": "Weak / Corrected",
-      "rank": 193
-    },
-    {
-      "symbol": "UCOBANK",
-      "stockName": "UCO Bank",
-      "cmp": 23.93,
-      "high52": 31.25,
-      "low52": 21.34,
-      "changePct": -0.5,
-      "downFromHighPct": -23.42,
-      "aboveLowPct": 12.14,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY PSU BANK"
-      ],
-      "strengthScore": 40.2,
-      "signal": "Weak / Corrected",
-      "rank": 194
-    },
-    {
-      "symbol": "VAML",
-      "stockName": "Vedanta Aluminium Metal Ltd.",
-      "cmp": 400.0,
-      "high52": 537.0,
-      "low52": 334.0,
-      "changePct": -3.11,
-      "downFromHighPct": -25.51,
-      "aboveLowPct": 19.76,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY METAL",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 39.6,
-      "signal": "Weak / Corrected",
-      "rank": 195
-    },
-    {
-      "symbol": "PFC",
-      "stockName": "Power Finance Corporation Ltd.",
-      "cmp": 322.0,
-      "high52": 486.5,
-      "low52": 310.3,
-      "changePct": -0.89,
-      "downFromHighPct": -33.81,
-      "aboveLowPct": 3.77,
-      "status": "Near 52W Low",
-      "indices": [
-        "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY FINANCIAL SERVICES",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 39.5,
-      "signal": "Weak / Corrected",
-      "rank": 196
-    },
-    {
-      "symbol": "NTPC",
-      "stockName": "NTPC Ltd.",
-      "cmp": 321.8,
-      "high52": 414.4,
-      "low52": 292.05,
-      "changePct": -2.11,
-      "downFromHighPct": -22.35,
-      "aboveLowPct": 10.19,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50",
-        "NIFTY COMMODITIES",
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "S&P BSE SENSEX"
-      ],
-      "strengthScore": 39.5,
-      "signal": "Weak / Corrected",
-      "rank": 197
-    },
-    {
-      "symbol": "JIOFIN",
-      "stockName": "Jio Financial Services Ltd.",
-      "cmp": 214.5,
-      "high52": 306.0,
-      "low52": 202.51,
-      "changePct": -1.33,
-      "downFromHighPct": -29.9,
-      "aboveLowPct": 5.92,
+      "downFromHighPct": -15.9,
+      "aboveLowPct": 11.53,
       "status": "Corrected",
       "indices": [
         "FINNIFTY",
@@ -3685,239 +3430,115 @@
         "NIFTY 50",
         "NIFTY FINANCIAL SERVICES"
       ],
-      "strengthScore": 38.4,
+      "strengthScore": 41.4,
       "signal": "Weak / Corrected",
-      "rank": 198
-    },
-    {
-      "symbol": "IRFC",
-      "stockName": "Indian Railway Finance Corporation Ltd.",
-      "cmp": 79.68,
-      "high52": 137.17,
-      "low52": 73.05,
-      "changePct": -0.4,
-      "downFromHighPct": -41.91,
-      "aboveLowPct": 9.08,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 37.8,
-      "signal": "Weak / Corrected",
-      "rank": 199
-    },
-    {
-      "symbol": "BEL",
-      "stockName": "Bharat Electronics Ltd.",
-      "cmp": 407.55,
-      "high52": 473.45,
-      "low52": 354.55,
-      "changePct": -3.17,
-      "downFromHighPct": -13.92,
-      "aboveLowPct": 14.95,
-      "status": "Mid Range",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY 50"
-      ],
-      "strengthScore": 37.5,
-      "signal": "Weak / Corrected",
-      "rank": 200
-    },
-    {
-      "symbol": "ATGL",
-      "stockName": "Adani Total Gas Ltd.",
-      "cmp": 543.6,
-      "high52": 859.85,
-      "low52": 462.8,
-      "changePct": -0.46,
-      "downFromHighPct": -36.78,
-      "aboveLowPct": 17.46,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY ENERGY"
-      ],
-      "strengthScore": 37.5,
-      "signal": "Weak / Corrected",
-      "rank": 201
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "stockName": "Bandhan Bank Ltd.",
-      "cmp": 157.73,
-      "high52": 220.76,
-      "low52": 134.25,
-      "changePct": -0.74,
-      "downFromHighPct": -28.55,
-      "aboveLowPct": 17.49,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY PVT BANK"
-      ],
-      "strengthScore": 37.2,
-      "signal": "Weak / Corrected",
-      "rank": 202
-    },
-    {
-      "symbol": "ZEEL",
-      "stockName": "Zee Entertainment Enterprises Ltd.",
-      "cmp": 68.69,
-      "high52": 118.35,
-      "low52": 60.6,
-      "changePct": -0.38,
-      "downFromHighPct": -41.96,
-      "aboveLowPct": 13.35,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY MEDIA"
-      ],
-      "strengthScore": 36.8,
-      "signal": "Weak / Corrected",
-      "rank": 203
-    },
-    {
-      "symbol": "SUZLON",
-      "stockName": "Suzlon Energy Ltd.",
-      "cmp": 34.66,
-      "high52": 60.45,
-      "low52": 33.15,
-      "changePct": -0.55,
-      "downFromHighPct": -42.66,
-      "aboveLowPct": 4.56,
-      "status": "Near 52W Low",
-      "indices": [
-        "NIFTY ENERGY",
-        "NIFTY INFRA",
-        "NIFTY MIDCAP 50"
-      ],
-      "strengthScore": 36.4,
-      "signal": "Weak / Corrected",
-      "rank": 204
-    },
-    {
-      "symbol": "MPHASIS",
-      "stockName": "MphasiS Ltd.",
-      "cmp": 2440.0,
-      "high52": 2975.0,
-      "low52": 2013.0,
-      "changePct": -1.61,
-      "downFromHighPct": -17.98,
-      "aboveLowPct": 21.21,
-      "status": "Corrected",
-      "indices": [
-        "NIFTY IT"
-      ],
-      "strengthScore": 36.3,
-      "signal": "Weak / Corrected",
-      "rank": 205
+      "rank": 184
     },
     {
       "symbol": "INOXWIND",
       "stockName": "Inox Wind Ltd.",
-      "cmp": 51.35,
+      "cmp": 51.63,
       "high52": 130.9,
       "low52": 50.8,
-      "changePct": 0.27,
-      "downFromHighPct": -60.77,
-      "aboveLowPct": 1.08,
+      "changePct": 0.56,
+      "downFromHighPct": -60.56,
+      "aboveLowPct": 1.63,
       "status": "Near 52W Low",
       "indices": [
         "NIFTY ENERGY"
       ],
-      "strengthScore": 35.9,
+      "strengthScore": 41.4,
       "signal": "Weak / Corrected",
-      "rank": 206
+      "rank": 185
     },
     {
-      "symbol": "VEDL",
-      "stockName": "Vedanta Ltd.",
-      "cmp": 245.34,
-      "high52": 795.0,
-      "low52": 221.6,
-      "changePct": -0.27,
-      "downFromHighPct": -69.14,
-      "aboveLowPct": 10.71,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY 100",
-        "NIFTY COMMODITIES",
-        "NIFTY METAL",
-        "NIFTY NEXT 50"
-      ],
-      "strengthScore": 35.6,
-      "signal": "Weak / Corrected",
-      "rank": 207
-    },
-    {
-      "symbol": "ANANTRAJ",
-      "stockName": "Anant Raj Ltd.",
-      "cmp": 451.2,
-      "high52": 649.0,
-      "low52": 403.0,
-      "changePct": -0.75,
-      "downFromHighPct": -30.48,
-      "aboveLowPct": 11.96,
-      "status": "Deep Correction",
-      "indices": [
-        "NIFTY REALTY"
-      ],
-      "strengthScore": 35.3,
-      "signal": "Weak / Corrected",
-      "rank": 208
-    },
-    {
-      "symbol": "GODREJCP",
-      "stockName": "Godrej Consumer Products Ltd.",
-      "cmp": 898.5,
-      "high52": 1273.9,
-      "low52": 777.2,
-      "changePct": -2.86,
-      "downFromHighPct": -29.47,
-      "aboveLowPct": 15.61,
+      "symbol": "WIPRO",
+      "stockName": "Wipro Ltd.",
+      "cmp": 200.75,
+      "high52": 273.1,
+      "low52": 156.79,
+      "changePct": -0.8,
+      "downFromHighPct": -26.49,
+      "aboveLowPct": 28.04,
       "status": "Corrected",
       "indices": [
         "NIFTY 100",
-        "NIFTY FMCG",
+        "NIFTY IT",
         "NIFTY NEXT 50"
       ],
-      "strengthScore": 35.2,
+      "strengthScore": 41.1,
       "signal": "Weak / Corrected",
-      "rank": 209
+      "rank": 186
     },
     {
-      "symbol": "GODFRYPHLP",
-      "stockName": "Godfrey Phillips India Ltd.",
-      "cmp": 1761.0,
-      "high52": 2938.0,
-      "low52": 1641.2,
-      "changePct": -0.62,
-      "downFromHighPct": -40.06,
-      "aboveLowPct": 7.3,
-      "status": "Deep Correction",
+      "symbol": "TMPV",
+      "stockName": "Tata Motors Passenger Vehicles Ltd.",
+      "cmp": 261.35,
+      "high52": 408.0,
+      "low52": 251.5,
+      "changePct": -0.31,
+      "downFromHighPct": -35.94,
+      "aboveLowPct": 3.92,
+      "status": "Near 52W Low",
       "indices": [
-        "NIFTY FMCG"
+        "NIFTY 100",
+        "NIFTY 50",
+        "NIFTY AUTO"
       ],
-      "strengthScore": 31.9,
-      "signal": "High Weakness",
-      "rank": 210
+      "strengthScore": 40.9,
+      "signal": "Weak / Corrected",
+      "rank": 187
     },
     {
       "symbol": "JPPOWER",
       "stockName": "Jaiprakash Power Ventures Ltd.",
-      "cmp": 12.93,
+      "cmp": 12.96,
       "high52": 24.5,
       "low52": 12.5,
-      "changePct": -0.46,
-      "downFromHighPct": -47.22,
-      "aboveLowPct": 3.44,
+      "changePct": 0.23,
+      "downFromHighPct": -47.1,
+      "aboveLowPct": 3.68,
       "status": "Near 52W Low",
       "indices": [
         "NIFTY ENERGY"
       ],
-      "strengthScore": 31.4,
-      "signal": "High Weakness",
-      "rank": 211
+      "strengthScore": 40.9,
+      "signal": "Weak / Corrected",
+      "rank": 188
+    },
+    {
+      "symbol": "IPCALAB",
+      "stockName": "Ipca Laboratories Ltd.",
+      "cmp": 1825.7,
+      "high52": 2038.0,
+      "low52": 1361.7,
+      "changePct": -1.07,
+      "downFromHighPct": -10.42,
+      "aboveLowPct": 34.08,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY PHARMA"
+      ],
+      "strengthScore": 40.9,
+      "signal": "Weak / Corrected",
+      "rank": 189
+    },
+    {
+      "symbol": "BRIGADE",
+      "stockName": "Brigade Enterprises Ltd.",
+      "cmp": 624.5,
+      "high52": 735.0,
+      "low52": 450.75,
+      "changePct": -0.97,
+      "downFromHighPct": -15.03,
+      "aboveLowPct": 38.55,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY REALTY"
+      ],
+      "strengthScore": 40.4,
+      "signal": "Weak / Corrected",
+      "rank": 190
     },
     {
       "symbol": "HINDCOPPER",
@@ -3925,99 +3546,478 @@
       "cmp": 404.5,
       "high52": 760.05,
       "low52": 349.5,
-      "changePct": -0.77,
+      "changePct": 0.07,
       "downFromHighPct": -46.78,
       "aboveLowPct": 15.74,
       "status": "Deep Correction",
       "indices": [
         "NIFTY METAL"
       ],
-      "strengthScore": 30.3,
-      "signal": "High Weakness",
-      "rank": 212
+      "strengthScore": 40.3,
+      "signal": "Weak / Corrected",
+      "rank": 191
     },
     {
-      "symbol": "CESC",
-      "stockName": "CESC Ltd.",
-      "cmp": 124.77,
-      "high52": 204.5,
-      "low52": 122.05,
-      "changePct": -0.94,
-      "downFromHighPct": -38.99,
-      "aboveLowPct": 2.23,
+      "symbol": "BPCL",
+      "stockName": "Bharat Petroleum Corporation Ltd.",
+      "cmp": 296.65,
+      "high52": 391.65,
+      "low52": 266.6,
+      "changePct": -0.95,
+      "downFromHighPct": -24.26,
+      "aboveLowPct": 11.27,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 40.1,
+      "signal": "Weak / Corrected",
+      "rank": 192
+    },
+    {
+      "symbol": "TATAPOWER",
+      "stockName": "Tata Power Co. Ltd.",
+      "cmp": 325.8,
+      "high52": 464.9,
+      "low52": 319.1,
+      "changePct": -0.58,
+      "downFromHighPct": -29.92,
+      "aboveLowPct": 2.1,
       "status": "Near 52W Low",
       "indices": [
-        "NIFTY ENERGY"
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY NEXT 50"
       ],
-      "strengthScore": 29.3,
-      "signal": "High Weakness",
-      "rank": 213
+      "strengthScore": 39.5,
+      "signal": "Weak / Corrected",
+      "rank": 193
     },
     {
-      "symbol": "NETWORK18",
-      "stockName": "Network18 Media & Investments Ltd.",
-      "cmp": 24.3,
-      "high52": 44.6,
-      "low52": 22.86,
-      "changePct": -1.06,
-      "downFromHighPct": -45.52,
-      "aboveLowPct": 6.3,
+      "symbol": "IRFC",
+      "stockName": "Indian Railway Finance Corporation Ltd.",
+      "cmp": 79.82,
+      "high52": 137.17,
+      "low52": 73.05,
+      "changePct": -0.16,
+      "downFromHighPct": -41.81,
+      "aboveLowPct": 9.27,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 39.3,
+      "signal": "Weak / Corrected",
+      "rank": 194
+    },
+    {
+      "symbol": "NAUKRI",
+      "stockName": "Info Edge (India) Ltd.",
+      "cmp": 1211.7,
+      "high52": 1391.0,
+      "low52": 908.3,
+      "changePct": -1.65,
+      "downFromHighPct": -12.89,
+      "aboveLowPct": 33.4,
+      "status": "Mid Range",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 38.7,
+      "signal": "Weak / Corrected",
+      "rank": 195
+    },
+    {
+      "symbol": "ZEEL",
+      "stockName": "Zee Entertainment Enterprises Ltd.",
+      "cmp": 68.67,
+      "high52": 118.35,
+      "low52": 60.6,
+      "changePct": -0.12,
+      "downFromHighPct": -41.98,
+      "aboveLowPct": 13.32,
       "status": "Deep Correction",
       "indices": [
         "NIFTY MEDIA"
       ],
-      "strengthScore": 27.1,
-      "signal": "High Weakness",
-      "rank": 214
+      "strengthScore": 38.3,
+      "signal": "Weak / Corrected",
+      "rank": 196
+    },
+    {
+      "symbol": "SUZLON",
+      "stockName": "Suzlon Energy Ltd.",
+      "cmp": 34.77,
+      "high52": 60.45,
+      "low52": 33.15,
+      "changePct": -0.32,
+      "downFromHighPct": -42.48,
+      "aboveLowPct": 4.89,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY ENERGY",
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 38.1,
+      "signal": "Weak / Corrected",
+      "rank": 197
+    },
+    {
+      "symbol": "SHREECEM",
+      "stockName": "Shree Cement Ltd.",
+      "cmp": 23825.0,
+      "high52": 28090.0,
+      "low52": 21355.0,
+      "changePct": -0.73,
+      "downFromHighPct": -15.18,
+      "aboveLowPct": 11.57,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY COMMODITIES"
+      ],
+      "strengthScore": 37.5,
+      "signal": "Weak / Corrected",
+      "rank": 198
+    },
+    {
+      "symbol": "VBL",
+      "stockName": "Varun Beverages Ltd.",
+      "cmp": 438.35,
+      "high52": 555.8,
+      "low52": 381.0,
+      "changePct": -1.91,
+      "downFromHighPct": -21.13,
+      "aboveLowPct": 15.05,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY FMCG",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 37.2,
+      "signal": "Weak / Corrected",
+      "rank": 199
     },
     {
       "symbol": "DBCORP",
       "stockName": "D.B.Corp Ltd.",
-      "cmp": 140.5,
+      "cmp": 140.94,
       "high52": 268.55,
       "low52": 140.0,
-      "changePct": -1.04,
-      "downFromHighPct": -47.68,
-      "aboveLowPct": 0.36,
+      "changePct": 0.06,
+      "downFromHighPct": -47.52,
+      "aboveLowPct": 0.67,
       "status": "Near 52W Low",
       "indices": [
         "NIFTY MEDIA"
       ],
-      "strengthScore": 25.6,
-      "signal": "High Weakness",
-      "rank": 215
+      "strengthScore": 36.8,
+      "signal": "Weak / Corrected",
+      "rank": 200
+    },
+    {
+      "symbol": "GODREJCP",
+      "stockName": "Godrej Consumer Products Ltd.",
+      "cmp": 890.7,
+      "high52": 1273.9,
+      "low52": 777.2,
+      "changePct": -0.89,
+      "downFromHighPct": -30.08,
+      "aboveLowPct": 14.6,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY FMCG",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 36.7,
+      "signal": "Weak / Corrected",
+      "rank": 201
+    },
+    {
+      "symbol": "TORNTPOWER",
+      "stockName": "Torrent Power Ltd.",
+      "cmp": 1190.0,
+      "high52": 1824.1,
+      "low52": 1147.5,
+      "changePct": -0.39,
+      "downFromHighPct": -34.76,
+      "aboveLowPct": 3.7,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY COMMODITIES",
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 36.3,
+      "signal": "Weak / Corrected",
+      "rank": 202
     },
     {
       "symbol": "SWIGGY",
       "stockName": "Swiggy Ltd.",
       "cmp": 174.89,
       "high52": 421.6,
-      "low52": 174.1,
-      "changePct": -1.19,
+      "low52": 169.16,
+      "changePct": 0.11,
       "downFromHighPct": -58.52,
-      "aboveLowPct": 0.45,
+      "aboveLowPct": 3.39,
       "status": "Near 52W Low",
       "indices": [
         "NIFTY MIDCAP 50"
       ],
-      "strengthScore": 20.6,
+      "strengthScore": 34.8,
+      "signal": "High Weakness",
+      "rank": 203
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "stockName": "Ambuja Cements Ltd.",
+      "cmp": 370.65,
+      "high52": 573.1,
+      "low52": 341.0,
+      "changePct": -0.74,
+      "downFromHighPct": -35.33,
+      "aboveLowPct": 8.7,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY 100",
+        "NIFTY COMMODITIES",
+        "NIFTY NEXT 50"
+      ],
+      "strengthScore": 34.7,
+      "signal": "High Weakness",
+      "rank": 204
+    },
+    {
+      "symbol": "NTPCGREEN",
+      "stockName": "NTPC Green Energy Ltd.",
+      "cmp": 81.41,
+      "high52": 119.95,
+      "low52": 79.0,
+      "changePct": -0.39,
+      "downFromHighPct": -32.13,
+      "aboveLowPct": 3.05,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 34.6,
+      "signal": "High Weakness",
+      "rank": 205
+    },
+    {
+      "symbol": "NLCINDIA",
+      "stockName": "NLC India Ltd.",
+      "cmp": 228.79,
+      "high52": 387.8,
+      "low52": 222.3,
+      "changePct": -0.28,
+      "downFromHighPct": -41.0,
+      "aboveLowPct": 2.92,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 34.3,
+      "signal": "High Weakness",
+      "rank": 206
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "stockName": "Indus Towers Ltd.",
+      "cmp": 377.15,
+      "high52": 481.5,
+      "low52": 355.55,
+      "changePct": -1.49,
+      "downFromHighPct": -21.67,
+      "aboveLowPct": 6.08,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY INFRA",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 33.8,
+      "signal": "High Weakness",
+      "rank": 207
+    },
+    {
+      "symbol": "PFOCUS",
+      "stockName": "Prime Focus Ltd.",
+      "cmp": 243.34,
+      "high52": 367.0,
+      "low52": 178.6,
+      "changePct": -1.0,
+      "downFromHighPct": -33.69,
+      "aboveLowPct": 36.25,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY MEDIA"
+      ],
+      "strengthScore": 33.5,
+      "signal": "High Weakness",
+      "rank": 208
+    },
+    {
+      "symbol": "NATIONALUM",
+      "stockName": "National Aluminium Co. Ltd.",
+      "cmp": 308.05,
+      "high52": 445.15,
+      "low52": 259.3,
+      "changePct": -1.27,
+      "downFromHighPct": -30.8,
+      "aboveLowPct": 18.8,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY METAL",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 33.1,
+      "signal": "High Weakness",
+      "rank": 209
+    },
+    {
+      "symbol": "COLPAL",
+      "stockName": "Colgate Palmolive (India) Ltd.",
+      "cmp": 1716.0,
+      "high52": 2301.6,
+      "low52": 1563.9,
+      "changePct": -0.81,
+      "downFromHighPct": -25.44,
+      "aboveLowPct": 9.73,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY FMCG"
+      ],
+      "strengthScore": 32.9,
+      "signal": "High Weakness",
+      "rank": 210
+    },
+    {
+      "symbol": "SBICARD",
+      "stockName": "SBI Cards and Payment Services Ltd.",
+      "cmp": 568.9,
+      "high52": 906.4,
+      "low52": 519.05,
+      "changePct": -0.71,
+      "downFromHighPct": -37.24,
+      "aboveLowPct": 9.6,
+      "status": "Deep Correction",
+      "indices": [
+        "FINNIFTY",
+        "NIFTY FINANCIAL SERVICES"
+      ],
+      "strengthScore": 32.8,
+      "signal": "High Weakness",
+      "rank": 211
+    },
+    {
+      "symbol": "PATANJALI",
+      "stockName": "Patanjali Foods Ltd.",
+      "cmp": 397.45,
+      "high52": 582.35,
+      "low52": 328.2,
+      "changePct": -0.84,
+      "downFromHighPct": -31.75,
+      "aboveLowPct": 21.1,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY FMCG"
+      ],
+      "strengthScore": 32.5,
+      "signal": "High Weakness",
+      "rank": 212
+    },
+    {
+      "symbol": "DABUR",
+      "stockName": "Dabur India Ltd.",
+      "cmp": 397.0,
+      "high52": 534.0,
+      "low52": 354.3,
+      "changePct": -2.67,
+      "downFromHighPct": -25.66,
+      "aboveLowPct": 12.05,
+      "status": "Corrected",
+      "indices": [
+        "NIFTY FMCG",
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 32.4,
+      "signal": "High Weakness",
+      "rank": 213
+    },
+    {
+      "symbol": "WAAREEENER",
+      "stockName": "Waaree Energies Ltd.",
+      "cmp": 2426.0,
+      "high52": 3557.0,
+      "low52": 2161.5,
+      "changePct": -0.74,
+      "downFromHighPct": -31.8,
+      "aboveLowPct": 12.24,
+      "status": "Deep Correction",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 31.6,
+      "signal": "High Weakness",
+      "rank": 214
+    },
+    {
+      "symbol": "VMM",
+      "stockName": "Vishal Mega Mart Ltd.",
+      "cmp": 87.58,
+      "high52": 139.5,
+      "low52": 84.16,
+      "changePct": -0.48,
+      "downFromHighPct": -37.22,
+      "aboveLowPct": 4.06,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY MIDCAP 50"
+      ],
+      "strengthScore": 31.3,
+      "signal": "High Weakness",
+      "rank": 215
+    },
+    {
+      "symbol": "CESC",
+      "stockName": "CESC Ltd.",
+      "cmp": 124.49,
+      "high52": 204.5,
+      "low52": 122.05,
+      "changePct": -0.51,
+      "downFromHighPct": -39.12,
+      "aboveLowPct": 2.0,
+      "status": "Near 52W Low",
+      "indices": [
+        "NIFTY ENERGY"
+      ],
+      "strengthScore": 29.5,
       "signal": "High Weakness",
       "rank": 216
     },
     {
       "symbol": "RPOWER",
       "stockName": "Reliance Power Ltd.",
-      "cmp": 17.12,
+      "cmp": 17.07,
       "high52": 39.39,
       "low52": 15.98,
-      "changePct": -1.83,
-      "downFromHighPct": -56.54,
-      "aboveLowPct": 7.13,
+      "changePct": -0.35,
+      "downFromHighPct": -56.66,
+      "aboveLowPct": 6.82,
       "status": "Deep Correction",
       "indices": [
         "NIFTY ENERGY"
       ],
-      "strengthScore": 20.0,
+      "strengthScore": 27.6,
       "signal": "High Weakness",
       "rank": 217
     }
