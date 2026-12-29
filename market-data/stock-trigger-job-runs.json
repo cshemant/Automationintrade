@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-29T07:33:39+05:30",
+  "updatedAt": "2026-12-29T23:47:25+05:30",
   "runs": [
+    {
+      "id": "stock-triggers-20261229T234725+0530",
+      "jobName": "stock-trigger-intelligence",
+      "status": "healthy",
+      "startedAt": "2026-12-29T23:46:59+05:30",
+      "finishedAt": "2026-12-29T23:47:25+05:30",
+      "sourceMode": "NSE Corporate Announcements API",
+      "sourceHealthy": true,
+      "sourceError": "",
+      "announcementsFetched": 3897,
+      "announcementsPublished": 3483,
+      "corporateActionsPublished": 9,
+      "totalTriggersPublished": 500,
+      "aiEnhancedCount": 0
+    },
     {
       "id": "stock-triggers-20261229T073339+0530",
       "jobName": "stock-trigger-intelligence",
@@ -883,21 +898,6 @@
       "announcementsFetched": 2244,
       "announcementsPublished": 1782,
       "corporateActionsPublished": 5,
-      "totalTriggersPublished": 500,
-      "aiEnhancedCount": 0
-    },
-    {
-      "id": "stock-triggers-20261204T011736+0530",
-      "jobName": "stock-trigger-intelligence",
-      "status": "fallback",
-      "startedAt": "2026-12-04T01:17:33+05:30",
-      "finishedAt": "2026-12-04T01:17:36+05:30",
-      "sourceMode": "Fallback: previous data + corporate actions",
-      "sourceHealthy": false,
-      "sourceError": "403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-announcements?index=equities&from_date=27-11-2026&to_date=04-12-2026; 403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-announcements?index=equities&from_date=27-11-2026&to_date=04-12-2026&csv=true",
-      "announcementsFetched": 0,
-      "announcementsPublished": 0,
-      "corporateActionsPublished": 4,
       "totalTriggersPublished": 500,
       "aiEnhancedCount": 0
     }
