@@ -1,8 +1,8 @@
 {
   "toolName": "AIT Stock Trigger Intelligence",
-  "jobRunId": "stock-triggers-20261229T050153+0530",
-  "updatedAt": "29-Dec-2026 05:01 IST",
-  "generatedAt": "2026-12-29T05:01:53+05:30",
+  "jobRunId": "stock-triggers-20261229T073339+0530",
+  "updatedAt": "29-Dec-2026 07:33 IST",
+  "generatedAt": "2026-12-29T07:33:39+05:30",
   "fromDate": "22-Dec-2026",
   "toDate": "29-Dec-2026",
   "lookbackDays": 7,
@@ -13,7 +13,7 @@
   "sourceError": "",
   "aiEnabled": false,
   "aiEnhancedCount": 0,
-  "filingExtractedCount": 54,
+  "filingExtractedCount": 82,
   "filingExtractionAvailable": true,
   "sourceNote": "Fresh NSE corporate announcements are classified into business triggers and merged with upcoming corporate actions. Short transformed summaries are provided for discovery; always open the original filing.",
   "scoringModel": {
@@ -71,17 +71,17 @@
     "trackedStocks": 444,
     "highImpactCount": 0,
     "informationalCount": 80,
-    "averageMaterialityScore": 39.0,
-    "averageDataConfidence": 57.8,
+    "averageMaterialityScore": 39.4,
+    "averageDataConfidence": 58.3,
     "positiveCount": 12,
-    "cautionCount": 12,
+    "cautionCount": 13,
     "latestPublishedAt": "2026-12-29T02:38:51+05:30",
     "categoryCounts": {
-      "Promoter / Insider Activity": 344,
-      "Other Material Update": 70,
-      "Management / Auditor Change": 25,
-      "Quarterly / Financial Results": 21,
-      "Acquisition / Partnership": 13,
+      "Promoter / Insider Activity": 326,
+      "Other Material Update": 71,
+      "Quarterly / Financial Results": 35,
+      "Management / Auditor Change": 27,
+      "Acquisition / Partnership": 14,
       "Investor Meeting / Conference Call": 7,
       "Corporate Action": 6,
       "Large Order / Contract": 4,
@@ -91,9 +91,9 @@
       "Regulatory / Legal Development": 2
     },
     "sentimentCounts": {
-      "Neutral": 476,
+      "Neutral": 475,
       "Positive": 12,
-      "Caution": 12
+      "Caution": 13
     }
   },
   "categories": [
@@ -377,7 +377,7 @@
         "momentumScore": 72.1,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/info-edge-india-ltd-2026-12-29-89080d95e910/"
@@ -968,7 +968,7 @@
         "momentumScore": 62.8,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "britannia-industries-ltd-2026-12-28-d1523b689da4",
@@ -1307,7 +1307,7 @@
         "momentumScore": 87.5,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/uno-minda-ltd-2026-12-28-d0e7567150eb/"
@@ -1540,7 +1540,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/united-spirits-ltd-2026-12-28-25460494cce8/"
@@ -3211,10 +3211,10 @@
       "cmp": 123.59,
       "changePct": -0.12,
       "indices": [
-        "NIFTY BANK",
-        "NIFTY NEXT 50",
         "NIFTY PSU BANK",
-        "NIFTY 100"
+        "NIFTY BANK",
+        "NIFTY 100",
+        "NIFTY NEXT 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -3294,7 +3294,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "canara-bank-2026-12-28-e58d2e0c7d4f",
@@ -3976,7 +3976,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/uco-bank-2026-12-28-29ec60d84fb4/"
@@ -4607,11 +4607,11 @@
       "changePct": 1.09,
       "indices": [
         "NIFTY FINANCIAL SERVICES",
-        "NIFTY BANK",
-        "FINNIFTY",
-        "S&P BSE SENSEX",
-        "NIFTY 100",
         "NIFTY 50",
+        "S&P BSE SENSEX",
+        "FINNIFTY",
+        "NIFTY BANK",
+        "NIFTY 100",
         "NIFTY PVT BANK"
       ],
       "isFree": true,
@@ -4681,7 +4681,7 @@
         "momentumScore": 85.7,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "kotak-mahindra-bank-ltd-2026-12-28-24cf22dc97b1",
@@ -5855,7 +5855,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/fsn-e-commerce-ventures-ltd-2026-12-28-2697ce68367d/"
@@ -9473,20 +9473,30 @@
       "symbol": "SONACOMS",
       "stockName": "Sona BLW Precision Forgings Ltd.",
       "companyName": "Sona BLW Precision Forgings Limited",
-      "category": "OTHER_MATERIAL",
-      "categoryLabel": "Other Material Update",
+      "category": "MANAGEMENT_CHANGE",
+      "categoryLabel": "Management / Auditor Change",
       "sentiment": "Neutral",
       "subject": "Shareholders meeting",
       "rawSubject": "Shareholders meeting",
-      "summary": "Sona BLW Precision Forgings Limited filed an official update titled ‘Notice of Postal Ballot’.",
-      "detailsText": "Sona Blw Precision Forgings Limited has informed the Exchange regarding Notice of Postal Ballot",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
-      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
-      "matchedSignals": [],
+      "summary": "The Notice is being sent to those shareholders, who hold equity shares of the Company as on the cut-off date i.e., Friday, December 25, 2026, on their registered email addresses with the depositories for seeking their approval for the following business item: ITEM 1: To approve the material related party transaction(s) between the Company and Sona Comstar… Members are being asked to approve, as an Ordinary Resolution, the material related party…",
+      "detailsText": "The Notice is being sent to those shareholders, who hold equity shares of the Company as on the cut-off date i.e., Friday, December 25, 2026, on their registered email addresses with the depositories for seeking their approval for the following business item: ITEM 1: To approve the material related party transaction(s) between the Company and Sona Comstar… Members are being asked to approve, as an Ordinary Resolution, the material related party transactions between the Company and Sona eDrive under the LTSA, TLA and RLTSA and the related sale and purchase of goods and services and reimbursements transactions during the transition period, for an aggregate value not exceeding INR 1,627 million (Indian Rupees… The Board of Directors, at its meeting held on Monday, December 28, 2026, appointed Ms Ayushi Jain, Proprietor, Ayushi J & Associates, Company Secretaries (Membership No F11036; Certificate of Practice No 14498), as the Scrutinizer to conduct the postal ballot and remote e-voting process in a fair and transparent manner.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The Notice is being sent to those shareholders, who hold equity shares of the Company as on the cut-off date i.e., Friday, December 25, 2026, on their registered email addresses with the depositories for seeking their approval for the following business item: ITEM 1: To approve the material related party transaction(s) between the Company and Sona Comstar…",
+        "Members are being asked to approve, as an Ordinary Resolution, the material related party transactions between the Company and Sona eDrive under the LTSA, TLA and RLTSA and the related sale and purchase of goods and services and reimbursements transactions during the transition period, for an aggregate value not exceeding INR 1,627 million (Indian Rupees…",
+        "The Board of Directors, at its meeting held on Monday, December 28, 2026, appointed Ms Ayushi Jain, Proprietor, Ayushi J & Associates, Company Secretaries (Membership No F11036; Certificate of Practice No 14498), as the Scrutinizer to conduct the postal ballot and remote e-voting process in a fair and transparent manner."
+      ],
+      "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
+      "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
+      "highlights": [
+        "rs,",
+        "INR 1,627 million",
+        "1,627 million"
+      ],
+      "matchedSignals": [
+        "director"
+      ],
       "publishedAt": "2026-12-28T19:06:32+05:30",
       "publishedDisplay": "28-Dec-2026 19:06 IST",
       "sourceType": "NSE Corporate Announcement",
@@ -9504,31 +9514,31 @@
       "profileUrl": "/technical-analysis/sona-blw-precision-forgings-technical-analysis/",
       "triggerUrl": "/stocks/sonacoms/",
       "aiEnhanced": false,
-      "impactScore": 35,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "impactScore": 63,
+      "materialityBand": "Moderate materiality",
+      "dataConfidence": 83,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 8,
+          "score": 15,
           "max": 35,
-          "reason": "The filing requires additional facts before its business impact can be judged."
+          "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 19,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 3 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
-          "score": 0,
+          "score": 11,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "largest extracted monetary value is approximately ₹162.70 crore"
         },
         {
           "id": "marketConfirmation",
@@ -9545,21 +9555,21 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 35/100 from business materiality 8/35, evidence 9/20, financial magnitude 0/20, market confirmation 8/15 and recency 10/10.",
+      "scoreExplanation": "Moderate materiality. The score is 63/100 from business materiality 15/35, evidence 19/20, financial magnitude 11/20, market confirmation 8/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Market confirmation: daily move +2.87%; volume 2.18× 20-day average; strength score 91.2"
+        "Evidence specificity: detailed disclosure text; 3 concrete fact(s) extracted; direct source filing available"
       ],
-      "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted."
-      ],
+      "scoreLimitations": [],
       "extractedFacts": {
-        "amountsCrore": [],
-        "largestAmountCrore": null,
+        "amountsCrore": [
+          162.7
+        ],
+        "largestAmountCrore": 162.7,
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 3
       },
       "marketContext": {
         "changePct": 2.87,
@@ -9568,7 +9578,7 @@
         "momentumScore": 96.9,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/sona-blw-precision-forgings-ltd-2026-12-28-0c12b6eb061e/"
@@ -9576,7 +9586,7 @@
       "eventSlug": "sona-blw-precision-forgings-ltd-2026-12-28-0c12b6eb061e",
       "eventUrl": "/stock-triggers/events/sona-blw-precision-forgings-ltd-2026-12-28-0c12b6eb061e/",
       "stockHubUrl": "/stocks/sonacoms/",
-      "categoryUrl": "/stock-triggers/category/other-material/"
+      "categoryUrl": "/stock-triggers/category/management-change/"
     },
     {
       "id": "3d8eb6461d5495632a",
@@ -9590,16 +9600,24 @@
       "sentiment": "Neutral",
       "subject": "Intimation Under Reg 30 of SEBI LODR_ Appointment of Nodal Officer",
       "rawSubject": "Updates",
-      "summary": "Social Worth Technologies Limited filed an official update titled ‘Intimation Under Reg 30 of SEBI LODR_ Appointment of Nodal Officer’.",
-      "detailsText": "Social Worth Technologies Limited has informed the Exchange regarding ' Intimation Under Reg 30 of SEBI LODR_ Appointment of Nodal Officer'.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Dear Sir/ Madam, Pursuant to Rule 7(2A) of Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016 and other applicable provisions, the Board of Directors of the Company in its Meeting held on December 28, 2026, nominated and appointed the Nodal Officer with effect from December 28, 2026 for the purposes of… Details of the Nodal Officer is as follows: Name of Nodal Officer Chetan Agarwal Designation Company…",
+      "detailsText": "Dear Sir/ Madam, Pursuant to Rule 7(2A) of Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016 and other applicable provisions, the Board of Directors of the Company in its Meeting held on December 28, 2026, nominated and appointed the Nodal Officer with effect from December 28, 2026 for the purposes of… Details of the Nodal Officer is as follows: Name of Nodal Officer Chetan Agarwal Designation Company Secretary and Compliance Officer Postal Address Unit No 404, The Chambers, Viman Nagar, Pune– 411014, Maharashtra, India Contact Number 020-67639797 Email Id Chetan.agarwal@fibe.in We request you to take this on record. Yours sincerely, For Social Worth Technologies Limited (Formerly known as Social Worth Technologies Private Limited) Chetan Agarwal Company Secretary and Compliance Officer Membership No: A53308",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Dear Sir/ Madam, Pursuant to Rule 7(2A) of Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016 and other applicable provisions, the Board of Directors of the Company in its Meeting held on December 28, 2026, nominated and appointed the Nodal Officer with effect from December 28, 2026 for the purposes of…",
+        "Details of the Nodal Officer is as follows: Name of Nodal Officer Chetan Agarwal Designation Company Secretary and Compliance Officer Postal Address Unit No 404, The Chambers, Viman Nagar, Pune– 411014, Maharashtra, India Contact Number 020-67639797 Email Id Chetan.agarwal@fibe.in We request you to take this on record.",
+        "Yours sincerely, For Social Worth Technologies Limited (Formerly known as Social Worth Technologies Private Limited) Chetan Agarwal Company Secretary and Compliance Officer Membership No: A53308"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
-        "appointment"
+        "appointment",
+        "company secretary",
+        "director"
       ],
       "publishedAt": "2026-12-28T19:05:51+05:30",
       "publishedDisplay": "28-Dec-2026 19:05 IST",
@@ -9616,24 +9634,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/fibe/",
       "aiEnhanced": false,
-      "impactScore": 34,
-      "materialityBand": "Informational",
-      "dataConfidence": 57,
+      "impactScore": 42,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 15,
+          "score": 17,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -9657,13 +9675,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 34/100 from business materiality 15/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 42/100 from business materiality 17/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -9672,7 +9689,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -9922,20 +9939,23 @@
       "symbol": "ACMESOLAR",
       "stockName": "Acme Solar Holdings Limited",
       "companyName": "Acme Solar Holdings Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Acme Solar Holdings Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Acme Solar Holdings Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of the meeting of the Board of Directors of the Company, inter alia, to consider and approve the Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine months ended December 31, 2026 shall be intimated separately in due course.",
+      "detailsText": "The date of the meeting of the Board of Directors of the Company, inter alia, to consider and approve the Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine months ended December 31, 2026 shall be intimated separately in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of the meeting of the Board of Directors of the Company, inter alia, to consider and approve the Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine months ended December 31, 2026 shall be intimated separately in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T19:03:53+05:30",
@@ -9953,17 +9973,17 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/acmesolar/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 49,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -9994,10 +10014,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -10026,7 +10046,7 @@
       "eventSlug": "acme-solar-holdings-limited-2026-12-28-78b08e781745",
       "eventUrl": "/stock-triggers/events/acme-solar-holdings-limited-2026-12-28-78b08e781745/",
       "stockHubUrl": "/stocks/acmesolar/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "7729420d46ebc11c0b",
@@ -10261,20 +10281,23 @@
       "symbol": "EPIGRAL",
       "stockName": "Epigral Limited",
       "companyName": "Epigral Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Epigral Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Epigral Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of the Board Meeting for approval of the Un-Audited Financial Results for the Third Quarter and Nine Months ended 31st December, 2026, will be announced in due course.",
+      "detailsText": "The date of the Board Meeting for approval of the Un-Audited Financial Results for the Third Quarter and Nine Months ended 31st December, 2026, will be announced in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of the Board Meeting for approval of the Un-Audited Financial Results for the Third Quarter and Nine Months ended 31st December, 2026, will be announced in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T19:00:52+05:30",
@@ -10292,7 +10315,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/epigral/",
       "aiEnhanced": false,
-      "impactScore": 38,
+      "impactScore": 49,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -10300,122 +10323,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
-        },
-        {
-          "id": "evidenceSpecificity",
-          "label": "Evidence specificity",
-          "score": 9,
-          "max": 20,
-          "reason": "some supporting detail; direct source filing available"
-        },
-        {
-          "id": "financialMagnitude",
-          "label": "Financial magnitude",
-          "score": 0,
-          "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
-        },
-        {
-          "id": "marketConfirmation",
-          "label": "Market confirmation",
-          "score": 0,
-          "max": 15,
-          "reason": "no current price/volume confirmation available"
-        },
-        {
-          "id": "recencyUrgency",
-          "label": "Recency / urgency",
-          "score": 10,
-          "max": 10,
-          "reason": "published within the last 24 hours"
-        }
-      ],
-      "scoreExplanation": "Low materiality. The score is 38/100 from business materiality 19/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
-      "scoreDrivers": [
-        "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Ownership changes matter only when transaction size and intent are meaningful."
-      ],
-      "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
-        "No unusual price or volume confirmation was available in the latest scanner data."
-      ],
-      "extractedFacts": {
-        "amountsCrore": [],
-        "largestAmountCrore": null,
-        "percentages": [],
-        "perShareRupees": [],
-        "actionRatios": [],
-        "highlightCount": 0
-      },
-      "marketContext": {
-        "changePct": null,
-        "volumeSurgeRatio": null,
-        "strengthScore": null,
-        "momentumScore": null,
-        "momentumBias": "",
-        "strengthSignal": "",
-        "updatedAt": ""
-      },
-      "legacyEventUrls": [
-        "/stock-triggers/events/epigral-limited-2026-12-28-78709a26991f/"
-      ],
-      "eventSlug": "epigral-limited-2026-12-28-78709a26991f",
-      "eventUrl": "/stock-triggers/events/epigral-limited-2026-12-28-78709a26991f/",
-      "stockHubUrl": "/stocks/epigral/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
-    },
-    {
-      "id": "fc715f1cbc53ebcc6d",
-      "exchangeEventId": "106901038",
-      "stableEventId": "b1db85fd2f38",
-      "symbol": "AARNAV",
-      "stockName": "Aarnav Fashions Limited",
-      "companyName": "Aarnav Fashions Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
-      "sentiment": "Neutral",
-      "subject": "Trading Window",
-      "rawSubject": "Trading Window",
-      "summary": "Aarnav Fashions Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Aarnav Fashions Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
-      "matchedSignals": [
-        "insider trading"
-      ],
-      "publishedAt": "2026-12-28T19:00:46+05:30",
-      "publishedDisplay": "28-Dec-2026 19:00 IST",
-      "sourceType": "NSE Corporate Announcement",
-      "sourceUrl": "https://nsearchives.nseindia.in/corporate/AARNAV_28122026190008_Intimation26122026.pdf",
-      "sourcePageUrl": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=AARNAV&tabIndex=equity",
-      "attachmentUrl": "https://nsearchives.nseindia.in/corporate/AARNAV_28122026190008_Intimation26122026.pdf",
-      "sourceLinkType": "original-filing",
-      "cmp": null,
-      "changePct": null,
-      "indices": [],
-      "isFree": false,
-      "accessTier": "premium",
-      "profileUrl": "/technical-analysis/",
-      "triggerUrl": "/stocks/aarnav/",
-      "aiEnhanced": false,
-      "impactScore": 40,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 57,
-      "scoreVersion": "2.0",
-      "scoreBreakdown": [
-        {
-          "id": "businessMateriality",
-          "label": "Business materiality",
-          "score": 19,
-          "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -10446,10 +10356,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -10473,12 +10383,130 @@
         "updatedAt": ""
       },
       "legacyEventUrls": [
+        "/stock-triggers/events/epigral-limited-2026-12-28-78709a26991f/"
+      ],
+      "eventSlug": "epigral-limited-2026-12-28-78709a26991f",
+      "eventUrl": "/stock-triggers/events/epigral-limited-2026-12-28-78709a26991f/",
+      "stockHubUrl": "/stocks/epigral/",
+      "categoryUrl": "/stock-triggers/category/results/"
+    },
+    {
+      "id": "fc715f1cbc53ebcc6d",
+      "exchangeEventId": "106901038",
+      "stableEventId": "b1db85fd2f38",
+      "symbol": "AARNAV",
+      "stockName": "Aarnav Fashions Limited",
+      "companyName": "Aarnav Fashions Limited",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
+      "sentiment": "Neutral",
+      "subject": "Trading Window",
+      "rawSubject": "Trading Window",
+      "summary": "Towers, Dalal Street, Mumbai -400001 Script Code539562 Dear Sir, · ~ Aarnav inspiring textiles To, The Department of Corporate Services National Stock Exchange of India Limited Exchange Plaza, Sandra Kurla Complex, Sandra (E), Mumbai -400 051 . The date of Board Meeting to approve the unaudited Financial Results of the Company for the quarter and nine months ended on 31 st December, 2026 will be intimated in due course.",
+      "detailsText": "Towers, Dalal Street, Mumbai -400001 Script Code539562 Dear Sir, · ~ Aarnav inspiring textiles To, The Department of Corporate Services National Stock Exchange of India Limited Exchange Plaza, Sandra Kurla Complex, Sandra (E), Mumbai -400 051 . The date of Board Meeting to approve the unaudited Financial Results of the Company for the quarter and nine months ended on 31 st December, 2026 will be intimated in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Towers, Dalal Street, Mumbai -400001 Script Code539562 Dear Sir, · ~ Aarnav inspiring textiles To, The Department of Corporate Services National Stock Exchange of India Limited Exchange Plaza, Sandra Kurla Complex, Sandra (E), Mumbai -400 051 .",
+        "The date of Board Meeting to approve the unaudited Financial Results of the Company for the quarter and nine months ended on 31 st December, 2026 will be intimated in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
+      "highlights": [
+        "rs,"
+      ],
+      "matchedSignals": [
+        "financial results",
+        "insider trading"
+      ],
+      "publishedAt": "2026-12-28T19:00:46+05:30",
+      "publishedDisplay": "28-Dec-2026 19:00 IST",
+      "sourceType": "NSE Corporate Announcement",
+      "sourceUrl": "https://nsearchives.nseindia.in/corporate/AARNAV_28122026190008_Intimation26122026.pdf",
+      "sourcePageUrl": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=AARNAV&tabIndex=equity",
+      "attachmentUrl": "https://nsearchives.nseindia.in/corporate/AARNAV_28122026190008_Intimation26122026.pdf",
+      "sourceLinkType": "original-filing",
+      "cmp": null,
+      "changePct": null,
+      "indices": [],
+      "isFree": false,
+      "accessTier": "premium",
+      "profileUrl": "/technical-analysis/",
+      "triggerUrl": "/stocks/aarnav/",
+      "aiEnhanced": false,
+      "impactScore": 53,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 71,
+      "scoreVersion": "2.0",
+      "scoreBreakdown": [
+        {
+          "id": "businessMateriality",
+          "label": "Business materiality",
+          "score": 28,
+          "max": 35,
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
+        },
+        {
+          "id": "evidenceSpecificity",
+          "label": "Evidence specificity",
+          "score": 15,
+          "max": 20,
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
+        },
+        {
+          "id": "financialMagnitude",
+          "label": "Financial magnitude",
+          "score": 0,
+          "max": 20,
+          "reason": "no reliable monetary or percentage magnitude was disclosed"
+        },
+        {
+          "id": "marketConfirmation",
+          "label": "Market confirmation",
+          "score": 0,
+          "max": 15,
+          "reason": "no current price/volume confirmation available"
+        },
+        {
+          "id": "recencyUrgency",
+          "label": "Recency / urgency",
+          "score": 10,
+          "max": 10,
+          "reason": "published within the last 24 hours"
+        }
+      ],
+      "scoreExplanation": "Low materiality. The score is 53/100 from business materiality 28/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreDrivers": [
+        "Recency / urgency: published within the last 24 hours",
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
+      ],
+      "scoreLimitations": [
+        "No unusual price or volume confirmation was available in the latest scanner data."
+      ],
+      "extractedFacts": {
+        "amountsCrore": [],
+        "largestAmountCrore": null,
+        "percentages": [],
+        "perShareRupees": [],
+        "actionRatios": [],
+        "highlightCount": 1
+      },
+      "marketContext": {
+        "changePct": null,
+        "volumeSurgeRatio": null,
+        "strengthScore": null,
+        "momentumScore": null,
+        "momentumBias": "",
+        "strengthSignal": "",
+        "updatedAt": ""
+      },
+      "legacyEventUrls": [
         "/stock-triggers/events/aarnav-fashions-limited-2026-12-28-b1db85fd2f38/"
       ],
       "eventSlug": "aarnav-fashions-limited-2026-12-28-b1db85fd2f38",
       "eventUrl": "/stock-triggers/events/aarnav-fashions-limited-2026-12-28-b1db85fd2f38/",
       "stockHubUrl": "/stocks/aarnav/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "ad4cf89eca4c7b31dd",
@@ -10600,20 +10628,23 @@
       "symbol": "BANDHANBNK",
       "stockName": "Bandhan Bank Ltd.",
       "companyName": "Bandhan Bank Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Bandhan Bank Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Bandhan Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of the Board meeting for consideration and approval of the Unaudited Financial Results of the Bank, for the Q3 and nine months ending on December 31, 2026, will be intimated in due course.",
+      "detailsText": "The date of the Board meeting for consideration and approval of the Unaudited Financial Results of the Bank, for the Q3 and nine months ending on December 31, 2026, will be intimated in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of the Board meeting for consideration and approval of the Unaudited Financial Results of the Bank, for the Q3 and nine months ending on December 31, 2026, will be intimated in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:59:05+05:30",
@@ -10633,7 +10664,7 @@
       "profileUrl": "/technical-analysis/bandhan-bank-technical-analysis/",
       "triggerUrl": "/stocks/bandhanbnk/",
       "aiEnhanced": false,
-      "impactScore": 42,
+      "impactScore": 51,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -10641,9 +10672,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -10674,10 +10705,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 42/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 51/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted."
@@ -10697,7 +10728,7 @@
         "momentumScore": 72.9,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "High Weakness",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bandhan-bank-ltd-2026-12-28-0c7dcb12d32c/"
@@ -10705,7 +10736,7 @@
       "eventSlug": "bandhan-bank-ltd-2026-12-28-0c7dcb12d32c",
       "eventUrl": "/stock-triggers/events/bandhan-bank-ltd-2026-12-28-0c7dcb12d32c/",
       "stockHubUrl": "/stocks/bandhanbnk/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "4e53caabf5bddc1464",
@@ -10714,20 +10745,23 @@
       "symbol": "SETL",
       "stockName": "Standard Engineering Technology Limited",
       "companyName": "Standard Engineering Technology Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Standard Engineering Technology Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Standard Engineering Technology Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of the Board Meeting to consider and approve the unaudited (Standalone & Consolidated) Financial Results of the Company for the quarter ended December 31, 2026, will be intimated in due course.",
+      "detailsText": "The date of the Board Meeting to consider and approve the unaudited (Standalone & Consolidated) Financial Results of the Company for the quarter ended December 31, 2026, will be intimated in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of the Board Meeting to consider and approve the unaudited (Standalone & Consolidated) Financial Results of the Company for the quarter ended December 31, 2026, will be intimated in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:58:46+05:30",
@@ -10745,7 +10779,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/setl/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 49,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -10753,9 +10787,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -10786,10 +10820,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -10818,7 +10852,7 @@
       "eventSlug": "standard-engineering-technology-limited-2026-12-28-bc1a0b681c2f",
       "eventUrl": "/stock-triggers/events/standard-engineering-technology-limited-2026-12-28-bc1a0b681c2f/",
       "stockHubUrl": "/stocks/setl/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "7b64b3439b64484e42",
@@ -10832,14 +10866,20 @@
       "sentiment": "Neutral",
       "subject": "Shareholders meeting",
       "rawSubject": "Shareholders meeting",
-      "summary": "LEEL Electricals Limited filed an official update titled ‘Proceedings of Annual General Meeting held on December 28, 2026’.",
-      "detailsText": "LEEL Electricals Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on December 28, 2026",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "(IST) through video conferencing to transact the business as set out in the Notice of 39\" AGM dated 1% December, 2026 read with the Addendum to the Notice dated 4th December, 2026. » The Chairman informed: e That the meeting was held through video conferencing / other audio-visual means (“VC”/ “OAVM), in compliance with the MCA circulars, to encourage greater participation and expressed his gratitude for the presence by one and all. (IST) on Sunday, 27%…",
+      "detailsText": "(IST) through video conferencing to transact the business as set out in the Notice of 39\" AGM dated 1% December, 2026 read with the Addendum to the Notice dated 4th December, 2026. » The Chairman informed: e That the meeting was held through video conferencing / other audio-visual means (“VC”/ “OAVM), in compliance with the MCA circulars, to encourage greater participation and expressed his gratitude for the presence by one and all. (IST) on Sunday, 27% December, 2026.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "(IST) through video conferencing to transact the business as set out in the Notice of 39\" AGM dated 1% December, 2026 read with the Addendum to the Notice dated 4th December, 2026.",
+        "» The Chairman informed: e That the meeting was held through video conferencing / other audio-visual means (“VC”/ “OAVM), in compliance with the MCA circulars, to encourage greater participation and expressed his gratitude for the presence by one and all.",
+        "(IST) on Sunday, 27% December, 2026."
+      ],
       "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
       "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [],
       "publishedAt": "2026-12-28T18:58:09+05:30",
       "publishedDisplay": "28-Dec-2026 18:58 IST",
@@ -10856,9 +10896,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/leel/",
       "aiEnhanced": false,
-      "impactScore": 27,
+      "impactScore": 33,
       "materialityBand": "Informational",
-      "dataConfidence": 57,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -10871,16 +10911,16 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "2 percentage metric(s) extracted, but no reliable rupee magnitude"
         },
         {
           "id": "marketConfirmation",
@@ -10897,22 +10937,24 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 27/100 from business materiality 8/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Informational. The score is 33/100 from business materiality 8/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
-        "percentages": [],
+        "percentages": [
+          27.0,
+          1.0
+        ],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -10943,14 +10985,19 @@
       "sentiment": "Neutral",
       "subject": "Giving guarantees/indemnity/ becoming a surety for third party",
       "rawSubject": "Giving guarantees/indemnity/ becoming a surety for third party",
-      "summary": "Banka BioLoo Limited: Giving guarantees/indemnity/ becoming a surety for Megaliter Varunaa Private Limited, subsidiary of the Company.",
-      "detailsText": "Banka BioLoo Limited has informed the Exchange about Giving guarantees/indemnity/ becoming a surety for Megaliter Varunaa Private Limited, subsidiary of the Company.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "The Company has issued a Corporate Guarantee in favour of Tata Capital Limited (“Lender”) to secure the due repayment of the credit facility to be extended to the Borrower in one or more tranches, aggregating up to Rs 1.5 Crores, together with applicable interest, costs, charges and other monies payable thereon.",
+      "detailsText": "The Company has issued a Corporate Guarantee in favour of Tata Capital Limited (“Lender”) to secure the due repayment of the credit facility to be extended to the Borrower in one or more tranches, aggregating up to Rs 1.5 Crores, together with applicable interest, costs, charges and other monies payable thereon.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The Company has issued a Corporate Guarantee in favour of Tata Capital Limited (“Lender”) to secure the due repayment of the credit facility to be extended to the Borrower in one or more tranches, aggregating up to Rs 1.5 Crores, together with applicable interest, costs, charges and other monies payable thereon."
+      ],
       "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
       "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
+      "highlights": [
+        "Rs 1.5 Crore",
+        "1.5 Crore"
+      ],
       "matchedSignals": [],
       "publishedAt": "2026-12-28T18:58:01+05:30",
       "publishedDisplay": "28-Dec-2026 18:58 IST",
@@ -10967,9 +11014,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/banka/",
       "aiEnhanced": false,
-      "impactScore": 29,
-      "materialityBand": "Informational",
-      "dataConfidence": 57,
+      "impactScore": 38,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 77,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -10982,16 +11029,16 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 17,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 2 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
-          "score": 0,
+          "score": 3,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "largest extracted monetary value is approximately ₹1.50 crore"
         },
         {
           "id": "marketConfirmation",
@@ -11008,22 +11055,23 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 29/100 from business materiality 8/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 38/100 from business materiality 8/35, evidence 17/20, financial magnitude 3/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 2 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
-        "amountsCrore": [],
-        "largestAmountCrore": null,
+        "amountsCrore": [
+          1.5
+        ],
+        "largestAmountCrore": 1.5,
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 2
       },
       "marketContext": {
         "changePct": null,
@@ -11054,14 +11102,19 @@
       "sentiment": "Caution",
       "subject": "Resignation of Director/KMP/SMP",
       "rawSubject": "Resignation of Director/KMP/SMP",
-      "summary": "Vedanta Aluminium Metal Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "detailsText": "Vedanta Aluminium Metal Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "uk ږijJ|ۯB:brLvp$q!6%ah\u001b \u0012U3]Ɵ\u0007( \u0003\u0013Α y\u0014 @\\ffY3 \u00044(7Β\u0014G\u0011J@[_\u0016R) \u0015\u0002xyO\u000eBfS?ZK/L UHVI6ȵF $,XDT1** 3[+3ִj\u001a\u000f\u0005\u0015d \\'/#jt9t\u000fl 7깠\u0014\u000fCOm\u0003l\u0019yo,\u0002[b= ܏z\u0014 \u0015f#\u0018 F\u0011O\u0017iO . ŚCjMgY!/܃\u0010{qdg\u000f6\u0003\u0002 \u0014pƹ7dX9\u0001V-zH84saj$\\Va&C-o_M!ܜ Iĝ q]75*\u0006S!TM\u0001\u0011߆\u0017˕>ž\u0018l\u0004 Y2\u0007I\u0003!\"Hvۊ\u0005&$\u0014~,)eU\u0010\u0003qQ\u0014i\u0016+谱[B\u0013g>yO(\b p\u0001\u0010\b7%` qp }'@|O^Լ:M\u0003˔4K/2cLի`%IeJ\u00066G\\.\u0010KGZ7dY[Ĥk hiM\u0015qaAHI׆ͦ\u0006Y\u001bIj 쿿 B8v[\u001azuSXPjf놈:BJ\u0013\u0006\u0003\u0002\u001a$bFg!@J(P]\u0006F0,8@)Fa/) #λ [S(h Flݭ\u0019KOŋ bTSd8څ}S\b\u0017̆ jEB*|2f;\u0002Xsrl\u0015ja\u0004*[C\u0016 0@\u0010\u0014…",
+      "detailsText": "uk ږijJ|ۯB:brLvp$q!6%ah\u001b \u0012U3]Ɵ\u0007( \u0003\u0013Α y\u0014 @\\ffY3 \u00044(7Β\u0014G\u0011J@[_\u0016R) \u0015\u0002xyO\u000eBfS?ZK/L UHVI6ȵF $,XDT1** 3[+3ִj\u001a\u000f\u0005\u0015d \\'/#jt9t\u000fl 7깠\u0014\u000fCOm\u0003l\u0019yo,\u0002[b= ܏z\u0014 \u0015f#\u0018 F\u0011O\u0017iO . ŚCjMgY!/܃\u0010{qdg\u000f6\u0003\u0002 \u0014pƹ7dX9\u0001V-zH84saj$\\Va&C-o_M!ܜ Iĝ q]75*\u0006S!TM\u0001\u0011߆\u0017˕>ž\u0018l\u0004 Y2\u0007I\u0003!\"Hvۊ\u0005&$\u0014~,)eU\u0010\u0003qQ\u0014i\u0016+谱[B\u0013g>yO(\b p\u0001\u0010\b7%` qp }'@|O^Լ:M\u0003˔4K/2cLի`%IeJ\u00066G\\.\u0010KGZ7dY[Ĥk hiM\u0015qaAHI׆ͦ\u0006Y\u001bIj 쿿 B8v[\u001azuSXPjf놈:BJ\u0013\u0006\u0003\u0002\u001a$bFg!@J(P]\u0006F0,8@)Fa/) #λ [S(h Flݭ\u0019KOŋ bTSd8څ}S\b\u0017̆ jEB*|2f;\u0002Xsrl\u0015ja\u0004*[C\u0016 0@\u0010\u0014 \u000e.X3u~isd5QXF>E$`#uZAY/'\u0019:\bR;GƆΗ(s $/\\!",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "uk ږijJ|ۯB:brLvp$q!6%ah\u001b \u0012U3]Ɵ\u0007( \u0003\u0013Α y\u0014 @\\ffY3 \u00044(7Β\u0014G\u0011J@[_\u0016R) \u0015\u0002xyO\u000eBfS?ZK/L UHVI6ȵF $,XDT1** 3[+3ִj\u001a\u000f\u0005\u0015d \\'/#jt9t\u000fl 7깠\u0014\u000fCOm\u0003l\u0019yo,\u0002[b= ܏z\u0014 \u0015f#\u0018 F\u0011O\u0017iO .",
+        "ŚCjMgY!/܃\u0010{qdg\u000f6\u0003\u0002 \u0014pƹ7dX9\u0001V-zH84saj$\\Va&C-o_M!ܜ Iĝ q]75*\u0006S!TM\u0001\u0011߆\u0017˕>ž\u0018l\u0004 Y2\u0007I\u0003!\"Hvۊ\u0005&$\u0014~,)eU\u0010\u0003qQ\u0014i\u0016+谱[B\u0013g>yO(\b p\u0001\u0010\b7%` qp }'@|O^Լ:M\u0003˔4K/2cLի`%IeJ\u00066G\\.\u0010KGZ7dY[Ĥk hiM\u0015qaAHI׆ͦ\u0006Y\u001bIj 쿿 B8v[\u001azuSXPjf놈:BJ\u0013\u0006\u0003\u0002\u001a$bFg!@J(P]\u0006F0,8@)Fa/) #λ [S(h Flݭ\u0019KOŋ bTSd8څ}S\b\u0017̆ jEB*|2f;\u0002Xsrl\u0015ja\u0004*[C\u0016 0@\u0010\u0014 \u000e.X3u~isd5QXF>E$`#uZAY/'\u0019:\bR;GƆΗ(s $/\\!"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "6%"
+      ],
       "matchedSignals": [
         "resignation",
         "director"
@@ -11086,9 +11139,9 @@
       "profileUrl": "/technical-analysis/vedanta-aluminium-metal-technical-analysis/",
       "triggerUrl": "/stocks/vaml/",
       "aiEnhanced": false,
-      "impactScore": 35,
+      "impactScore": 41,
       "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -11101,16 +11154,16 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "2 percentage metric(s) extracted, but no reliable rupee magnitude"
         },
         {
           "id": "marketConfirmation",
@@ -11127,22 +11180,24 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 35/100 from business materiality 16/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 16/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Leadership or auditor changes may affect governance and execution."
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
-        "percentages": [],
+        "percentages": [
+          7.0,
+          6.0
+        ],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": -0.54,
@@ -11151,7 +11206,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vedanta-aluminium-metal-ltd-2026-12-28-4a1576a71a24/"
@@ -11168,18 +11223,20 @@
       "symbol": "TARC",
       "stockName": "TARC Limited",
       "companyName": "TARC Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "OTHER_MATERIAL",
+      "categoryLabel": "Other Material Update",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "TARC Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "TARC Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "r\\ilr so\"/4 %rq\\S TARC December 28,2026 To, -l'he General Manager.",
+      "detailsText": "r\\ilr so\"/4 %rq\\S TARC December 28,2026 To, -l'he General Manager.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "r\\ilr so\"/4 %rq\\S TARC December 28,2026 To, -l'he General Manager."
+      ],
+      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
+      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
       "highlights": [],
       "matchedSignals": [
         "insider trading"
@@ -11199,31 +11256,31 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/tarc/",
       "aiEnhanced": false,
-      "impactScore": 38,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "impactScore": 26,
+      "materialityBand": "Informational",
+      "dataConfidence": 47,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 9,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "The filing requires additional facts before its business impact can be judged."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 7,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "limited supporting detail; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "1 percentage metric(s) extracted, but no reliable rupee magnitude"
         },
         {
           "id": "marketConfirmation",
@@ -11240,10 +11297,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 38/100 from business materiality 19/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Informational. The score is 26/100 from business materiality 9/35, evidence 7/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Ownership changes matter only when transaction size and intent are meaningful."
+        "Evidence specificity: limited supporting detail; direct source filing available"
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -11252,7 +11309,9 @@
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
-        "percentages": [],
+        "percentages": [
+          4.0
+        ],
         "perShareRupees": [],
         "actionRatios": [],
         "highlightCount": 0
@@ -11272,7 +11331,7 @@
       "eventSlug": "tarc-limited-2026-12-28-3ec29a4d81ac",
       "eventUrl": "/stock-triggers/events/tarc-limited-2026-12-28-3ec29a4d81ac/",
       "stockHubUrl": "/stocks/tarc/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/other-material/"
     },
     {
       "id": "3d2940062331e5394d",
@@ -11281,20 +11340,24 @@
       "symbol": "EBGNG",
       "stockName": "GNG Electronics Limited",
       "companyName": "GNG Electronics Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "GNG Electronics Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "GNG Electronics Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "Date of the ensuing meeting of the Board of Directors for approval of Financial Results for the quarter ending on December 31, 2026 shall be intimated to you in compliance with the timelines under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+      "detailsText": "Date of the ensuing meeting of the Board of Directors for approval of Financial Results for the quarter ending on December 31, 2026 shall be intimated to you in compliance with the timelines under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Date of the ensuing meeting of the Board of Directors for approval of Financial Results for the quarter ending on December 31, 2026 shall be intimated to you in compliance with the timelines under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
+        "results for the quarter",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:55:10+05:30",
@@ -11312,17 +11375,17 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/ebgng/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 50,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 29,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -11353,10 +11416,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 50/100 from business materiality 29/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -11385,7 +11448,7 @@
       "eventSlug": "gng-electronics-limited-2026-12-28-3eb91a5003ca",
       "eventUrl": "/stock-triggers/events/gng-electronics-limited-2026-12-28-3eb91a5003ca/",
       "stockHubUrl": "/stocks/ebgng/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "1307733c74ccfdb730",
@@ -11394,20 +11457,24 @@
       "symbol": "ZYDUSWELL",
       "stockName": "Zydus Wellness Limited",
       "companyName": "Zydus Wellness Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Zydus Wellness Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Zydus Wellness Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of Board meeting for approval of unaudited financial results for the quarter and nine months ending on December 31, 2026 will be intimated in due course of time.",
+      "detailsText": "The date of Board meeting for approval of unaudited financial results for the quarter and nine months ending on December 31, 2026 will be intimated in due course of time.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of Board meeting for approval of unaudited financial results for the quarter and nine months ending on December 31, 2026 will be intimated in due course of time."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
+        "results for the quarter",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:53:26+05:30",
@@ -11425,7 +11492,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/zyduswell/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 50,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -11433,9 +11500,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 29,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -11466,10 +11533,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 50/100 from business materiality 29/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -11498,7 +11565,7 @@
       "eventSlug": "zydus-wellness-limited-2026-12-28-43bb8067ae52",
       "eventUrl": "/stock-triggers/events/zydus-wellness-limited-2026-12-28-43bb8067ae52/",
       "stockHubUrl": "/stocks/zyduswell/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "3b6484d0ef22ce8eb7",
@@ -11507,20 +11574,23 @@
       "symbol": "PNGJL",
       "stockName": "P N Gadgil Jewellers Limited",
       "companyName": "P N Gadgil Jewellers Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "P N Gadgil Jewellers Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "P N Gadgil Jewellers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of Board Meeting to be held for considering and approving the Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and nine-months ended December 31, 2026 shall be intimated separately.",
+      "detailsText": "The date of Board Meeting to be held for considering and approving the Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and nine-months ended December 31, 2026 shall be intimated separately.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of Board Meeting to be held for considering and approving the Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and nine-months ended December 31, 2026 shall be intimated separately."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:52:33+05:30",
@@ -11538,7 +11608,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/pngjl/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 49,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -11546,9 +11616,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -11579,10 +11649,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -11611,7 +11681,7 @@
       "eventSlug": "p-n-gadgil-jewellers-limited-2026-12-28-efe891296ac0",
       "eventUrl": "/stock-triggers/events/p-n-gadgil-jewellers-limited-2026-12-28-efe891296ac0/",
       "stockHubUrl": "/stocks/pngjl/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "a01bd53f4e0be99dd3",
@@ -11620,19 +11690,23 @@
       "symbol": "AUBANK",
       "stockName": "AU Small Finance Bank Ltd.",
       "companyName": "AU Small Finance Bank Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "OTHER_MATERIAL",
+      "categoryLabel": "Other Material Update",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "AU Small Finance Bank Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "AU Small Finance Bank Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
+      "summary": "NSE Symbol: AUBANK BSE Limited Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai 400001, Maharashtra.",
+      "detailsText": "NSE Symbol: AUBANK BSE Limited Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai 400001, Maharashtra.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "NSE Symbol: AUBANK BSE Limited Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai 400001, Maharashtra."
+      ],
+      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
+      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
         "insider trading"
       ],
@@ -11646,32 +11720,32 @@
       "cmp": 958.9,
       "changePct": 0.72,
       "indices": [
-        "NIFTY BANK",
-        "NIFTY MIDCAP 50"
+        "NIFTY MIDCAP 50",
+        "NIFTY BANK"
       ],
       "isFree": true,
       "accessTier": "free",
       "profileUrl": "/technical-analysis/au-small-finance-bank-technical-analysis/",
       "triggerUrl": "/stocks/aubank/",
       "aiEnhanced": false,
-      "impactScore": 40,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "impactScore": 30,
+      "materialityBand": "Informational",
+      "dataConfidence": 53,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 9,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "The filing requires additional facts before its business impact can be judged."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
           "score": 11,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "some supporting detail; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11695,13 +11769,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Informational. The score is 30/100 from business materiality 9/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: some supporting detail; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -11710,7 +11783,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": 0.72,
@@ -11719,7 +11792,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/au-small-finance-bank-ltd-2026-12-28-96bb91aa87a0/"
@@ -11727,7 +11800,7 @@
       "eventSlug": "au-small-finance-bank-ltd-2026-12-28-96bb91aa87a0",
       "eventUrl": "/stock-triggers/events/au-small-finance-bank-ltd-2026-12-28-96bb91aa87a0/",
       "stockHubUrl": "/stocks/aubank/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/other-material/"
     },
     {
       "id": "8072a2fdaf21f20f52",
@@ -11849,19 +11922,23 @@
       "symbol": "BALUFORGE",
       "stockName": "Balu Forge Industries Limited",
       "companyName": "Balu Forge Industries Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "OTHER_MATERIAL",
+      "categoryLabel": "Other Material Update",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Balu Forge Industries Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Balu Forge Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
+      "summary": "December 28, 2026 To, To, Department of Corporate Services, Listing Department, BSE Limited, National Stock Exchange of India Limited, P J Towers, Dalal Street, “Exchange Plaza”, C-1, Block-G, Mumbai400 001.",
+      "detailsText": "December 28, 2026 To, To, Department of Corporate Services, Listing Department, BSE Limited, National Stock Exchange of India Limited, P J Towers, Dalal Street, “Exchange Plaza”, C-1, Block-G, Mumbai400 001.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "December 28, 2026 To, To, Department of Corporate Services, Listing Department, BSE Limited, National Stock Exchange of India Limited, P J Towers, Dalal Street, “Exchange Plaza”, C-1, Block-G, Mumbai400 001."
+      ],
+      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
+      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
         "insider trading"
       ],
@@ -11880,24 +11957,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/baluforge/",
       "aiEnhanced": false,
-      "impactScore": 40,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "impactScore": 32,
+      "materialityBand": "Informational",
+      "dataConfidence": 63,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 9,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "The filing requires additional facts before its business impact can be judged."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 13,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11921,13 +11998,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Informational. The score is 32/100 from business materiality 9/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -11936,7 +12012,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -11953,7 +12029,7 @@
       "eventSlug": "balu-forge-industries-limited-2026-12-28-00c102e4bdd6",
       "eventUrl": "/stock-triggers/events/balu-forge-industries-limited-2026-12-28-00c102e4bdd6/",
       "stockHubUrl": "/stocks/baluforge/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/other-material/"
     },
     {
       "id": "946025e6dfb15acbc4",
@@ -11962,20 +12038,27 @@
       "symbol": "SHREECEM",
       "stockName": "Shree Cement Ltd.",
       "companyName": "SHREE CEMENT LIMITED",
-      "category": "OTHER_MATERIAL",
-      "categoryLabel": "Other Material Update",
+      "category": "ACQUISITION_PARTNERSHIP",
+      "categoryLabel": "Acquisition / Partnership",
       "sentiment": "Neutral",
       "subject": "receipt of signed certificate of incorporation of its Wholly Owned Subsidiary in the People's Republic of China, namely, \"Shree International…",
       "rawSubject": "General Updates",
-      "summary": "SHREE CEMENT LIMITED filed an official update titled ‘receipt of signed certificate of incorporation of its Wholly Owned Subsidiary in the People's Republic of China, namely, \"Shree International…’.",
-      "detailsText": "SHREE CEMENT LIMITED has informed the Exchange that in continuation to our intimation dated 14th October, 2026, we hereby inform that the Company has today i.e. 28th December, 2026, received an intimation from its Wholly Owned Subsidiary, Shree Global FZE, U.A.E regarding receipt of signed certificate of incorporation of its Wholly Owned Subsidiary in the People's Republic of China, namely, \"Shree International Trading (Shanghai) Limited\"",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
-      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
-      "matchedSignals": [],
+      "summary": "Name: Shree International Trading (Shanghai) Limited Country of incorporation: People’s Republic of China Share Capital: The entity has been set up with an initial authorised capital of RMB 5 Million. Percentage of shareholding / control acquired and / or number of shares acquired 100% of shares shall be held by Shree Global FZE (WOS of Shree Cement Limited) 10.",
+      "detailsText": "Name: Shree International Trading (Shanghai) Limited Country of incorporation: People’s Republic of China Share Capital: The entity has been set up with an initial authorised capital of RMB 5 Million. Percentage of shareholding / control acquired and / or number of shares acquired 100% of shares shall be held by Shree Global FZE (WOS of Shree Cement Limited) 10.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Name: Shree International Trading (Shanghai) Limited Country of incorporation: People’s Republic of China Share Capital: The entity has been set up with an initial authorised capital of RMB 5 Million.",
+        "Percentage of shareholding / control acquired and / or number of shares acquired 100% of shares shall be held by Shree Global FZE (WOS of Shree Cement Limited) 10."
+      ],
+      "whyItMatters": "The transaction may expand products, customers or geography. Valuation, integration and execution risks should be checked.",
+      "riskNote": "Strategic announcements may take time to close and may not produce the expected synergies.",
+      "highlights": [
+        "5 Million"
+      ],
+      "matchedSignals": [
+        "acquire"
+      ],
       "publishedAt": "2026-12-28T18:50:50+05:30",
       "publishedDisplay": "28-Dec-2026 18:50 IST",
       "sourceType": "NSE Corporate Announcement",
@@ -11993,31 +12076,31 @@
       "profileUrl": "/technical-analysis/shree-cement-technical-analysis/",
       "triggerUrl": "/stocks/shreecem/",
       "aiEnhanced": false,
-      "impactScore": 31,
-      "materialityBand": "Informational",
-      "dataConfidence": 65,
+      "impactScore": 53,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 8,
+          "score": 25,
           "max": 35,
-          "reason": "The filing requires additional facts before its business impact can be judged."
+          "reason": "Transactions can alter business scale, products or geography."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 13,
+          "score": 15,
           "max": 20,
-          "reason": "detailed disclosure text; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
-          "score": 0,
+          "score": 3,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "largest extracted monetary value is approximately ₹0.50 crore"
         },
         {
           "id": "marketConfirmation",
@@ -12034,22 +12117,25 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 31/100 from business materiality 8/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 53/100 from business materiality 25/35, evidence 15/20, financial magnitude 3/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: detailed disclosure text; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
-        "amountsCrore": [],
-        "largestAmountCrore": null,
-        "percentages": [],
+        "amountsCrore": [
+          0.5
+        ],
+        "largestAmountCrore": 0.5,
+        "percentages": [
+          100.0
+        ],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": 1.39,
@@ -12058,7 +12144,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/shree-cement-ltd-2026-12-28-01ffc748cea3/"
@@ -12066,7 +12152,7 @@
       "eventSlug": "shree-cement-ltd-2026-12-28-01ffc748cea3",
       "eventUrl": "/stock-triggers/events/shree-cement-ltd-2026-12-28-01ffc748cea3/",
       "stockHubUrl": "/stocks/shreecem/",
-      "categoryUrl": "/stock-triggers/category/other-material/"
+      "categoryUrl": "/stock-triggers/category/acquisition-partnership/"
     },
     {
       "id": "13ba88c0b844fb34b8",
@@ -12188,20 +12274,23 @@
       "symbol": "DNAMEDIA",
       "stockName": "Diligent Media Corporation Limited",
       "companyName": "Diligent Media Corporation Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Diligent Media Corporation Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Diligent Media Corporation Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of Board Meeting for declaration of the Un-Audited Financial Results of the Company for the Third Quarter (Q3) and Nine Months ended on December 31, 2026 of the financial year 2026-27, will be intimated in due course.",
+      "detailsText": "The date of Board Meeting for declaration of the Un-Audited Financial Results of the Company for the Third Quarter (Q3) and Nine Months ended on December 31, 2026 of the financial year 2026-27, will be intimated in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of Board Meeting for declaration of the Un-Audited Financial Results of the Company for the Third Quarter (Q3) and Nine Months ended on December 31, 2026 of the financial year 2026-27, will be intimated in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:49:55+05:30",
@@ -12219,7 +12308,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/dnamedia/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 49,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -12227,9 +12316,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -12260,10 +12349,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -12292,7 +12381,7 @@
       "eventSlug": "diligent-media-corporation-limited-2026-12-28-1aa36e9fc3c3",
       "eventUrl": "/stock-triggers/events/diligent-media-corporation-limited-2026-12-28-1aa36e9fc3c3/",
       "stockHubUrl": "/stocks/dnamedia/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "44054f9dce3eb3c3c2",
@@ -12401,7 +12490,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/nmdc-ltd-2026-12-28-975222396a86/"
@@ -12418,20 +12507,28 @@
       "symbol": "VNL",
       "stockName": "Vishal Nirmiti Limited",
       "companyName": "Vishal Nirmiti Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Vishal Nirmiti Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Vishal Nirmiti Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
+      "summary": "Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai400001. Script Code: 544973 Symbol: VNL Subject: Intimation of Closure of “Trading Window” for Quarter ended December 31, 2026. The date of meeting of the Board for the Approval of Un-audited Financial Results for the quarter and nine month ending 31st December 2026, shall be intimated separately in the due course of time.",
+      "detailsText": "Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai400001. Script Code: 544973 Symbol: VNL Subject: Intimation of Closure of “Trading Window” for Quarter ended December 31, 2026. The date of meeting of the Board for the Approval of Un-audited Financial Results for the quarter and nine month ending 31st December 2026, shall be intimated separately in the due course of time.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai400001.",
+        "Script Code: 544973 Symbol: VNL Subject: Intimation of Closure of “Trading Window” for Quarter ended December 31, 2026.",
+        "The date of meeting of the Board for the Approval of Un-audited Financial Results for the quarter and nine month ending 31st December 2026, shall be intimated separately in the due course of time."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
+        "financial results",
+        "results for the quarter",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:48:53+05:30",
@@ -12449,24 +12546,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/vnl/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 54,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 29,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 15,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -12490,13 +12587,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 54/100 from business materiality 29/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -12505,7 +12601,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -12522,7 +12618,7 @@
       "eventSlug": "vishal-nirmiti-limited-2026-12-28-487dd2e6f614",
       "eventUrl": "/stock-triggers/events/vishal-nirmiti-limited-2026-12-28-487dd2e6f614/",
       "stockHubUrl": "/stocks/vnl/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "36ccc7a068c40bd127",
@@ -12531,20 +12627,24 @@
       "symbol": "HOTELPOLO",
       "stockName": "Hotel Polo Towers Limited",
       "companyName": "Hotel Polo Towers Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Hotel Polo Towers Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Hotel Polo Towers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "Pursuant to Regulation 33(3)(j) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, the Company is required to submit its financial results for the quarter and half year ended September 30, 2026, within the prescribed timeline.",
+      "detailsText": "Pursuant to Regulation 33(3)(j) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, the Company is required to submit its financial results for the quarter and half year ended September 30, 2026, within the prescribed timeline.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Pursuant to Regulation 33(3)(j) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, the Company is required to submit its financial results for the quarter and half year ended September 30, 2026, within the prescribed timeline."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
+        "results for the quarter",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:48:42+05:30",
@@ -12562,17 +12662,17 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/hotelpolo/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 50,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 29,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -12603,10 +12703,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 50/100 from business materiality 29/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -12635,7 +12735,7 @@
       "eventSlug": "hotel-polo-towers-limited-2026-12-28-c88a86468793",
       "eventUrl": "/stock-triggers/events/hotel-polo-towers-limited-2026-12-28-c88a86468793/",
       "stockHubUrl": "/stocks/hotelpolo/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "0a2d0a8dcd9a7099c5",
@@ -12646,20 +12746,29 @@
       "companyName": "Vedanta Aluminium Metal Limited",
       "category": "MANAGEMENT_CHANGE",
       "categoryLabel": "Management / Auditor Change",
-      "sentiment": "Neutral",
+      "sentiment": "Caution",
       "subject": "Appointment of Mr Rahul Arora as Interim Chief Financial Officer of the company w.e.f. December 29, 2026",
       "rawSubject": "Appointment",
-      "summary": "Vedanta Aluminium Metal Limited filed an official update titled ‘Appointment of Mr Rahul Arora as Interim Chief Financial Officer of the company w.e.f. December 29, 2026’.",
-      "detailsText": "Vedanta Aluminium Metal Limited has informed the Exchange regarding Appointment of Mr Rahul Arora as Interim Chief Financial Officer of the company w.e.f. December 29, 2026.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "December 28, 2026, has considered and approved the following: Change in Key Managerial Personnel of the Company Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“Listing Regulations”), we hereby inform you that Mr Anup Agarwal has tendered his resignation from the position of… Further, on the recommendation of the Audit & Risk Management Committee and the Nomination and…",
+      "detailsText": "December 28, 2026, has considered and approved the following: Change in Key Managerial Personnel of the Company Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“Listing Regulations”), we hereby inform you that Mr Anup Agarwal has tendered his resignation from the position of… Further, on the recommendation of the Audit & Risk Management Committee and the Nomination and Remuneration Committee, the Board of Directors of the Company has considered and approved the appointment of Mr Rahul Arora as the Interim CFO and KMP of the Company with effect from December 29, 2026. Yours sincerely, For Vedanta Aluminium Metal Limited Dashmeet Rana Company Secretary and Compliance Officer ~ vedanta aluminium Annexure A To, The Board of Directors, Vedanta Aluminium Limited Dear Respecte d board members, Date 28 th December 2026 I am writing to formally resign from my position as Chief Financial Officer (\"CFO\") and Key Managerial…",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "December 28, 2026, has considered and approved the following: Change in Key Managerial Personnel of the Company Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“Listing Regulations”), we hereby inform you that Mr Anup Agarwal has tendered his resignation from the position of…",
+        "Further, on the recommendation of the Audit & Risk Management Committee and the Nomination and Remuneration Committee, the Board of Directors of the Company has considered and approved the appointment of Mr Rahul Arora as the Interim CFO and KMP of the Company with effect from December 29, 2026.",
+        "Yours sincerely, For Vedanta Aluminium Metal Limited Dashmeet Rana Company Secretary and Compliance Officer ~ vedanta aluminium Annexure A To, The Board of Directors, Vedanta Aluminium Limited Dear Respecte d board members, Date 28 th December 2026 I am writing to formally resign from my position as Chief Financial Officer (\"CFO\") and Key Managerial…"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
+        "resignation",
         "appointment",
-        "chief financial officer"
+        "chief financial officer",
+        "company secretary",
+        "key managerial personnel"
       ],
       "publishedAt": "2026-12-28T18:47:15+05:30",
       "publishedDisplay": "28-Dec-2026 18:47 IST",
@@ -12681,24 +12790,24 @@
       "profileUrl": "/technical-analysis/vedanta-aluminium-metal-technical-analysis/",
       "triggerUrl": "/stocks/vaml/",
       "aiEnhanced": false,
-      "impactScore": 37,
+      "impactScore": 44,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 16,
+          "score": 19,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 15,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -12722,13 +12831,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 37/100 from business materiality 16/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 44/100 from business materiality 19/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -12737,7 +12845,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": -0.54,
@@ -12746,7 +12854,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vedanta-aluminium-metal-ltd-2026-12-28-9c8cfa05f5f8/"
@@ -12763,20 +12871,26 @@
       "symbol": "GANECOS",
       "stockName": "Ganesha Ecosphere Limited",
       "companyName": "Ganesha Ecosphere Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Ganesha Ecosphere Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Ganesha Ecosphere Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
+      "summary": "GANESHA ECOSPHERE LIMITED GESL/2026-27 To, The BSE Limited, Corporate Relationship Department, 1st Floor, New Trading Wing, Rotunda Building, PJ Towers, Dalal Street, Fort, Mumbai-400 00 I. The trading window \".\"ill open 48 hours after the announcement/ declaration of Un~audited Financial Results for quarter and nine months ended December 31, 2026 is made by the Company to the Stock Exchanges.",
+      "detailsText": "GANESHA ECOSPHERE LIMITED GESL/2026-27 To, The BSE Limited, Corporate Relationship Department, 1st Floor, New Trading Wing, Rotunda Building, PJ Towers, Dalal Street, Fort, Mumbai-400 00 I. The trading window \".\"ill open 48 hours after the announcement/ declaration of Un~audited Financial Results for quarter and nine months ended December 31, 2026 is made by the Company to the Stock Exchanges.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "GANESHA ECOSPHERE LIMITED GESL/2026-27 To, The BSE Limited, Corporate Relationship Department, 1st Floor, New Trading Wing, Rotunda Building, PJ Towers, Dalal Street, Fort, Mumbai-400 00 I.",
+        "The trading window \".\"ill open 48 hours after the announcement/ declaration of Un~audited Financial Results for quarter and nine months ended December 31, 2026 is made by the Company to the Stock Exchanges."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:47:06+05:30",
@@ -12794,24 +12908,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/ganecos/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 53,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 15,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -12835,13 +12949,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 53/100 from business materiality 28/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -12850,7 +12963,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -12867,7 +12980,7 @@
       "eventSlug": "ganesha-ecosphere-limited-2026-12-28-72fb5cbb8489",
       "eventUrl": "/stock-triggers/events/ganesha-ecosphere-limited-2026-12-28-72fb5cbb8489/",
       "stockHubUrl": "/stocks/ganecos/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "918e43d5c7a2e79e4e",
@@ -12876,20 +12989,25 @@
       "symbol": "BONFIG",
       "stockName": "Bonfiglioli Transmissions Limited",
       "companyName": "Bonfiglioli Transmissions Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "MANAGEMENT_CHANGE",
+      "categoryLabel": "Management / Auditor Change",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Bonfiglioli Transmissions Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Bonfiglioli Transmissions Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
+      "summary": "Thanking you, Sincerely yours, For Bonfiglioli Transmissions Limited (formerly, Bonfiglioli Transmissions Private Limited) Sunil Kumar Company Secretary and Compliance Officer",
+      "detailsText": "Thanking you, Sincerely yours, For Bonfiglioli Transmissions Limited (formerly, Bonfiglioli Transmissions Private Limited) Sunil Kumar Company Secretary and Compliance Officer",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Thanking you, Sincerely yours, For Bonfiglioli Transmissions Limited (formerly, Bonfiglioli Transmissions Private Limited) Sunil Kumar Company Secretary and Compliance Officer"
+      ],
+      "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
+      "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
+        "company secretary",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:46:05+05:30",
@@ -12907,24 +13025,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/bonfig/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 39,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 63,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 16,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 13,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -12948,13 +13066,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 39/100 from business materiality 16/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -12963,7 +13080,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -12980,7 +13097,7 @@
       "eventSlug": "bonfiglioli-transmissions-limited-2026-12-28-6f9beadce670",
       "eventUrl": "/stock-triggers/events/bonfiglioli-transmissions-limited-2026-12-28-6f9beadce670/",
       "stockHubUrl": "/stocks/bonfig/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/management-change/"
     },
     {
       "id": "a4597c94536dd270fd",
@@ -13091,7 +13208,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vedanta-aluminium-metal-ltd-2026-12-28-e28210b37c1c/"
@@ -13226,17 +13343,22 @@
       "sentiment": "Neutral",
       "subject": "receipt of disclosure from Mr. Ajay Pancholi, Director of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition…",
       "rawSubject": "Updates",
-      "summary": "GNG Electronics Limited filed an official update titled ‘receipt of disclosure from Mr. Ajay Pancholi, Director of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition…’.",
-      "detailsText": "GNG Electronics Limited has informed the Exchange regarding 'receipt of disclosure from Mr. Ajay Pancholi, Director of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "December 26, 2026 To, National Stock Exchange of India Limited Exchange Plaza, 5th Floor, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai 400051 To, BSE Limited Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400001 NSE Symbol - EBGNG Scrip Code – 544455 Subject: Disclosure under Regulation 7(2) of the Securities and Exchange Board of India… – Shares, Warran ts, Convert i ble Debentu r es, Rights entitlem e nt, etc.) No and % of shareh olding…",
+      "detailsText": "December 26, 2026 To, National Stock Exchange of India Limited Exchange Plaza, 5th Floor, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai 400051 To, BSE Limited Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400001 NSE Symbol - EBGNG Scrip Code – 544455 Subject: Disclosure under Regulation 7(2) of the Securities and Exchange Board of India… – Shares, Warran ts, Convert i ble Debentu r es, Rights entitlem e nt, etc.) No and % of shareh olding From To Ajay Pancholi PAN: DIN: 05168823 Address: Contact No: Director Equity Shares 2,71,000 Equity shares 0.24% Equity Shares 14,000 60,68,720 Purchase Equity Shares 2,85,000 Equity shares 0.25% 23-12-2026 23-12-2026 26-12-2026 On market NSE…",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "December 26, 2026 To, National Stock Exchange of India Limited Exchange Plaza, 5th Floor, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai 400051 To, BSE Limited Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400001 NSE Symbol - EBGNG Scrip Code – 544455 Subject: Disclosure under Regulation 7(2) of the Securities and Exchange Board of India…",
+        "– Shares, Warran ts, Convert i ble Debentu r es, Rights entitlem e nt, etc.) No and % of shareh olding From To Ajay Pancholi PAN: DIN: 05168823 Address: Contact No: Director Equity Shares 2,71,000 Equity shares 0.24% Equity Shares 14,000 60,68,720 Purchase Equity Shares 2,85,000 Equity shares 0.25% 23-12-2026 23-12-2026 26-12-2026 On market NSE…"
+      ],
       "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
       "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
-        "insider trading",
-        "regulation 7(2)"
+        "regulation 7(2)",
+        "insider trading"
       ],
       "publishedAt": "2026-12-28T18:42:26+05:30",
       "publishedDisplay": "28-Dec-2026 18:42 IST",
@@ -13253,9 +13375,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/ebgng/",
       "aiEnhanced": false,
-      "impactScore": 41,
+      "impactScore": 45,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -13268,16 +13390,16 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 15,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "2 percentage metric(s) extracted, but no reliable rupee magnitude"
         },
         {
           "id": "marketConfirmation",
@@ -13294,22 +13416,24 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 20/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 45/100 from business materiality 20/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Ownership changes matter only when transaction size and intent are meaningful."
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
-        "percentages": [],
+        "percentages": [
+          0.25,
+          0.24
+        ],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -13340,14 +13464,19 @@
       "sentiment": "Neutral",
       "subject": "Rumour Verification - Regulation 30(11)",
       "rawSubject": "Rumour Verification - Regulation 30(11)",
-      "summary": "Suzlon Energy Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-      "detailsText": "Suzlon Energy Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Towers, Dalal Street, Mumbai-400001. Dear Sirs, Sub.: Regulation 30(11) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations 2015.",
+      "detailsText": "Towers, Dalal Street, Mumbai-400001. Dear Sirs, Sub.: Regulation 30(11) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations 2015.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Towers, Dalal Street, Mumbai-400001.",
+        "Dear Sirs, Sub.: Regulation 30(11) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations 2015."
+      ],
       "whyItMatters": "The transaction may expand products, customers or geography. Valuation, integration and execution risks should be checked.",
       "riskNote": "Strategic announcements may take time to close and may not produce the expected synergies.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
         "mou"
       ],
@@ -13370,9 +13499,9 @@
       "profileUrl": "/technical-analysis/suzlon-energy-technical-analysis/",
       "triggerUrl": "/stocks/suzlon/",
       "aiEnhanced": false,
-      "impactScore": 51,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "impactScore": 55,
+      "materialityBand": "Moderate materiality",
+      "dataConfidence": 63,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -13385,9 +13514,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -13411,21 +13540,19 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 51/100 from business materiality 25/35, evidence 9/20, financial magnitude 0/20, market confirmation 7/15 and recency 10/10.",
+      "scoreExplanation": "Moderate materiality. The score is 55/100 from business materiality 25/35, evidence 13/20, financial magnitude 0/20, market confirmation 7/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
         "Business materiality: Transactions can alter business scale, products or geography."
       ],
-      "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted."
-      ],
+      "scoreLimitations": [],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": 3.48,
@@ -13434,7 +13561,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/suzlon-energy-ltd-2026-12-28-59f5dd308271/"
@@ -13451,20 +13578,25 @@
       "symbol": "ACC",
       "stockName": "ACC Limited",
       "companyName": "ACC Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "ACC Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "ACC Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "Dear Sir / Madam, Pursuant to SEBI PIT Regulations, we wish to inform you that the Trading Window for dealing in securities of the Company shall remain closed with effect from January 01, 2027, till 48 hours after the announcement of the Unaudited Financial Results of the Company for the quarter and nine months ended on December 31, 2026. The date for the upcoming Board Meeting of the Company for the declaration of the Unaudited Financial Results for the…",
+      "detailsText": "Dear Sir / Madam, Pursuant to SEBI PIT Regulations, we wish to inform you that the Trading Window for dealing in securities of the Company shall remain closed with effect from January 01, 2027, till 48 hours after the announcement of the Unaudited Financial Results of the Company for the quarter and nine months ended on December 31, 2026. The date for the upcoming Board Meeting of the Company for the declaration of the Unaudited Financial Results for the quarter and nine months ended on December 31, 2026, will be intimated in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Dear Sir / Madam, Pursuant to SEBI PIT Regulations, we wish to inform you that the Trading Window for dealing in securities of the Company shall remain closed with effect from January 01, 2027, till 48 hours after the announcement of the Unaudited Financial Results of the Company for the quarter and nine months ended on December 31, 2026.",
+        "The date for the upcoming Board Meeting of the Company for the declaration of the Unaudited Financial Results for the quarter and nine months ended on December 31, 2026, will be intimated in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
+        "results for the quarter",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:41:31+05:30",
@@ -13482,24 +13614,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/acc/",
       "aiEnhanced": false,
-      "impactScore": 38,
+      "impactScore": 52,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 29,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -13523,10 +13655,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 38/100 from business materiality 19/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 52/100 from business materiality 29/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Ownership changes matter only when transaction size and intent are meaningful."
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -13555,7 +13687,7 @@
       "eventSlug": "acc-limited-2026-12-28-a388486f633d",
       "eventUrl": "/stock-triggers/events/acc-limited-2026-12-28-a388486f633d/",
       "stockHubUrl": "/stocks/acc/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "4786baf65e65f60746",
@@ -13569,14 +13701,18 @@
       "sentiment": "Neutral",
       "subject": "Shareholders meeting",
       "rawSubject": "Shareholders meeting",
-      "summary": "Acme Solar Holdings Limited: ACME Solar Holdings Limited has submitted the Exchange the E-Voting results and Scrutiniser s Report of the Postal Ballot.",
-      "detailsText": "ACME Solar Holdings Limited has submitted the Exchange the E-Voting results and Scrutiniser s Report of the Postal Ballot.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Postal Ballot Notice and publication of Postal Ballot Notice in Newspapers, respectively, we are enclosing herewith; a.",
+      "detailsText": "Postal Ballot Notice and publication of Postal Ballot Notice in Newspapers, respectively, we are enclosing herewith; a.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Postal Ballot Notice and publication of Postal Ballot Notice in Newspapers, respectively, we are enclosing herewith; a."
+      ],
       "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
       "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [],
       "publishedAt": "2026-12-28T18:41:23+05:30",
       "publishedDisplay": "28-Dec-2026 18:41 IST",
@@ -13593,9 +13729,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/acmesolar/",
       "aiEnhanced": false,
-      "impactScore": 27,
+      "impactScore": 29,
       "materialityBand": "Informational",
-      "dataConfidence": 57,
+      "dataConfidence": 63,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -13608,9 +13744,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 11,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "some supporting detail; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -13634,13 +13770,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 27/100 from business materiality 8/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Informational. The score is 29/100 from business materiality 8/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: some supporting detail; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -13649,7 +13784,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -13675,20 +13810,23 @@
       "symbol": "AASTHA",
       "stockName": "Aastha Spintex Limited",
       "companyName": "Aastha Spintex Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Aastha Spintex Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Aastha Spintex Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of the Board Meeting for consideration of the Standalone and Consolidated Unaudited Financial Results of the Company for the quarter ending December 31, 2026, will be intimated in due course.",
+      "detailsText": "The date of the Board Meeting for consideration of the Standalone and Consolidated Unaudited Financial Results of the Company for the quarter ending December 31, 2026, will be intimated in due course.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of the Board Meeting for consideration of the Standalone and Consolidated Unaudited Financial Results of the Company for the quarter ending December 31, 2026, will be intimated in due course."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-28T18:41:02+05:30",
@@ -13706,7 +13844,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/aastha/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 49,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -13714,9 +13852,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -13747,10 +13885,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -13779,7 +13917,7 @@
       "eventSlug": "aastha-spintex-limited-2026-12-28-e39d9ff39375",
       "eventUrl": "/stock-triggers/events/aastha-spintex-limited-2026-12-28-e39d9ff39375/",
       "stockHubUrl": "/stocks/aastha/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "26c268d5dc3e769e97",
@@ -17049,7 +17187,7 @@
         "momentumScore": 70.9,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "High Weakness",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/brigade-enterprises-ltd-2026-12-28-ff54048b3f99/"
@@ -18407,7 +18545,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/avenue-supermarts-ltd-2026-12-28-fc97988e4109/"
@@ -19463,8 +19601,8 @@
       "changePct": 2.17,
       "indices": [
         "NIFTY PHARMA",
-        "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY 50",
+        "NIFTY 100"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -19535,7 +19673,7 @@
         "momentumScore": 83.7,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/dr-reddy-s-laboratories-ltd-2026-12-28-1bb973cce1ad/"
@@ -20779,7 +20917,7 @@
         "momentumScore": 64.6,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/muthoot-finance-ltd-2026-12-28-e46ca3004b89/"
@@ -21274,9 +21412,9 @@
       "cmp": 1115.5,
       "changePct": 1.85,
       "indices": [
-        "NIFTY INFRA",
+        "NIFTY 50",
         "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY INFRA"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -21347,7 +21485,7 @@
         "momentumScore": 86.4,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/max-healthcare-institute-ltd-2026-12-28-3cd09ab99e3f/"
@@ -22251,7 +22389,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/oil-india-ltd-2026-12-28-7c598bcfc7cb/"
@@ -23161,7 +23299,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/lloyds-metals-and-energy-ltd-2026-12-28-5516fb3ab9ef/"
@@ -26707,10 +26845,10 @@
       "cmp": 1941.5,
       "changePct": 0.08,
       "indices": [
-        "NIFTY INFRA",
+        "NIFTY 50",
         "S&P BSE SENSEX",
         "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY INFRA"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -26782,7 +26920,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bharti-airtel-ltd-2026-12-28-88fcc8d511ee/"
@@ -28029,7 +28167,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/adani-power-ltd-2026-12-28-220bf94bc7aa/"
@@ -30790,8 +30928,8 @@
       "changePct": -1.04,
       "indices": [
         "NIFTY METAL",
-        "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY 50",
+        "NIFTY 100"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -30863,7 +31001,7 @@
         "momentumScore": 59.1,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/adani-enterprises-ltd-2026-12-28-f06c29442519/"
@@ -33011,7 +33149,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bharat-forge-ltd-2026-12-28-bde24eb65522/"
@@ -33581,7 +33719,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bharat-forge-ltd-2026-12-28-4887da320d7e/"
@@ -36781,9 +36919,9 @@
       "cmp": 5277.0,
       "changePct": -0.43,
       "indices": [
-        "NIFTY INFRA",
+        "NIFTY 50",
         "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY INFRA"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -36855,7 +36993,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/interglobe-aviation-ltd-2026-12-28-b5e5eaa155d4/"
@@ -37762,7 +37900,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/cg-power-and-industrial-solutions-ltd-2026-12-28-42ddf7fb744a/"
@@ -39159,10 +39297,10 @@
       "cmp": 295.95,
       "changePct": -0.19,
       "indices": [
-        "NIFTY FMCG",
+        "NIFTY 50",
         "S&P BSE SENSEX",
         "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY FMCG"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -39233,7 +39371,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/itc-ltd-2026-12-28-028ac7a5fcc6/"
@@ -39502,9 +39640,9 @@
       "cmp": 1829.0,
       "changePct": 1.76,
       "indices": [
-        "NIFTY INFRA",
+        "NIFTY 50",
         "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY INFRA"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -39575,7 +39713,7 @@
         "momentumScore": 84.9,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/adani-ports-and-special-economic-zone-ltd-2026-12-28-a09d9dae0861/"
@@ -40368,7 +40506,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/nava-ltd-2026-12-28-257b9375725e/"
@@ -41834,7 +41972,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/cg-power-and-industrial-solutions-ltd-2026-12-28-49ee5083663d/"
@@ -44437,7 +44575,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/pvr-inox-ltd-2026-12-28-4ce6a4f0bb97/"
@@ -44553,7 +44691,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/ambuja-cements-ltd-2026-12-28-c9320d6afa95/"
@@ -45120,7 +45258,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/tube-investments-of-india-ltd-2026-12-28-18ea1d5fc592/"
@@ -47716,7 +47854,7 @@
         "momentumScore": 85.8,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/zee-entertainment-enterprises-ltd-2026-12-28-b31186ad6e07/"
@@ -48960,7 +49098,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/polycab-india-ltd-2026-12-28-b6bde4e97409/"
@@ -50021,9 +50159,9 @@
       "changePct": -1.3,
       "indices": [
         "NIFTY FINANCIAL SERVICES",
+        "NIFTY 50",
         "FINNIFTY",
-        "NIFTY 100",
-        "NIFTY 50"
+        "NIFTY 100"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -50095,7 +50233,7 @@
         "momentumScore": 61.5,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/shriram-finance-ltd-2026-12-28-fb4c98d9c157/"
@@ -52132,7 +52270,7 @@
         "momentumScore": 68.4,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/indraprastha-gas-ltd-2026-12-28-70b55e8f0e87/"
@@ -53039,7 +53177,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/siemens-energy-india-ltd-2026-12-28-a186c5b47bcc/"
@@ -53155,7 +53293,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/lupin-ltd-2026-12-28-72481f9a784e/"
@@ -55866,7 +56004,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vedanta-ltd-2026-12-28-29011efc5907/"
@@ -56095,7 +56233,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "28-Dec-2026 23:31 IST"
+        "updatedAt": "29-Dec-2026 02:02 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/mazagoan-dock-shipbuilders-ltd-2026-12-28-11c77b0ef590/"
