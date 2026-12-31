@@ -1,8 +1,8 @@
 {
   "toolName": "AIT Stock Trigger Intelligence",
-  "jobRunId": "stock-triggers-20270101T021239+0530",
-  "updatedAt": "01-Jan-2027 02:12 IST",
-  "generatedAt": "2027-01-01T02:12:39+05:30",
+  "jobRunId": "stock-triggers-20270101T051944+0530",
+  "updatedAt": "01-Jan-2027 05:19 IST",
+  "generatedAt": "2027-01-01T05:19:44+05:30",
   "fromDate": "25-Dec-2026",
   "toDate": "01-Jan-2027",
   "lookbackDays": 7,
@@ -13,7 +13,7 @@
   "sourceError": "",
   "aiEnabled": false,
   "aiEnhancedCount": 0,
-  "filingExtractedCount": 54,
+  "filingExtractedCount": 81,
   "filingExtractionAvailable": true,
   "sourceNote": "Fresh NSE corporate announcements are classified into business triggers and merged with upcoming corporate actions. Short transformed summaries are provided for discovery; always open the original filing.",
   "scoringModel": {
@@ -70,20 +70,20 @@
     "totalTriggers": 500,
     "trackedStocks": 398,
     "highImpactCount": 0,
-    "informationalCount": 178,
-    "averageMaterialityScore": 36.8,
-    "averageDataConfidence": 56.7,
-    "positiveCount": 31,
-    "cautionCount": 47,
-    "latestPublishedAt": "2027-01-01T02:09:26+05:30",
+    "informationalCount": 174,
+    "averageMaterialityScore": 37.0,
+    "averageDataConfidence": 57.5,
+    "positiveCount": 30,
+    "cautionCount": 51,
+    "latestPublishedAt": "2027-01-01T02:25:31+05:30",
     "categoryCounts": {
-      "Other Material Update": 153,
-      "Promoter / Insider Activity": 136,
-      "Management / Auditor Change": 90,
-      "Acquisition / Partnership": 26,
-      "Credit Rating Change": 24,
-      "Regulatory / Legal Development": 18,
-      "Quarterly / Financial Results": 14,
+      "Other Material Update": 154,
+      "Promoter / Insider Activity": 133,
+      "Management / Auditor Change": 92,
+      "Acquisition / Partnership": 25,
+      "Credit Rating Change": 23,
+      "Regulatory / Legal Development": 19,
+      "Quarterly / Financial Results": 15,
       "Investor Meeting / Conference Call": 13,
       "Large Order / Contract": 12,
       "Corporate Action": 7,
@@ -91,9 +91,9 @@
       "Fund Raise / Dilution": 1
     },
     "sentimentCounts": {
-      "Neutral": 422,
-      "Caution": 47,
-      "Positive": 31
+      "Neutral": 419,
+      "Caution": 51,
+      "Positive": 30
     }
   },
   "categories": [
@@ -155,6 +155,119 @@
     }
   ],
   "triggers": [
+    {
+      "id": "7b270bcf6478dc8d61",
+      "exchangeEventId": "106906452",
+      "stableEventId": "830e79b615d2",
+      "symbol": "FORCEMOT",
+      "stockName": "FORCE MOTORS LTD",
+      "companyName": "FORCE MOTORS LTD",
+      "category": "OTHER_MATERIAL",
+      "categoryLabel": "Other Material Update",
+      "sentiment": "Neutral",
+      "subject": "Monthly Business Updates",
+      "rawSubject": "Monthly Business Updates",
+      "summary": "No Category Number of Units December 2026 December 2025 % Increase / (Decrease) 1 Small Commercial Vehicles (SCV), Light Commercial Vehicles (LCV), Utility Vehicles (UV) and Sports Utility Vehicles (SUV) 3,782 2,952 28.12% 2) Sales – Export Sr.",
+      "detailsText": "No Category Number of Units December 2026 December 2025 % Increase / (Decrease) 1 Small Commercial Vehicles (SCV), Light Commercial Vehicles (LCV), Utility Vehicles (UV) and Sports Utility Vehicles (SUV) 3,782 2,952 28.12% 2) Sales – Export Sr.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "No Category Number of Units December 2026 December 2025 % Increase / (Decrease) 1 Small Commercial Vehicles (SCV), Light Commercial Vehicles (LCV), Utility Vehicles (UV) and Sports Utility Vehicles (SUV) 3,782 2,952 28.12% 2) Sales – Export Sr."
+      ],
+      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
+      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
+      "highlights": [],
+      "matchedSignals": [],
+      "publishedAt": "2027-01-01T02:25:31+05:30",
+      "publishedDisplay": "01-Jan-2027 02:25 IST",
+      "sourceType": "NSE Corporate Announcement",
+      "sourceUrl": "https://nsearchives.nseindia.in/corporate/FORCEMOTORS_01012027022502_166R30BSENSELimited31122026.pdf",
+      "sourcePageUrl": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=FORCEMOT&tabIndex=equity",
+      "attachmentUrl": "https://nsearchives.nseindia.in/corporate/FORCEMOTORS_01012027022502_166R30BSENSELimited31122026.pdf",
+      "sourceLinkType": "original-filing",
+      "cmp": null,
+      "changePct": null,
+      "indices": [],
+      "isFree": false,
+      "accessTier": "premium",
+      "profileUrl": "/technical-analysis/",
+      "triggerUrl": "/stocks/forcemot/",
+      "aiEnhanced": false,
+      "impactScore": 29,
+      "materialityBand": "Informational",
+      "dataConfidence": 57,
+      "scoreVersion": "2.0",
+      "scoreBreakdown": [
+        {
+          "id": "businessMateriality",
+          "label": "Business materiality",
+          "score": 8,
+          "max": 35,
+          "reason": "The filing requires additional facts before its business impact can be judged."
+        },
+        {
+          "id": "evidenceSpecificity",
+          "label": "Evidence specificity",
+          "score": 11,
+          "max": 20,
+          "reason": "adequate disclosure detail; direct source filing available"
+        },
+        {
+          "id": "financialMagnitude",
+          "label": "Financial magnitude",
+          "score": 0,
+          "max": 20,
+          "reason": "1 percentage metric(s) extracted, but no reliable rupee magnitude"
+        },
+        {
+          "id": "marketConfirmation",
+          "label": "Market confirmation",
+          "score": 0,
+          "max": 15,
+          "reason": "no current price/volume confirmation available"
+        },
+        {
+          "id": "recencyUrgency",
+          "label": "Recency / urgency",
+          "score": 10,
+          "max": 10,
+          "reason": "published within the last 24 hours"
+        }
+      ],
+      "scoreExplanation": "Informational. The score is 29/100 from business materiality 8/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreDrivers": [
+        "Recency / urgency: published within the last 24 hours",
+        "Evidence specificity: adequate disclosure detail; direct source filing available"
+      ],
+      "scoreLimitations": [
+        "No reliable amount, percentage or reporting period was extracted.",
+        "No unusual price or volume confirmation was available in the latest scanner data."
+      ],
+      "extractedFacts": {
+        "amountsCrore": [],
+        "largestAmountCrore": null,
+        "percentages": [
+          28.12
+        ],
+        "perShareRupees": [],
+        "actionRatios": [],
+        "highlightCount": 0
+      },
+      "marketContext": {
+        "changePct": null,
+        "volumeSurgeRatio": null,
+        "strengthScore": null,
+        "momentumScore": null,
+        "momentumBias": "",
+        "strengthSignal": "",
+        "updatedAt": ""
+      },
+      "legacyEventUrls": [],
+      "eventSlug": "force-motors-ltd-2027-01-01-830e79b615d2",
+      "eventUrl": "/stock-triggers/events/force-motors-ltd-2027-01-01-830e79b615d2/",
+      "stockHubUrl": "/stocks/forcemot/",
+      "categoryUrl": "/stock-triggers/category/other-material/"
+    },
     {
       "id": "6fbe8436bf0a84b9ac",
       "exchangeEventId": "106906451",
@@ -260,9 +373,11 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
-      "legacyEventUrls": [],
+      "legacyEventUrls": [
+        "/stock-triggers/events/ambuja-cements-ltd-2027-01-01-48e84bf983bf/"
+      ],
       "eventSlug": "ambuja-cements-ltd-2027-01-01-48e84bf983bf",
       "eventUrl": "/stock-triggers/events/ambuja-cements-ltd-2027-01-01-48e84bf983bf/",
       "stockHubUrl": "/stocks/ambujacem/",
@@ -379,7 +494,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "ambuja-cements-ltd-2027-01-01-133400a8a5d3",
@@ -501,7 +616,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "ambuja-cements-ltd-2027-01-01-8d44c8fa730b",
@@ -852,7 +967,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "ambuja-cements-ltd-2027-01-01-88b838aa3b06",
@@ -973,7 +1088,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "ambuja-cements-ltd-2027-01-01-3fb006fce1e1",
@@ -1319,7 +1434,9 @@
         "strengthSignal": "",
         "updatedAt": ""
       },
-      "legacyEventUrls": [],
+      "legacyEventUrls": [
+        "/stock-triggers/events/standard-engineering-technology-limited-2027-01-01-c57feb81b0d1/"
+      ],
       "eventSlug": "standard-engineering-technology-limited-2027-01-01-c57feb81b0d1",
       "eventUrl": "/stock-triggers/events/standard-engineering-technology-limited-2027-01-01-c57feb81b0d1/",
       "stockHubUrl": "/stocks/setl/",
@@ -1364,12 +1481,12 @@
       "cmp": 518.0,
       "changePct": 2.31,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "FINNIFTY",
-        "NIFTY BANK",
         "NIFTY FINANCIAL SERVICES",
+        "NIFTY BANK",
+        "FINNIFTY",
+        "S&P BSE SENSEX",
         "NIFTY 100",
+        "NIFTY 50",
         "NIFTY PVT BANK"
       ],
       "isFree": true,
@@ -1441,9 +1558,11 @@
         "momentumScore": 86.1,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
-      "legacyEventUrls": [],
+      "legacyEventUrls": [
+        "/stock-triggers/events/kotak-mahindra-bank-ltd-2027-01-01-1c9493555617/"
+      ],
       "eventSlug": "kotak-mahindra-bank-ltd-2027-01-01-1c9493555617",
       "eventUrl": "/stock-triggers/events/kotak-mahindra-bank-ltd-2027-01-01-1c9493555617/",
       "stockHubUrl": "/stocks/kotakbank/",
@@ -2476,7 +2595,7 @@
         "momentumScore": 66.1,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Bearish Volume Surge",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "yes-bank-ltd-2026-12-31-1b948d390625",
@@ -3543,7 +3662,7 @@
         "momentumScore": 72.9,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "cholamandalam-investment-and-finance-company-ltd-2026-12-31-402e6b6bdd82",
@@ -4401,10 +4520,10 @@
       "cmp": 581.65,
       "changePct": 0.62,
       "indices": [
-        "NIFTY 50",
-        "FINNIFTY",
         "NIFTY FINANCIAL SERVICES",
-        "NIFTY 100"
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -4475,7 +4594,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "hdfc-life-insurance-company-ltd-2026-12-31-f403a5776d22",
@@ -5215,12 +5334,12 @@
       "cmp": 846.25,
       "changePct": 1.74,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "FINNIFTY",
-        "NIFTY BANK",
         "NIFTY FINANCIAL SERVICES",
+        "NIFTY BANK",
+        "FINNIFTY",
+        "S&P BSE SENSEX",
         "NIFTY 100",
+        "NIFTY 50",
         "NIFTY PVT BANK"
       ],
       "isFree": true,
@@ -5292,7 +5411,7 @@
         "momentumScore": 73.8,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/hdfc-bank-ltd-2026-12-31-0ff3e551ea85/"
@@ -5343,8 +5462,8 @@
       "cmp": 416.15,
       "changePct": 0.64,
       "indices": [
-        "NIFTY 50",
-        "NIFTY 100"
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -5417,7 +5536,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [],
       "eventSlug": "eternal-ltd-2026-12-31-ed75bed19f44",
@@ -6757,9 +6876,9 @@
       "cmp": 1315.0,
       "changePct": -0.75,
       "indices": [
-        "NIFTY 50",
         "NIFTY PHARMA",
-        "NIFTY 100"
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -6830,7 +6949,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/dr-reddy-s-laboratories-ltd-2026-12-31-f2c298f2d722/"
@@ -7064,7 +7183,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/punjab-sind-bank-2026-12-31-010ed21f02bc/"
@@ -7115,9 +7234,9 @@
       "cmp": 1315.0,
       "changePct": -0.75,
       "indices": [
-        "NIFTY 50",
         "NIFTY PHARMA",
-        "NIFTY 100"
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -7188,7 +7307,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/dr-reddy-s-laboratories-ltd-2026-12-31-90707d1547a8/"
@@ -7309,7 +7428,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/punjab-sind-bank-2026-12-31-69adcf2d6208/"
@@ -7828,9 +7947,9 @@
       "changePct": -1.48,
       "indices": [
         "NIFTY BANK",
-        "NIFTY 100",
+        "NIFTY NEXT 50",
         "NIFTY PSU BANK",
-        "NIFTY NEXT 50"
+        "NIFTY 100"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -7907,7 +8026,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bank-of-baroda-2026-12-31-b93249359739/"
@@ -9316,14 +9435,19 @@
       "sentiment": "Caution",
       "subject": "Resignation of Director/KMP/SMP",
       "rawSubject": "Resignation of Director/KMP/SMP",
-      "summary": "Ganga Forging Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "detailsText": "Ganga Forging Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "BMhI\u0005D%\u0003\u0003O\u0016y %.ٜ\"9eJlA 鹲 06 'h ݩrvŭ\\'|s^'>@> @ \u0004>\"~y%tsj'~˧@&䦈LXf M\u0019!S?\u0018 ;ҿ )r\u00117%zz$\u001a\u000ew[\u001b0glN}7k\u00185e \u0014\b \b]5 \u0016hg5-;llPoP\u000ea\u001bx\u000f\u0007!\u0005C:\".M,F/,F\u0010aѳ\u0002 \u0003 -\u001a>p ݐ^0 ܞM{s@\u0017/' .4Ӯsuunî.nU\u001bӻ4$>E\u0006NEXB\u0018!0أ\u0018ov$p\u0002'hhHT!JRIR[a o ܦ'\u001a\u0005$R#g|5\u0014FR{iU4\u0015jKeBvv)2n *.RJQ\u000f+io! S@ \u0006Jms#I 4)mb\"k}- (\u0012bH) !ch ~C\u0006ΜA-q62 ]U#B5b0S]BXp*q4,%PN\\fCB!",
+      "detailsText": "BMhI\u0005D%\u0003\u0003O\u0016y %.ٜ\"9eJlA 鹲 06 'h ݩrvŭ\\'|s^'>@> @ \u0004>\"~y%tsj'~˧@&䦈LXf M\u0019!S?\u0018 ;ҿ )r\u00117%zz$\u001a\u000ew[\u001b0glN}7k\u00185e \u0014\b \b]5 \u0016hg5-;llPoP\u000ea\u001bx\u000f\u0007!\u0005C:\".M,F/,F\u0010aѳ\u0002 \u0003 -\u001a>p ݐ^0 ܞM{s@\u0017/' .4Ӯsuunî.nU\u001bӻ4$>E\u0006NEXB\u0018!0أ\u0018ov$p\u0002'hhHT!JRIR[a o ܦ'\u001a\u0005$R#g|5\u0014FR{iU4\u0015jKeBvv)2n *.RJQ\u000f+io! S@ \u0006Jms#I 4)mb\"k}- (\u0012bH) !ch ~C\u0006ΜA-q62 ]U#B5b0S]BXp*q4,%PN\\fCB!",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "BMhI\u0005D%\u0003\u0003O\u0016y %.ٜ\"9eJlA 鹲 06 'h ݩrvŭ\\'|s^'>@> @ \u0004>\"~y%tsj'~˧@&䦈LXf M\u0019!S?\u0018 ;ҿ )r\u00117%zz$\u001a\u000ew[\u001b0glN}7k\u00185e \u0014\b \b]5 \u0016hg5-;llPoP\u000ea\u001bx\u000f\u0007!\u0005C:\".M,F/,F\u0010aѳ\u0002 \u0003 -\u001a>p ݐ^0 ܞM{s@\u0017/' .4Ӯsuunî.nU\u001bӻ4$>E\u0006NEXB\u0018!0أ\u0018ov$p\u0002'hhHT!JRIR[a o ܦ'\u001a\u0005$R#g|5\u0014FR{iU4\u0015jKeBvv)2n *.RJQ\u000f+io!",
+        "S@ \u0006Jms#I 4)mb\"k}- (\u0012bH) !ch ~C\u0006ΜA-q62 ]U#B5b0S]BXp*q4,%PN\\fCB!"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "7%"
+      ],
       "matchedSignals": [
         "resignation",
         "director"
@@ -9343,9 +9467,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/gangaforge/",
       "aiEnhanced": false,
-      "impactScore": 35,
+      "impactScore": 41,
       "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -9358,16 +9482,16 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "1 percentage metric(s) extracted, but no reliable rupee magnitude"
         },
         {
           "id": "marketConfirmation",
@@ -9384,22 +9508,23 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 35/100 from business materiality 16/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 16/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Leadership or auditor changes may affect governance and execution."
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
-        "percentages": [],
+        "percentages": [
+          7.0
+        ],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -9430,14 +9555,20 @@
       "sentiment": "Neutral",
       "subject": "Shareholders meeting",
       "rawSubject": "Shareholders meeting",
-      "summary": "Consolidated Finvest & Holdings Limited filed an official update titled ‘Notice of Postal Ballot’.",
-      "detailsText": "Consolidated Finvest & Holdings Limited has informed the Exchange regarding Notice of Postal Ballot",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "In compliance with MCA Circulars, the Postal Ballot Notice is being sent only through electronic mode to those Members whose email addresses are registered with the Company/Depositories/ Registrar and Share Transfer Agent (‘RTA’) as on Friday, December 25, 2026 (“Cut-off date”). In compliance with the MCA Circulars, this Notice is being sent only through electronic mode to those Members whose names appear on the Register of Members / Register of…",
+      "detailsText": "In compliance with MCA Circulars, the Postal Ballot Notice is being sent only through electronic mode to those Members whose email addresses are registered with the Company/Depositories/ Registrar and Share Transfer Agent (‘RTA’) as on Friday, December 25, 2026 (“Cut-off date”). In compliance with the MCA Circulars, this Notice is being sent only through electronic mode to those Members whose names appear on the Register of Members / Register of Beneficial Owners as on cut-off date i.e. In accordance with the MCA Circulars, the Company has made necessary arrangements for the Members to register their e-mail address.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "In compliance with MCA Circulars, the Postal Ballot Notice is being sent only through electronic mode to those Members whose email addresses are registered with the Company/Depositories/ Registrar and Share Transfer Agent (‘RTA’) as on Friday, December 25, 2026 (“Cut-off date”).",
+        "In compliance with the MCA Circulars, this Notice is being sent only through electronic mode to those Members whose names appear on the Register of Members / Register of Beneficial Owners as on cut-off date i.e.",
+        "In accordance with the MCA Circulars, the Company has made necessary arrangements for the Members to register their e-mail address."
+      ],
       "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
       "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [],
       "publishedAt": "2026-12-31T19:16:12+05:30",
       "publishedDisplay": "31-Dec-2026 19:16 IST",
@@ -9454,9 +9585,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/consofinvt/",
       "aiEnhanced": false,
-      "impactScore": 27,
+      "impactScore": 33,
       "materialityBand": "Informational",
-      "dataConfidence": 47,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -9469,9 +9600,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -9495,13 +9626,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 27/100 from business materiality 8/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Informational. The score is 33/100 from business materiality 8/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -9510,7 +9640,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -9541,11 +9671,15 @@
       "sentiment": "Positive",
       "subject": "Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility",
       "rawSubject": "Updates",
-      "summary": "Emmvee Photovoltaic Power Limited filed an official update titled ‘Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility’.",
-      "detailsText": "Emmvee Photovoltaic Power Limited has informed the Exchange regarding 'Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility'.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "BSE Scrip Code: 544608 National Stock Exchange of India Limited Exchange Plaza, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai - 400 051 NSE Scrip Symbol: EMMVEE Dear Sir/Ma’am, Sub: Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility We hereby inform you that the implementation of the Company's 6 GW Solar… However, the commissioning of the Company's proposed 6 GW Solar Module Manufacturing Facility…",
+      "detailsText": "BSE Scrip Code: 544608 National Stock Exchange of India Limited Exchange Plaza, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai - 400 051 NSE Scrip Symbol: EMMVEE Dear Sir/Ma’am, Sub: Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility We hereby inform you that the implementation of the Company's 6 GW Solar… However, the commissioning of the Company's proposed 6 GW Solar Module Manufacturing Facility, originally envisaged by the end of December 2026, has been delayed due to certain execution-related issues and is now expected to be completed within February 15, 2027. The delay in commissioning of the Solar Module Manufacturing Facility is not expected to have any impact on the Company's business operations or financial performance during the current or ensuing financial year.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "BSE Scrip Code: 544608 National Stock Exchange of India Limited Exchange Plaza, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai - 400 051 NSE Scrip Symbol: EMMVEE Dear Sir/Ma’am, Sub: Intimation regarding revised commissioning timeline of Solar Module Manufacturing Facility We hereby inform you that the implementation of the Company's 6 GW Solar…",
+        "However, the commissioning of the Company's proposed 6 GW Solar Module Manufacturing Facility, originally envisaged by the end of December 2026, has been delayed due to certain execution-related issues and is now expected to be completed within February 15, 2027.",
+        "The delay in commissioning of the Solar Module Manufacturing Facility is not expected to have any impact on the Company's business operations or financial performance during the current or ensuing financial year."
+      ],
       "whyItMatters": "New capacity may support future growth, but utilisation, funding, commissioning delays and demand determine the real benefit.",
       "riskNote": "Project delays, cost overruns, low utilisation and debt-funded capex can reduce the expected benefit.",
       "highlights": [],
@@ -9567,9 +9701,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/emmvee/",
       "aiEnhanced": false,
-      "impactScore": 44,
+      "impactScore": 46,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -9582,9 +9716,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 13,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -9608,7 +9742,7 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 44/100 from business materiality 23/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 46/100 from business materiality 23/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
         "Business materiality: Capacity additions can affect future growth after commissioning and utilisation."
@@ -9765,15 +9899,22 @@
       "sentiment": "Neutral",
       "subject": "Bajel Projects Limited Bags a Mega order worth &#8377; 350 Cr+ for the construction of 400 kV Transmission Line in Karnataka",
       "rawSubject": "Press Release",
-      "summary": "Bajel Projects Limited filed an official update titled ‘Bajel Projects Limited Bags a Mega order worth &#8377; 350 Cr+ for the construction of 400 kV Transmission Line in Karnataka’.",
-      "detailsText": "Bajel Projects Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \"Bajel Projects Limited Bags a Mega order worth &#8377; 350 Cr+ for the construction of 400 kV Transmission Line in Karnataka\".",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "With this order, Bajel Projects closes 2026 on a strong note with the highest-ever, record unexecuted order book, capping a year of key wins in India and overseas. Gujarat: The company’s highest-ever transmission order, worth ₹1,500 crore, for 765 kV lines from Halvad to Vadodara Maharashtra: A ₹700+ crore order for a 400/220 kV substation at Saswad, Pune",
+      "detailsText": "With this order, Bajel Projects closes 2026 on a strong note with the highest-ever, record unexecuted order book, capping a year of key wins in India and overseas. Gujarat: The company’s highest-ever transmission order, worth ₹1,500 crore, for 765 kV lines from Halvad to Vadodara Maharashtra: A ₹700+ crore order for a 400/220 kV substation at Saswad, Pune",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "With this order, Bajel Projects closes 2026 on a strong note with the highest-ever, record unexecuted order book, capping a year of key wins in India and overseas.",
+        "Gujarat: The company’s highest-ever transmission order, worth ₹1,500 crore, for 765 kV lines from Halvad to Vadodara",
+        "Maharashtra: A ₹700+ crore order for a 400/220 kV substation at Saswad, Pune"
+      ],
       "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
       "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
       "highlights": [
-        "350 Cr"
+        "₹1,500 crore",
+        "₹700",
+        "1,500 crore",
+        "400/220"
       ],
       "matchedSignals": [],
       "publishedAt": "2026-12-31T19:11:51+05:30",
@@ -9791,9 +9932,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/bajel/",
       "aiEnhanced": false,
-      "impactScore": 42,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 63,
+      "impactScore": 55,
+      "materialityBand": "Moderate materiality",
+      "dataConfidence": 89,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -9806,16 +9947,16 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 13,
+          "score": 20,
           "max": 20,
-          "reason": "adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
+          "reason": "detailed disclosure text; 4 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
-          "score": 11,
+          "score": 17,
           "max": 20,
-          "reason": "largest extracted monetary value is approximately ₹350.00 crore"
+          "reason": "largest extracted monetary value is approximately ₹1,500.00 crore"
         },
         {
           "id": "marketConfirmation",
@@ -9832,23 +9973,26 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 42/100 from business materiality 8/35, evidence 13/20, financial magnitude 11/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Moderate materiality. The score is 55/100 from business materiality 8/35, evidence 20/20, financial magnitude 17/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
-        "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 4 concrete fact(s) extracted; direct source filing available",
+        "Recency / urgency: published within the last 24 hours"
       ],
       "scoreLimitations": [
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
         "amountsCrore": [
+          1500.0,
           350.0
         ],
-        "largestAmountCrore": 350.0,
+        "largestAmountCrore": 1500.0,
         "percentages": [],
         "perShareRupees": [],
-        "actionRatios": [],
-        "highlightCount": 1
+        "actionRatios": [
+          "400:220"
+        ],
+        "highlightCount": 4
       },
       "marketContext": {
         "changePct": null,
@@ -9970,7 +10114,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/alkem-laboratories-ltd-2026-12-31-c989b05a538a/"
@@ -9992,16 +10136,23 @@
       "sentiment": "Neutral",
       "subject": "disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Appointment of Senior Management Personnel",
       "rawSubject": "Appointment",
-      "summary": "Relaxo Footwears Limited filed an official update titled ‘disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Appointment of Senior Management Personnel’.",
-      "detailsText": "Relaxo Footwears Limited has informed the Exchange regarding disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Appointment of Senior Management Personnel.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Thanking You, For Relaxo Footwears Limited, Amit Roy Chief Financial Officer Encl. as stated above BSE Limited, Corporate Relationship Department Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400 001 National Stock Exchange of India Limited, Listing Department, Exchange Plaza, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai - 400 051 Scrip Code – 530517 Scrip Code – RELAXO Classification: Internal Annexure Disclosure in terms… Date and term of…",
+      "detailsText": "Thanking You, For Relaxo Footwears Limited, Amit Roy Chief Financial Officer Encl. as stated above BSE Limited, Corporate Relationship Department Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400 001 National Stock Exchange of India Limited, Listing Department, Exchange Plaza, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai - 400 051 Scrip Code – 530517 Scrip Code – RELAXO Classification: Internal Annexure Disclosure in terms… Date and term of appointment Appointed as Vice President – E-Commerce, designated as Senior Management Personnel of the Company, with effect from January 5, 2027.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Thanking You, For Relaxo Footwears Limited, Amit Roy Chief Financial Officer Encl.",
+        "as stated above BSE Limited, Corporate Relationship Department Phiroze Jeejeebhoy Towers, Dalal Street, Mumbai – 400 001 National Stock Exchange of India Limited, Listing Department, Exchange Plaza, C-1, Block G, Bandra Kurla Complex, Bandra (E), Mumbai - 400 051 Scrip Code – 530517 Scrip Code – RELAXO Classification: Internal Annexure Disclosure in terms…",
+        "Date and term of appointment Appointed as Vice President – E-Commerce, designated as Senior Management Personnel of the Company, with effect from January 5, 2027."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
-        "appointment"
+        "appointment",
+        "chief financial officer"
       ],
       "publishedAt": "2026-12-31T19:08:23+05:30",
       "publishedDisplay": "31-Dec-2026 19:08 IST",
@@ -10018,24 +10169,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/relaxo/",
       "aiEnhanced": false,
-      "impactScore": 36,
+      "impactScore": 41,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 15,
+          "score": 16,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 15,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -10059,13 +10210,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 36/100 from business materiality 15/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 16/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -10074,7 +10224,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -10216,11 +10366,13 @@
       "sentiment": "Caution",
       "subject": "Resignation of Director/KMP/SMP",
       "rawSubject": "Resignation of Director/KMP/SMP",
-      "summary": "Precot Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "detailsText": "Precot Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "e0`\u0004\u00187a_\u0010f[,{ g \u0013\u0004g>\u0007龌9 o I\u0006!\u001bz\u00047 J ۲ hEi6~Y}R^Rg1#\b\"~Ŗb&3骬M-a>`5[\u0015\u000e V\u0004J\u0003\u0016\u0002kiܵ&ԥu\u00049= e x\"Qiu\u0004w5C C5KS\u0001\u0015\u0003y}RĠ1B.\u0003*.\b=t\u0003\u0007?~.i1\u0013\u001bat.ۙbQq=Q\u0019\u0011\b4ݟ9*!JJCF\u0018p_xd^Nk\u000et\u0013b [$}\u0015\u0010ܷ\u0018Atf\u0002L J\u0004\u0011~Y).v\u0001O\u0005 3L\u0007 ŝ\u000e\u001a0 4ֹ0\u0014 1:+ކc\"\u0001Ӫ\u0012\u0006La\u001aO]\bD\u0006z5(0`\u0005\u000et_\u0006 \u0007L}w]- \u0013i\u0010͉6j RB\u001b\u0018=RG\u0016a$Q\u0005}9&8xA ; )\u0004C_~#\"d @pZ&Odc\u0013M \u00027D]\u0001E\u0010g 4ʛDh&G{\u001a Y`s;Jf*Y\u0012c\u0006Q\"\u0012J\u0012HH\\bE$\u0001'\u0013H \u000f C^lrÓ\u0006Β \u0011Ȋ5HKq\\h@d…",
+      "detailsText": "e0`\u0004\u00187a_\u0010f[,{ g \u0013\u0004g>\u0007龌9 o I\u0006!\u001bz\u00047 J ۲ hEi6~Y}R^Rg1#\b\"~Ŗb&3骬M-a>`5[\u0015\u000e V\u0004J\u0003\u0016\u0002kiܵ&ԥu\u00049= e x\"Qiu\u0004w5C C5KS\u0001\u0015\u0003y}RĠ1B.\u0003*.\b=t\u0003\u0007?~.i1\u0013\u001bat.ۙbQq=Q\u0019\u0011\b4ݟ9*!JJCF\u0018p_xd^Nk\u000et\u0013b [$}\u0015\u0010ܷ\u0018Atf\u0002L J\u0004\u0011~Y).v\u0001O\u0005 3L\u0007 ŝ\u000e\u001a0 4ֹ0\u0014 1:+ކc\"\u0001Ӫ\u0012\u0006La\u001aO]\bD\u0006z5(0`\u0005\u000et_\u0006 \u0007L}w]- \u0013i\u0010͉6j RB\u001b\u0018=RG\u0016a$Q\u0005}9&8xA ; )\u0004C_~#\"d @pZ&Odc\u0013M \u00027D]\u0001E\u0010g 4ʛDh&G{\u001a Y`s;Jf*Y\u0012c\u0006Q\"\u0012J\u0012HH\\bE$\u0001'\u0013H \u000f C^lrÓ\u0006Β \u0011Ȋ5HKq\\h@d…",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "e0`\u0004\u00187a_\u0010f[,{ g \u0013\u0004g>\u0007龌9 o I\u0006!\u001bz\u00047 J ۲ hEi6~Y}R^Rg1#\b\"~Ŗb&3骬M-a>`5[\u0015\u000e V\u0004J\u0003\u0016\u0002kiܵ&ԥu\u00049= e x\"Qiu\u0004w5C C5KS\u0001\u0015\u0003y}RĠ1B.\u0003*.\b=t\u0003\u0007?~.i1\u0013\u001bat.ۙbQq=Q\u0019\u0011\b4ݟ9*!JJCF\u0018p_xd^Nk\u000et\u0013b [$}\u0015\u0010ܷ\u0018Atf\u0002L J\u0004\u0011~Y).v\u0001O\u0005 3L\u0007 ŝ\u000e\u001a0 4ֹ0\u0014 1:+ކc\"\u0001Ӫ\u0012\u0006La\u001aO]\bD\u0006z5(0`\u0005\u000et_\u0006 \u0007L}w]- \u0013i\u0010͉6j RB\u001b\u0018=RG\u0016a$Q\u0005}9&8xA ; )\u0004C_~#\"d @pZ&Odc\u0013M \u00027D]\u0001E\u0010g 4ʛDh&G{\u001a Y`s;Jf*Y\u0012c\u0006Q\"\u0012J\u0012HH\\bE$\u0001'\u0013H \u000f C^lrÓ\u0006Β \u0011Ȋ5HKq\\h@d…"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [],
@@ -10243,9 +10395,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/precot/",
       "aiEnhanced": false,
-      "impactScore": 35,
+      "impactScore": 39,
       "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -10258,9 +10410,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -10284,10 +10436,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 35/100 from business materiality 16/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 39/100 from business materiality 16/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Leadership or auditor changes may affect governance and execution."
+        "Evidence specificity: detailed disclosure text; direct source filing available"
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -10444,16 +10596,21 @@
       "sentiment": "Neutral",
       "subject": "Financial Results / Earnings Update",
       "rawSubject": "Outcome of Board Meeting",
-      "summary": "TMC Transformers (India) Limited: TMC Transformers (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-      "detailsText": "TMC Transformers (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Considered and approved the Un-audited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, as recommended by the Audit Committee. The Statutory Auditors have carried out a ‘Limited Review’ of the Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026. Accordingly, copy of the Un-audited Standalone and Consolidated Financial Results along with…",
+      "detailsText": "Considered and approved the Un-audited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, as recommended by the Audit Committee. The Statutory Auditors have carried out a ‘Limited Review’ of the Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026. Accordingly, copy of the Un-audited Standalone and Consolidated Financial Results along with the Limited Review Reports issued by the Statutory Auditors of the Company, for the quarter and half year ended September 30, 2026, are enclosed as ‘AnnexureA’ herewith for your record.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Considered and approved the Un-audited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, as recommended by the Audit Committee.",
+        "The Statutory Auditors have carried out a ‘Limited Review’ of the Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026.",
+        "Accordingly, copy of the Un-audited Standalone and Consolidated Financial Results along with the Limited Review Reports issued by the Statutory Auditors of the Company, for the quarter and half year ended September 30, 2026, are enclosed as ‘AnnexureA’ herewith for your record."
+      ],
       "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
       "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
         "financial results",
+        "results for the quarter",
         "earnings"
       ],
       "publishedAt": "2026-12-31T19:00:57+05:30",
@@ -10471,24 +10628,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/tmcindia/",
       "aiEnhanced": false,
-      "impactScore": 47,
+      "impactScore": 52,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 28,
+          "score": 29,
           "max": 35,
           "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -10512,7 +10669,7 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 47/100 from business materiality 28/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 52/100 from business materiality 29/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
         "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
@@ -10783,16 +10940,21 @@
       "sentiment": "Neutral",
       "subject": "Appointment of Mr Biplav Kumar Mishra as Chief Vigilance Officer of the company w.e.f. December 31, 2026",
       "rawSubject": "Appointment",
-      "summary": "Bank of Maharashtra filed an official update titled ‘Appointment of Mr Biplav Kumar Mishra as Chief Vigilance Officer of the company w.e.f. December 31, 2026’.",
-      "detailsText": "Bank of Maharashtra has informed the Exchange regarding Appointment of Mr Biplav Kumar Mishra as Chief Vigilance Officer of the company w.e.f. December 31, 2026.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "dated December 16, 2026, Shri Biplav Kumar Mishra has been appointed as Chief Vigilance Officer (CVO) of the Bank of Maharashtra. Prior to joining Bank of Maharashtra as Chief Vigilance Officer, he served as General Manager at Canara Bank, heading the Centralized Procurement & Vendor Management Vertical. Thanking you, Yours faithfully, For Bank of Maharashtra (Vishal Sethia) Company Secretary & Compliance Officer",
+      "detailsText": "dated December 16, 2026, Shri Biplav Kumar Mishra has been appointed as Chief Vigilance Officer (CVO) of the Bank of Maharashtra. Prior to joining Bank of Maharashtra as Chief Vigilance Officer, he served as General Manager at Canara Bank, heading the Centralized Procurement & Vendor Management Vertical. Thanking you, Yours faithfully, For Bank of Maharashtra (Vishal Sethia) Company Secretary & Compliance Officer",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "dated December 16, 2026, Shri Biplav Kumar Mishra has been appointed as Chief Vigilance Officer (CVO) of the Bank of Maharashtra.",
+        "Prior to joining Bank of Maharashtra as Chief Vigilance Officer, he served as General Manager at Canara Bank, heading the Centralized Procurement & Vendor Management Vertical.",
+        "Thanking you, Yours faithfully, For Bank of Maharashtra (Vishal Sethia) Company Secretary & Compliance Officer"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [],
       "matchedSignals": [
-        "appointment"
+        "appointment",
+        "company secretary"
       ],
       "publishedAt": "2026-12-31T18:55:34+05:30",
       "publishedDisplay": "31-Dec-2026 18:55 IST",
@@ -10811,24 +10973,24 @@
       "profileUrl": "/technical-analysis/bank-of-maharashtra-technical-analysis/",
       "triggerUrl": "/stocks/mahabank/",
       "aiEnhanced": false,
-      "impactScore": 38,
+      "impactScore": 41,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 15,
+          "score": 16,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 13,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -10852,10 +11014,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 38/100 from business materiality 15/35, evidence 11/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 16/35, evidence 13/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; direct source filing available"
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted."
@@ -10875,7 +11037,7 @@
         "momentumScore": 63.3,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bank-of-maharashtra-2026-12-31-f0e3a7de1b4d/"
@@ -10897,14 +11059,18 @@
       "sentiment": "Neutral",
       "subject": "Change in Management",
       "rawSubject": "Change in Management",
-      "summary": "HDFC Bank Limited has informed the Exchange about change in Management",
-      "detailsText": "HDFC Bank Limited has informed the Exchange about change in Management",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "During his association with the Bank for nearly 31 years, Mr Roy was responsible for overseeing the Bank’s Liability and Asset Operations, encompassing various payment systems, cheque clearing, Cash Management Services (CMS), Currency Chest, ATMs, Gold Loans, Trade Finance and Treasury Operations.",
+      "detailsText": "During his association with the Bank for nearly 31 years, Mr Roy was responsible for overseeing the Bank’s Liability and Asset Operations, encompassing various payment systems, cheque clearing, Cash Management Services (CMS), Currency Chest, ATMs, Gold Loans, Trade Finance and Treasury Operations.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "During his association with the Bank for nearly 31 years, Mr Roy was responsible for overseeing the Bank’s Liability and Asset Operations, encompassing various payment systems, cheque clearing, Cash Management Services (CMS), Currency Chest, ATMs, Gold Loans, Trade Finance and Treasury Operations."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
         "change in management"
       ],
@@ -10918,12 +11084,12 @@
       "cmp": 846.25,
       "changePct": 1.74,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "FINNIFTY",
-        "NIFTY BANK",
         "NIFTY FINANCIAL SERVICES",
+        "NIFTY BANK",
+        "FINNIFTY",
+        "S&P BSE SENSEX",
         "NIFTY 100",
+        "NIFTY 50",
         "NIFTY PVT BANK"
       ],
       "isFree": true,
@@ -10931,9 +11097,9 @@
       "profileUrl": "/technical-analysis/hdfc-bank-technical-analysis/",
       "triggerUrl": "/stocks/hdfcbank/",
       "aiEnhanced": false,
-      "impactScore": 36,
+      "impactScore": 40,
       "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -10946,9 +11112,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -10972,21 +11138,19 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 36/100 from business materiality 15/35, evidence 9/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 15/35, evidence 13/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
       ],
-      "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted."
-      ],
+      "scoreLimitations": [],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": 1.74,
@@ -10995,7 +11159,7 @@
         "momentumScore": 73.8,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/hdfc-bank-ltd-2026-12-31-ebeb650eb930/"
@@ -11017,14 +11181,22 @@
       "sentiment": "Neutral",
       "subject": "ESOP/ESOS/ESPS",
       "rawSubject": "ESOP/ESOS/ESPS",
-      "summary": "International Conveyors Limited filed an official update titled ‘Allotment of 268000 Shares’.",
-      "detailsText": "International Conveyors Limited has informed the Exchange regarding Allotment of 268000 Shares.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "1 each aggregating to Rs 6,37,81,000/- 6,40,49,000 equity shares of Re. 1 each aggregating to Rs 6,40,49,000/- The statement under Regulation 10(c) of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 is enclosed as “Annexure A”. Shares are issued in Dematerialized form 11 Distinctive number of the share, if applicable: 67902001 to 68170000 12 ISIN Number of the shares if issued in Demat: INE575C01027 13 Exercise price per share: Rs…",
+      "detailsText": "1 each aggregating to Rs 6,37,81,000/- 6,40,49,000 equity shares of Re. 1 each aggregating to Rs 6,40,49,000/- The statement under Regulation 10(c) of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 is enclosed as “Annexure A”. Shares are issued in Dematerialized form 11 Distinctive number of the share, if applicable: 67902001 to 68170000 12 ISIN Number of the shares if issued in Demat: INE575C01027 13 Exercise price per share: Rs 27.86/- per share 14 Premium per share: Re.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "1 each aggregating to Rs 6,37,81,000/- 6,40,49,000 equity shares of Re.",
+        "1 each aggregating to Rs 6,40,49,000/- The statement under Regulation 10(c) of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 is enclosed as “Annexure A”.",
+        "Shares are issued in Dematerialized form 11 Distinctive number of the share, if applicable: 67902001 to 68170000 12 ISIN Number of the shares if issued in Demat: INE575C01027 13 Exercise price per share: Rs 27.86/- per share 14 Premium per share: Re."
+      ],
       "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
       "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
+      "highlights": [
+        "Rs 6,37,81,000",
+        "Rs 6,40,49,000",
+        "Rs 27.86"
+      ],
       "matchedSignals": [],
       "publishedAt": "2026-12-31T18:52:04+05:30",
       "publishedDisplay": "31-Dec-2026 18:52 IST",
@@ -11041,9 +11213,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/intlconv/",
       "aiEnhanced": false,
-      "impactScore": 27,
-      "materialityBand": "Informational",
-      "dataConfidence": 47,
+      "impactScore": 37,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 83,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -11056,9 +11228,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 19,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 3 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11082,13 +11254,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 27/100 from business materiality 8/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 37/100 from business materiality 8/35, evidence 19/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 3 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -11097,7 +11268,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 3
       },
       "marketContext": {
         "changePct": null,
@@ -11128,14 +11299,20 @@
       "sentiment": "Neutral",
       "subject": "Sustainability Report for the Financial Year 2025-2026",
       "rawSubject": "Updates",
-      "summary": "Anant Raj Limited filed an official update titled ‘Sustainability Report for the Financial Year 2025-2026’.",
-      "detailsText": "Anant Raj Limited has informed the Exchange regarding 'Sustainability Report for the Financial Year 2025-2026'.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "1969 \" ANANT RAJ LIMITED ARL/CS/13615 December 31, 2026 The Secretary, The Manager The National Stock Exchange of | Listing Department India Limited, The BSE Limited, “Exchange Plaza”, 5th Floor, Phiroze Jeejeebhoy Towers, Plot No C/1, G-Block, Bandra — Kurla | Dalal Street, Mumbai — 400001 Complex, Bandra (E), Mumbai-400051 Scrip code: ANANTRAJ Scrip… In recent years, the Company has also expanded into data center and cloud services, broadening its role…",
+      "detailsText": "1969 \" ANANT RAJ LIMITED ARL/CS/13615 December 31, 2026 The Secretary, The Manager The National Stock Exchange of | Listing Department India Limited, The BSE Limited, “Exchange Plaza”, 5th Floor, Phiroze Jeejeebhoy Towers, Plot No C/1, G-Block, Bandra — Kurla | Dalal Street, Mumbai — 400001 Complex, Bandra (E), Mumbai-400051 Scrip code: ANANTRAJ Scrip… In recent years, the Company has also expanded into data center and cloud services, broadening its role from developing physical spaces to enabling digital infrastructure. It provides stakeholders with an overview of matters that are significant to Anant Raj Limited and its stakeholders, while supporting transparent reporting against internationally recognized sustainability principles and the Company's applicable Securities and Exchange Board of India BRSR and BRSR Core disclosures.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "1969 \" ANANT RAJ LIMITED ARL/CS/13615 December 31, 2026 The Secretary, The Manager The National Stock Exchange of | Listing Department India Limited, The BSE Limited, “Exchange Plaza”, 5th Floor, Phiroze Jeejeebhoy Towers, Plot No C/1, G-Block, Bandra — Kurla | Dalal Street, Mumbai — 400001 Complex, Bandra (E), Mumbai-400051 Scrip code: ANANTRAJ Scrip…",
+        "In recent years, the Company has also expanded into data center and cloud services, broadening its role from developing physical spaces to enabling digital infrastructure.",
+        "It provides stakeholders with an overview of matters that are significant to Anant Raj Limited and its stakeholders, while supporting transparent reporting against internationally recognized sustainability principles and the Company's applicable Securities and Exchange Board of India BRSR and BRSR Core disclosures."
+      ],
       "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
       "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [],
       "publishedAt": "2026-12-31T18:51:42+05:30",
       "publishedDisplay": "31-Dec-2026 18:51 IST",
@@ -11154,9 +11331,9 @@
       "profileUrl": "/technical-analysis/anant-raj-technical-analysis/",
       "triggerUrl": "/stocks/anantraj/",
       "aiEnhanced": false,
-      "impactScore": 29,
-      "materialityBand": "Informational",
-      "dataConfidence": 57,
+      "impactScore": 35,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -11169,9 +11346,9 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11195,21 +11372,19 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 29/100 from business materiality 8/35, evidence 9/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 35/100 from business materiality 8/35, evidence 15/20, financial magnitude 0/20, market confirmation 2/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
-      "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted."
-      ],
+      "scoreLimitations": [],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": -0.04,
@@ -11218,7 +11393,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/anant-raj-ltd-2026-12-31-2eecf192f084/"
@@ -11240,17 +11415,27 @@
       "sentiment": "Caution",
       "subject": "Resignation of Ms Bhumi Mistry as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026",
       "rawSubject": "Resignation",
-      "summary": "Suvidhaa Infoserve Limited filed an official update titled ‘Resignation of Ms Bhumi Mistry as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026’.",
-      "detailsText": "Suvidhaa Infoserve Limited has informed the Exchange regarding Resignation of Ms Bhumi Mistry as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Details as required under Regulation 30 read with Part A, Para A of Schedule Ill of the SEBI Listing Regulations, 2015 and SEBI Circular No HO/49/14/14(7)2025CFDPOD2/I/3762/2026 dated January 30, 2026, with respect to resignation of Company Secretary & Compliance Officer are enclosed as Annexure A. For Suvidhaa Infoserve Limited Naresh Sharma Managing Director DIN: 09071085 Place: Mumbai Suvidhaa lnfoserve Limited (Formerly known as Suvidhaa lnfoserve…",
+      "detailsText": "Details as required under Regulation 30 read with Part A, Para A of Schedule Ill of the SEBI Listing Regulations, 2015 and SEBI Circular No HO/49/14/14(7)2025CFDPOD2/I/3762/2026 dated January 30, 2026, with respect to resignation of Company Secretary & Compliance Officer are enclosed as Annexure A. For Suvidhaa Infoserve Limited Naresh Sharma Managing Director DIN: 09071085 Place: Mumbai Suvidhaa lnfoserve Limited (Formerly known as Suvidhaa lnfoserve Pvt. appointment, reappointment, resignation, removal, death or otherwise Ms Bhumi Mistry has resigned from the position of Company Secretary & Compliance Officer of the company with effect from the close of business hours of December 31, 2026 to pursue an alternate career opportunity outside the Organization.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Details as required under Regulation 30 read with Part A, Para A of Schedule Ill of the SEBI Listing Regulations, 2015 and SEBI Circular No HO/49/14/14(7)2025CFDPOD2/I/3762/2026 dated January 30, 2026, with respect to resignation of Company Secretary & Compliance Officer are enclosed as Annexure A.",
+        "For Suvidhaa Infoserve Limited Naresh Sharma Managing Director DIN: 09071085 Place: Mumbai Suvidhaa lnfoserve Limited (Formerly known as Suvidhaa lnfoserve Pvt.",
+        "appointment, reappointment, resignation, removal, death or otherwise Ms Bhumi Mistry has resigned from the position of Company Secretary & Compliance Officer of the company with effect from the close of business hours of December 31, 2026 to pursue an alternate career opportunity outside the Organization."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "49/14",
+        "3762/2026"
+      ],
       "matchedSignals": [
         "resignation",
-        "company secretary"
+        "appointment",
+        "managing director",
+        "company secretary",
+        "director"
       ],
       "publishedAt": "2026-12-31T18:51:26+05:30",
       "publishedDisplay": "31-Dec-2026 18:51 IST",
@@ -11267,31 +11452,31 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/suvidhaa/",
       "aiEnhanced": false,
-      "impactScore": 37,
+      "impactScore": 46,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 77,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 16,
+          "score": 19,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 17,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 2 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "corporate action ratio extracted: 49:14, 3762:2026"
         },
         {
           "id": "marketConfirmation",
@@ -11308,13 +11493,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 37/100 from business materiality 16/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 46/100 from business materiality 19/35, evidence 17/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 2 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -11322,8 +11506,11 @@
         "largestAmountCrore": null,
         "percentages": [],
         "perShareRupees": [],
-        "actionRatios": [],
-        "highlightCount": 0
+        "actionRatios": [
+          "49:14",
+          "3762:2026"
+        ],
+        "highlightCount": 2
       },
       "marketContext": {
         "changePct": null,
@@ -11349,20 +11536,26 @@
       "symbol": "PAVNAIND",
       "stockName": "Pavna Industries Limited",
       "companyName": "Pavna Industries Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "MANAGEMENT_CHANGE",
+      "categoryLabel": "Management / Auditor Change",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Pavna Industries Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Pavna Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
-      "highlights": [],
+      "summary": "Towers, Dalal Street, MUMBAI-400001 Scrip Code: 543915 The National Stock Exchange of India Ltd, Exchange Plaza, Bandra-Kurla Complex, Bandra (East), MUMBAI-400051 NSE Symbol: PAVNAIND ISIN: INE07S101038 Subject: Intimation of Closure of Trading Window. Accordingly, all the Insiders (including Directors, KMP’s, SMP’s and Designated Persons as per company Insider Code and their immediate relatives) of the Company have been intimated not to enter into any…",
+      "detailsText": "Towers, Dalal Street, MUMBAI-400001 Scrip Code: 543915 The National Stock Exchange of India Ltd, Exchange Plaza, Bandra-Kurla Complex, Bandra (East), MUMBAI-400051 NSE Symbol: PAVNAIND ISIN: INE07S101038 Subject: Intimation of Closure of Trading Window. Accordingly, all the Insiders (including Directors, KMP’s, SMP’s and Designated Persons as per company Insider Code and their immediate relatives) of the Company have been intimated not to enter into any transaction involving the securities of the Company during the aforesaid period of closure of Trading Window.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Towers, Dalal Street, MUMBAI-400001 Scrip Code: 543915 The National Stock Exchange of India Ltd, Exchange Plaza, Bandra-Kurla Complex, Bandra (East), MUMBAI-400051 NSE Symbol: PAVNAIND ISIN: INE07S101038 Subject: Intimation of Closure of Trading Window.",
+        "Accordingly, all the Insiders (including Directors, KMP’s, SMP’s and Designated Persons as per company Insider Code and their immediate relatives) of the Company have been intimated not to enter into any transaction involving the securities of the Company during the aforesaid period of closure of Trading Window."
+      ],
+      "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
+      "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
+        "director",
         "insider trading"
       ],
       "publishedAt": "2026-12-31T18:50:59+05:30",
@@ -11380,24 +11573,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/pavnaind/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 41,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 16,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 15,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11421,13 +11614,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 16/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -11436,7 +11628,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -11453,7 +11645,7 @@
       "eventSlug": "pavna-industries-limited-2026-12-31-d64ad8d69529",
       "eventUrl": "/stock-triggers/events/pavna-industries-limited-2026-12-31-d64ad8d69529/",
       "stockHubUrl": "/stocks/pavnaind/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/management-change/"
     },
     {
       "id": "04d17d4dc4758f40fb",
@@ -11467,17 +11659,24 @@
       "sentiment": "Caution",
       "subject": "Resignation of Mr Achuth Menon M as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026",
       "rawSubject": "Resignation",
-      "summary": "Precot Limited filed an official update titled ‘Resignation of Mr Achuth Menon M as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026’.",
-      "detailsText": "Precot Limited has informed the Exchange regarding Resignation of Mr Achuth Menon M as Company Secretary & Compliance Officer of the company w.e.f. December 31, 2026.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Sub: Intimation under Regulation 30 - Resignation of Chief Financial Officer (Key Managerial Personnel) of the Company Dear Sir/ Madam, We hereby inform you that MrAchuth Menon M (ACS : A63980) has resigned from the position of Company Secretary (Key Managerial Personnel) of the Company with effect from the close of business hours of December 31st, 2026. Thanking You, Yours Faithfully, For PRECOT Limited, Ashwin Chandran, Chairman and Managing Director…",
+      "detailsText": "Sub: Intimation under Regulation 30 - Resignation of Chief Financial Officer (Key Managerial Personnel) of the Company Dear Sir/ Madam, We hereby inform you that MrAchuth Menon M (ACS : A63980) has resigned from the position of Company Secretary (Key Managerial Personnel) of the Company with effect from the close of business hours of December 31st, 2026. Thanking You, Yours Faithfully, For PRECOT Limited, Ashwin Chandran, Chairman and Managing Director, DIN : 00001884. Mr Achuth Menon M has resigned from the position of Company Secretary (Key Managerial Personnel) of Precot Limited due to personal reasons.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Sub: Intimation under Regulation 30 - Resignation of Chief Financial Officer (Key Managerial Personnel) of the Company Dear Sir/ Madam, We hereby inform you that MrAchuth Menon M (ACS : A63980) has resigned from the position of Company Secretary (Key Managerial Personnel) of the Company with effect from the close of business hours of December 31st, 2026.",
+        "Thanking You, Yours Faithfully, For PRECOT Limited, Ashwin Chandran, Chairman and Managing Director, DIN : 00001884.",
+        "Mr Achuth Menon M has resigned from the position of Company Secretary (Key Managerial Personnel) of Precot Limited due to personal reasons."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [],
       "matchedSignals": [
         "resignation",
-        "company secretary"
+        "chief financial officer",
+        "managing director",
+        "company secretary",
+        "key managerial personnel"
       ],
       "publishedAt": "2026-12-31T18:50:53+05:30",
       "publishedDisplay": "31-Dec-2026 18:50 IST",
@@ -11494,24 +11693,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/precot/",
       "aiEnhanced": false,
-      "impactScore": 37,
+      "impactScore": 42,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 16,
+          "score": 19,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 13,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11535,10 +11734,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 37/100 from business materiality 16/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 42/100 from business materiality 19/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; direct source filing available"
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -11673,7 +11872,7 @@
         "momentumScore": 66.6,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/biocon-ltd-2026-12-31-a1bf6008c264/"
@@ -11695,14 +11894,19 @@
       "sentiment": "Caution",
       "subject": "Resignation of Director/KMP/SMP",
       "rawSubject": "Resignation of Director/KMP/SMP",
-      "summary": "Ganga Forging Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "detailsText": "Ganga Forging Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "BMhI\u0005D%\u0003\u0003O\u0016y %.ٜ\"9eJlA 鹲 06 'h ݩrvŭ\\'|s^'>@> @ \u0004>\"~y%tsj'~˧@&䦈LXf M\u0019!S?\u0018 ;ҿ )r\u00117%zz$\u001a\u000ew[\u001b0glN}7k\u00185e \u0014\b \b]5 \u0016hg5-;llPoP\u000ea\u001bx\u000f\u0007!\u0005C:\".M,F/,F\u0010aѳ\u0002 \u0003 -\u001a>p ݐ^0 ܞM{s@\u0017/' .4Ӯsuunî.nU\u001bӻ4$>E\u0006NEXB\u0018!0أ\u0018ov$p\u0002'hhHT!JRIR[a o ܦ'\u001a\u0005$R#g|5\u0014FR{iU4\u0015jKeBvv)2n *.RJQ\u000f+io! S@ \u0006Jms#I 4)mb\"k}- (\u0012bH) !ch ~C\u0006ΜA-q62 ]U#B5b0S]BXp*q4,%PN\\fCB!",
+      "detailsText": "BMhI\u0005D%\u0003\u0003O\u0016y %.ٜ\"9eJlA 鹲 06 'h ݩrvŭ\\'|s^'>@> @ \u0004>\"~y%tsj'~˧@&䦈LXf M\u0019!S?\u0018 ;ҿ )r\u00117%zz$\u001a\u000ew[\u001b0glN}7k\u00185e \u0014\b \b]5 \u0016hg5-;llPoP\u000ea\u001bx\u000f\u0007!\u0005C:\".M,F/,F\u0010aѳ\u0002 \u0003 -\u001a>p ݐ^0 ܞM{s@\u0017/' .4Ӯsuunî.nU\u001bӻ4$>E\u0006NEXB\u0018!0أ\u0018ov$p\u0002'hhHT!JRIR[a o ܦ'\u001a\u0005$R#g|5\u0014FR{iU4\u0015jKeBvv)2n *.RJQ\u000f+io! S@ \u0006Jms#I 4)mb\"k}- (\u0012bH) !ch ~C\u0006ΜA-q62 ]U#B5b0S]BXp*q4,%PN\\fCB!",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "BMhI\u0005D%\u0003\u0003O\u0016y %.ٜ\"9eJlA 鹲 06 'h ݩrvŭ\\'|s^'>@> @ \u0004>\"~y%tsj'~˧@&䦈LXf M\u0019!S?\u0018 ;ҿ )r\u00117%zz$\u001a\u000ew[\u001b0glN}7k\u00185e \u0014\b \b]5 \u0016hg5-;llPoP\u000ea\u001bx\u000f\u0007!\u0005C:\".M,F/,F\u0010aѳ\u0002 \u0003 -\u001a>p ݐ^0 ܞM{s@\u0017/' .4Ӯsuunî.nU\u001bӻ4$>E\u0006NEXB\u0018!0أ\u0018ov$p\u0002'hhHT!JRIR[a o ܦ'\u001a\u0005$R#g|5\u0014FR{iU4\u0015jKeBvv)2n *.RJQ\u000f+io!",
+        "S@ \u0006Jms#I 4)mb\"k}- (\u0012bH) !ch ~C\u0006ΜA-q62 ]U#B5b0S]BXp*q4,%PN\\fCB!"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "7%"
+      ],
       "matchedSignals": [
         "resignation",
         "director"
@@ -11722,9 +11926,9 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/gangaforge/",
       "aiEnhanced": false,
-      "impactScore": 35,
+      "impactScore": 41,
       "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
@@ -11737,16 +11941,16 @@
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "1 percentage metric(s) extracted, but no reliable rupee magnitude"
         },
         {
           "id": "marketConfirmation",
@@ -11763,22 +11967,23 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 35/100 from business materiality 16/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 16/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Leadership or auditor changes may affect governance and execution."
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
         "amountsCrore": [],
         "largestAmountCrore": null,
-        "percentages": [],
+        "percentages": [
+          7.0
+        ],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -11809,16 +12014,22 @@
       "sentiment": "Neutral",
       "subject": "Change in Management",
       "rawSubject": "Change in Management",
-      "summary": "National Aluminium Company Limited: change in Management.",
-      "detailsText": "National Aluminium Company Limited has informed the Exchange about change in Management.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Shri Pramath Kumar Mohanty Executive Director (Production) 2. Shri Sandeep Darbari Executive Director (Corporate Affairs) आपकी जानरी और अिभलेख हेतु/This is for your information and record. Ltd (भरत कु मार साš) /(Bharat Kumar Sahu) कं पनी सिचव और अनुपालन अिधकारी/ Company Secretary & Compliance Officer ACS: 9953",
+      "detailsText": "Shri Pramath Kumar Mohanty Executive Director (Production) 2. Shri Sandeep Darbari Executive Director (Corporate Affairs) आपकी जानरी और अिभलेख हेतु/This is for your information and record. Ltd (भरत कु मार साš) /(Bharat Kumar Sahu) कं पनी सिचव और अनुपालन अिधकारी/ Company Secretary & Compliance Officer ACS: 9953",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Shri Pramath Kumar Mohanty Executive Director (Production) 2.",
+        "Shri Sandeep Darbari Executive Director (Corporate Affairs) आपकी जानरी और अिभलेख हेतु/This is for your information and record.",
+        "Ltd (भरत कु मार साš) /(Bharat Kumar Sahu) कं पनी सिचव और अनुपालन अिधकारी/ Company Secretary & Compliance Officer ACS: 9953"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [],
       "matchedSignals": [
-        "change in management"
+        "change in management",
+        "company secretary",
+        "director"
       ],
       "publishedAt": "2026-12-31T18:43:14+05:30",
       "publishedDisplay": "31-Dec-2026 18:43 IST",
@@ -11838,24 +12049,24 @@
       "profileUrl": "/technical-analysis/national-aluminium-technical-analysis/",
       "triggerUrl": "/stocks/nationalum/",
       "aiEnhanced": false,
-      "impactScore": 41,
+      "impactScore": 47,
       "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 15,
+          "score": 17,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11879,10 +12090,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 15/35, evidence 9/20, financial magnitude 0/20, market confirmation 7/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 47/100 from business materiality 17/35, evidence 13/20, financial magnitude 0/20, market confirmation 7/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Market confirmation: daily move +4.25%; volume 2.27× 20-day average"
+        "Evidence specificity: detailed disclosure text; direct source filing available"
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted."
@@ -11902,7 +12113,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/national-aluminium-co-ltd-2026-12-31-6936455af56f/"
@@ -11921,18 +12132,26 @@
       "companyName": "Sutlej Textiles and Industries Limited",
       "category": "MANAGEMENT_CHANGE",
       "categoryLabel": "Management / Auditor Change",
-      "sentiment": "Neutral",
+      "sentiment": "Caution",
       "subject": "Change in Director(s)",
       "rawSubject": "Change in Director(s)",
-      "summary": "Sutlej Textiles and Industries Limited filed an official update titled ‘Change in Director(s) of the company’.",
-      "detailsText": "Sutlej Textiles and Industries Limited has informed the Exchange regarding Change in Director(s) of the company.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Mills:Bhawanimandi (Raj.), Kathua (J&K), Baddi (H.P.), Bhilad (Guj.) 31st December, 2026 BSE Ltd Phiroze Jeejeebhoy Towers, Dalal Street, Fort, Mumbai 400 001. Disclosure under Regulation 30 of SEBI Listing Regulations read with SEBI Master Circular and additional information in case of resignation of an Independent Director as per SEBI Listing Regulations, 2015 are furnished in Annexure A You are requested to kindly take note of the above. Thanking you…",
+      "detailsText": "Mills:Bhawanimandi (Raj.), Kathua (J&K), Baddi (H.P.), Bhilad (Guj.) 31st December, 2026 BSE Ltd Phiroze Jeejeebhoy Towers, Dalal Street, Fort, Mumbai 400 001. Disclosure under Regulation 30 of SEBI Listing Regulations read with SEBI Master Circular and additional information in case of resignation of an Independent Director as per SEBI Listing Regulations, 2015 are furnished in Annexure A You are requested to kindly take note of the above. Thanking you Yours faithfully For Sutlej Textiles and Industries Limited Manoj Contractor Company Secretary and Compliance Officer Encl.: a/a SUTLEJ TEXTILES AND INDUSTRIES LIMITED Lotus Corporate Park, ‘E’ Wing, 5th/6th Floor, 185/A, Graham Firth Compound, Near Jay Coach, Goregaon (East), Mumbai 400 063, INDIA.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Mills:Bhawanimandi (Raj.), Kathua (J&K), Baddi (H.P.), Bhilad (Guj.) 31st December, 2026 BSE Ltd Phiroze Jeejeebhoy Towers, Dalal Street, Fort, Mumbai 400 001.",
+        "Disclosure under Regulation 30 of SEBI Listing Regulations read with SEBI Master Circular and additional information in case of resignation of an Independent Director as per SEBI Listing Regulations, 2015 are furnished in Annexure A You are requested to kindly take note of the above.",
+        "Thanking you Yours faithfully For Sutlej Textiles and Industries Limited Manoj Contractor Company Secretary and Compliance Officer Encl.: a/a SUTLEJ TEXTILES AND INDUSTRIES LIMITED Lotus Corporate Park, ‘E’ Wing, 5th/6th Floor, 185/A, Graham Firth Compound, Near Jay Coach, Goregaon (East), Mumbai 400 063, INDIA."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
+        "resignation",
+        "company secretary",
         "director"
       ],
       "publishedAt": "2026-12-31T18:42:29+05:30",
@@ -11950,24 +12169,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/sutlejtex/",
       "aiEnhanced": false,
-      "impactScore": 34,
-      "materialityBand": "Informational",
-      "dataConfidence": 57,
+      "impactScore": 42,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 15,
+          "score": 17,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -11991,13 +12210,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 34/100 from business materiality 15/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 42/100 from business materiality 17/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -12006,7 +12224,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -12146,20 +12364,33 @@
       "symbol": "SHARDAMOTR",
       "stockName": "Sharda Motor Industries Limited",
       "companyName": "Sharda Motor Industries Limited",
-      "category": "OTHER_MATERIAL",
-      "categoryLabel": "Other Material Update",
-      "sentiment": "Neutral",
+      "category": "REGULATORY_LEGAL",
+      "categoryLabel": "Regulatory / Legal Development",
+      "sentiment": "Caution",
       "subject": "Action(s) taken or orders passed",
       "rawSubject": "Action(s) taken or orders passed",
-      "summary": "Sharda Motor Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-      "detailsText": "Sharda Motor Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
-      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
-      "highlights": [],
-      "matchedSignals": [],
+      "summary": "Type of communication received Order of Additional Commissioner, Chennai 3. Brief summary of the material contentsof the communication received, including reasons for receipt of the communication Order copy passed by Additional commissioner – Chennai FY 2022-23 for adjudication of Show Cause Notice No 58/2025-GST (JC) dated 20.08.2025. Details of any penalty or restriction or sanction imposed pursuant to the communication Tax demand amount Rs…",
+      "detailsText": "Type of communication received Order of Additional Commissioner, Chennai 3. Brief summary of the material contentsof the communication received, including reasons for receipt of the communication Order copy passed by Additional commissioner – Chennai FY 2022-23 for adjudication of Show Cause Notice No 58/2025-GST (JC) dated 20.08.2025. Details of any penalty or restriction or sanction imposed pursuant to the communication Tax demand amount Rs 2,91,45,976/- Penalty Amount Rs 31,46,583/- 10.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Type of communication received Order of Additional Commissioner, Chennai 3.",
+        "Brief summary of the material contentsof the communication received, including reasons for receipt of the communication Order copy passed by Additional commissioner – Chennai FY 2022-23 for adjudication of Show Cause Notice No 58/2025-GST (JC) dated 20.08.2025.",
+        "Details of any penalty or restriction or sanction imposed pursuant to the communication Tax demand amount Rs 2,91,45,976/- Penalty Amount Rs 31,46,583/- 10."
+      ],
+      "whyItMatters": "Regulatory or legal developments can create financial and reputational risk. Verify the amount, stage and company response.",
+      "riskNote": "The final liability may differ from the disclosed demand or allegation; follow subsequent appeals and orders.",
+      "highlights": [
+        "Rs 2,91,45,976",
+        "Rs 31,46,583",
+        "58/2025",
+        "FY 2022-23"
+      ],
+      "matchedSignals": [
+        "penalty",
+        "show cause",
+        "tax demand"
+      ],
       "publishedAt": "2026-12-31T18:41:09+05:30",
       "publishedDisplay": "31-Dec-2026 18:41 IST",
       "sourceType": "NSE Corporate Announcement",
@@ -12175,31 +12406,31 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/shardamotr/",
       "aiEnhanced": false,
-      "impactScore": 27,
-      "materialityBand": "Informational",
-      "dataConfidence": 47,
+      "impactScore": 55,
+      "materialityBand": "Moderate materiality",
+      "dataConfidence": 89,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 8,
+          "score": 25,
           "max": 35,
-          "reason": "The filing requires additional facts before its business impact can be judged."
+          "reason": "Legal or regulatory developments can create financial and reputational risk."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 20,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 4 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "corporate action ratio extracted: 58:2025"
         },
         {
           "id": "marketConfirmation",
@@ -12216,13 +12447,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 27/100 from business materiality 8/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Moderate materiality. The score is 55/100 from business materiality 25/35, evidence 20/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
-        "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 4 concrete fact(s) extracted; direct source filing available",
+        "Recency / urgency: published within the last 24 hours"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -12230,8 +12460,10 @@
         "largestAmountCrore": null,
         "percentages": [],
         "perShareRupees": [],
-        "actionRatios": [],
-        "highlightCount": 0
+        "actionRatios": [
+          "58:2025"
+        ],
+        "highlightCount": 4
       },
       "marketContext": {
         "changePct": null,
@@ -12248,7 +12480,7 @@
       "eventSlug": "sharda-motor-industries-limited-2026-12-31-c5699625e8d8",
       "eventUrl": "/stock-triggers/events/sharda-motor-industries-limited-2026-12-31-c5699625e8d8/",
       "stockHubUrl": "/stocks/shardamotr/",
-      "categoryUrl": "/stock-triggers/category/other-material/"
+      "categoryUrl": "/stock-triggers/category/regulatory-legal/"
     },
     {
       "id": "d96f9640941e578130",
@@ -12257,18 +12489,20 @@
       "symbol": "ARMEE",
       "stockName": "ArMee Infotech Limited",
       "companyName": "ArMee Infotech Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "OTHER_MATERIAL",
+      "categoryLabel": "Other Material Update",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "ArMee Infotech Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "ArMee Infotech Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of Board meeting at which the said results will be considered shall be intimated in due course of time for the quarter ended December 31, 2026.",
+      "detailsText": "The date of Board meeting at which the said results will be considered shall be intimated in due course of time for the quarter ended December 31, 2026.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of Board meeting at which the said results will be considered shall be intimated in due course of time for the quarter ended December 31, 2026."
+      ],
+      "whyItMatters": "The filing may affect business expectations or governance. Read the original disclosure before drawing a conclusion.",
+      "riskNote": "The headline may omit conditions or limitations contained in the attached filing.",
       "highlights": [],
       "matchedSignals": [
         "insider trading"
@@ -12288,17 +12522,17 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/armee/",
       "aiEnhanced": false,
-      "impactScore": 40,
-      "materialityBand": "Low materiality",
+      "impactScore": 30,
+      "materialityBand": "Informational",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 9,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "The filing requires additional facts before its business impact can be judged."
         },
         {
           "id": "evidenceSpecificity",
@@ -12329,7 +12563,7 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Informational. The score is 30/100 from business materiality 9/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
         "Evidence specificity: adequate disclosure detail; direct source filing available"
@@ -12361,7 +12595,7 @@
       "eventSlug": "armee-infotech-limited-2026-12-31-0bfc6d33183d",
       "eventUrl": "/stock-triggers/events/armee-infotech-limited-2026-12-31-0bfc6d33183d/",
       "stockHubUrl": "/stocks/armee/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/other-material/"
     },
     {
       "id": "94da3ef245784ae63b",
@@ -12484,20 +12718,27 @@
       "symbol": "VRAJ",
       "stockName": "Vraj Iron and Steel Limited",
       "companyName": "Vraj Iron and Steel Limited",
-      "category": "CREDIT_RATING",
-      "categoryLabel": "Credit Rating Change",
+      "category": "ACQUISITION_PARTNERSHIP",
+      "categoryLabel": "Acquisition / Partnership",
       "sentiment": "Neutral",
       "subject": "Credit Rating",
       "rawSubject": "Credit Rating",
-      "summary": "Vraj Iron and Steel Limited has informed the Exchange about Credit Rating",
-      "detailsText": "Vraj Iron and Steel Limited has informed the Exchange about Credit Rating",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "A rating change can affect borrowing cost, lender confidence and refinancing ability. Read the rating rationale and outlook.",
-      "riskNote": "Read the complete rating rationale; reaffirmation may still include a negative outlook or elevated leverage.",
-      "highlights": [],
+      "summary": "Towers, Dalal Street, Fort Mumbai - 400001 Ref: BSE security code: 544204 Sub: Intimation of Credit Rating. No Facilities Amount (in Crore) Rating Rating Action I Long Term Bank Facilities 78.00 CARE A-; Stable Reaffirmed 2 Long Term / Short Term Bank Facilities s0.00 CARE A-; Stable/ CARE 42+ Reaffirmed Priva Namdeo II 9 l. CARE Ratings Ltd reserves the right to revise/reaffirm/withdraw the rating assigned as also revise the outlook, as a result of…",
+      "detailsText": "Towers, Dalal Street, Fort Mumbai - 400001 Ref: BSE security code: 544204 Sub: Intimation of Credit Rating. No Facilities Amount (in Crore) Rating Rating Action I Long Term Bank Facilities 78.00 CARE A-; Stable Reaffirmed 2 Long Term / Short Term Bank Facilities s0.00 CARE A-; Stable/ CARE 42+ Reaffirmed Priva Namdeo II 9 l. CARE Ratings Ltd reserves the right to revise/reaffirm/withdraw the rating assigned as also revise the outlook, as a result of periodic review/surveillance, based on any event or information which in the opinion of CARE Ratings Ltd warrants such an action.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Towers, Dalal Street, Fort Mumbai - 400001 Ref: BSE security code: 544204 Sub: Intimation of Credit Rating.",
+        "No Facilities Amount (in Crore) Rating Rating Action I Long Term Bank Facilities 78.00 CARE A-; Stable Reaffirmed 2 Long Term / Short Term Bank Facilities s0.00 CARE A-; Stable/ CARE 42+ Reaffirmed Priva Namdeo II 9 l.",
+        "CARE Ratings Ltd reserves the right to revise/reaffirm/withdraw the rating assigned as also revise the outlook, as a result of periodic review/surveillance, based on any event or information which in the opinion of CARE Ratings Ltd warrants such an action."
+      ],
+      "whyItMatters": "The transaction may expand products, customers or geography. Valuation, integration and execution risks should be checked.",
+      "riskNote": "Strategic announcements may take time to close and may not produce the expected synergies.",
+      "highlights": [
+        "rs,"
+      ],
       "matchedSignals": [
+        "mou",
         "credit rating"
       ],
       "publishedAt": "2026-12-31T18:36:37+05:30",
@@ -12515,24 +12756,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/vraj/",
       "aiEnhanced": false,
-      "impactScore": 38,
+      "impactScore": 51,
       "materialityBand": "Low materiality",
-      "dataConfidence": 47,
+      "dataConfidence": 71,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 26,
           "max": 35,
-          "reason": "Ratings can influence borrowing cost and refinancing access."
+          "reason": "Transactions can alter business scale, products or geography."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 15,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -12556,13 +12797,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 38/100 from business materiality 19/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 51/100 from business materiality 26/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Ratings can influence borrowing cost and refinancing access."
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -12571,7 +12811,7 @@
         "percentages": [],
         "perShareRupees": [],
         "actionRatios": [],
-        "highlightCount": 0
+        "highlightCount": 1
       },
       "marketContext": {
         "changePct": null,
@@ -12588,7 +12828,7 @@
       "eventSlug": "vraj-iron-and-steel-limited-2026-12-31-c85ed122ba22",
       "eventUrl": "/stock-triggers/events/vraj-iron-and-steel-limited-2026-12-31-c85ed122ba22/",
       "stockHubUrl": "/stocks/vraj/",
-      "categoryUrl": "/stock-triggers/category/credit-rating/"
+      "categoryUrl": "/stock-triggers/category/acquisition-partnership/"
     },
     {
       "id": "d082ee620bc80b3c35",
@@ -12709,20 +12949,23 @@
       "symbol": "LAGNAM",
       "stockName": "Lagnam Spintex Limited",
       "companyName": "Lagnam Spintex Limited",
-      "category": "PROMOTER_ACTIVITY",
-      "categoryLabel": "Promoter / Insider Activity",
+      "category": "RESULTS",
+      "categoryLabel": "Quarterly / Financial Results",
       "sentiment": "Neutral",
       "subject": "Trading Window",
       "rawSubject": "Trading Window",
-      "summary": "Lagnam Spintex Limited filed an official update titled ‘Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015’.",
-      "detailsText": "Lagnam Spintex Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "Promoter and insider transactions can change ownership signals. The size, route and reason are more important than the headline alone.",
-      "riskNote": "Small transactions can be immaterial; verify quantity, percentage holding and whether shares are pledged.",
+      "summary": "The date of announcement of the Unaudited Financial Results of the Company for the quarter ended 31st December, 2026 and re-opening of the trading window shall be intimated in due course of time.",
+      "detailsText": "The date of announcement of the Unaudited Financial Results of the Company for the quarter ended 31st December, 2026 and re-opening of the trading window shall be intimated in due course of time.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "The date of announcement of the Unaudited Financial Results of the Company for the quarter ended 31st December, 2026 and re-opening of the trading window shall be intimated in due course of time."
+      ],
+      "whyItMatters": "Financial results reveal current growth, profitability, margins and balance-sheet trends. Compare the numbers with prior periods and expectations.",
+      "riskNote": "One quarter may be affected by seasonality or one-off items; inspect cash flow, margins and management commentary.",
       "highlights": [],
       "matchedSignals": [
+        "financial results",
         "insider trading"
       ],
       "publishedAt": "2026-12-31T18:34:56+05:30",
@@ -12740,7 +12983,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/lagnam/",
       "aiEnhanced": false,
-      "impactScore": 40,
+      "impactScore": 49,
       "materialityBand": "Low materiality",
       "dataConfidence": 57,
       "scoreVersion": "2.0",
@@ -12748,9 +12991,9 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 19,
+          "score": 28,
           "max": 35,
-          "reason": "Ownership changes matter only when transaction size and intent are meaningful."
+          "reason": "Quarterly results directly reveal growth, margin and profit quality."
         },
         {
           "id": "evidenceSpecificity",
@@ -12781,10 +13024,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 40/100 from business materiality 19/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 28/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Business materiality: Quarterly results directly reveal growth, margin and profit quality."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -12813,7 +13056,7 @@
       "eventSlug": "lagnam-spintex-limited-2026-12-31-0043343f00fa",
       "eventUrl": "/stock-triggers/events/lagnam-spintex-limited-2026-12-31-0043343f00fa/",
       "stockHubUrl": "/stocks/lagnam/",
-      "categoryUrl": "/stock-triggers/category/promoter-activity/"
+      "categoryUrl": "/stock-triggers/category/results/"
     },
     {
       "id": "2be7f50bbfdaf3aa01",
@@ -12822,22 +13065,27 @@
       "symbol": "SITINET",
       "stockName": "Siti Networks Limited",
       "companyName": "Siti Networks Limited",
-      "category": "ACQUISITION_PARTNERSHIP",
-      "categoryLabel": "Acquisition / Partnership",
+      "category": "MANAGEMENT_CHANGE",
+      "categoryLabel": "Management / Auditor Change",
       "sentiment": "Caution",
       "subject": "Disclosure in compliance with Para 3(C2) of SEBI Circular No. SEBI/HO/CFD/CMD1/CIR/2019/140",
       "rawSubject": "Updates",
-      "summary": "Siti Networks Limited filed an official update titled ‘Disclosure in compliance with Para 3(C2) of SEBI Circular No. SEBI/HO/CFD/CMD1/CIR/2019/140’.",
-      "detailsText": "Siti Networks Limited has informed the Exchange regarding 'Disclosure in compliance with Para 3(C2) of SEBI Circular No. SEBI/HO/CFD/CMD1/CIR/2019/140 dated November 21, 2019, of default on payment of interest/repayment of principal amount on loans from Bank(s)'.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "The transaction may expand products, customers or geography. Valuation, integration and execution risks should be checked.",
-      "riskNote": "Strategic announcements may take time to close and may not produce the expected synergies.",
+      "summary": "Consequent upon cancellation of registration (Registration No IBBI/IPA-00l/IP-P00799/201718/11374) of Mr Roh it Mehra by the Disciplinary Committee of Insolvency and Bankruptcy Board of India vide its order dated August 6, 2026 (effective from September 6, 2026), the CoC has approved the appointment of Mr Trupalkumar Patel (Registreation No…",
+      "detailsText": "Consequent upon cancellation of registration (Registration No IBBI/IPA-00l/IP-P00799/201718/11374) of Mr Roh it Mehra by the Disciplinary Committee of Insolvency and Bankruptcy Board of India vide its order dated August 6, 2026 (effective from September 6, 2026), the CoC has approved the appointment of Mr Trupalkumar Patel (Registreation No…",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Consequent upon cancellation of registration (Registration No IBBI/IPA-00l/IP-P00799/201718/11374) of Mr Roh it Mehra by the Disciplinary Committee of Insolvency and Bankruptcy Board of India vide its order dated August 6, 2026 (effective from September 6, 2026), the CoC has approved the appointment of Mr Trupalkumar Patel (Registreation No…"
+      ],
+      "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
+      "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [
         "2019/140"
       ],
       "matchedSignals": [
+        "appointment",
+        "cancellation",
+        "insolvency",
         "mou",
         "default"
       ],
@@ -12856,7 +13104,7 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/sitinet/",
       "aiEnhanced": false,
-      "impactScore": 49,
+      "impactScore": 44,
       "materialityBand": "Low materiality",
       "dataConfidence": 71,
       "scoreVersion": "2.0",
@@ -12864,16 +13112,16 @@
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 26,
+          "score": 19,
           "max": 35,
-          "reason": "Transactions can alter business scale, products or geography."
+          "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 13,
+          "score": 15,
           "max": 20,
-          "reason": "adequate disclosure detail; 1 concrete fact(s) extracted; direct source filing available"
+          "reason": "detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -12897,10 +13145,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 26/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 44/100 from business materiality 19/35, evidence 15/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Transactions can alter business scale, products or geography."
+        "Evidence specificity: detailed disclosure text; 1 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
         "No unusual price or volume confirmation was available in the latest scanner data."
@@ -12930,7 +13178,7 @@
       "eventSlug": "siti-networks-limited-2026-12-31-39146dd4a020",
       "eventUrl": "/stock-triggers/events/siti-networks-limited-2026-12-31-39146dd4a020/",
       "stockHubUrl": "/stocks/sitinet/",
-      "categoryUrl": "/stock-triggers/category/acquisition-partnership/"
+      "categoryUrl": "/stock-triggers/category/management-change/"
     },
     {
       "id": "7b3203fa8cc2524a05",
@@ -12941,19 +13189,26 @@
       "companyName": "Texmaco Rail & Engineering Limited",
       "category": "MANAGEMENT_CHANGE",
       "categoryLabel": "Management / Auditor Change",
-      "sentiment": "Neutral",
+      "sentiment": "Caution",
       "subject": "Change in Management",
       "rawSubject": "Change in Management",
-      "summary": "Texmaco Rail & Engineering Limited: Completion of tenure of Mr. A. K. Vijay, Executive Director",
-      "detailsText": "Texmaco Rail & Engineering Limited has informed the Exchange about Completion of tenure of Mr. A. K. Vijay, Executive Director",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Accordingly, Shri Vijay will cease to be a Director of the Company with effect from close of business hours on 31st December 2026. Yours faithfully, For Texmaco Rail & Engineering Limited Sandeep Kumar Sultania Company Secretary & Compliance Officer Annexure-A Disclosure of information pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sl. appointment, re-appointment, resignation, removal, death or…",
+      "detailsText": "Accordingly, Shri Vijay will cease to be a Director of the Company with effect from close of business hours on 31st December 2026. Yours faithfully, For Texmaco Rail & Engineering Limited Sandeep Kumar Sultania Company Secretary & Compliance Officer Annexure-A Disclosure of information pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sl. appointment, re-appointment, resignation, removal, death or otherwise The tenure of Shri Ashok Kumar Vijay (DIN: 01103278) as Executive Director of the Company concludes today.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Accordingly, Shri Vijay will cease to be a Director of the Company with effect from close of business hours on 31st December 2026.",
+        "Yours faithfully, For Texmaco Rail & Engineering Limited Sandeep Kumar Sultania Company Secretary & Compliance Officer Annexure-A Disclosure of information pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sl.",
+        "appointment, re-appointment, resignation, removal, death or otherwise The tenure of Shri Ashok Kumar Vijay (DIN: 01103278) as Executive Director of the Company concludes today."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [],
       "matchedSignals": [
+        "resignation",
+        "appointment",
         "change in management",
+        "company secretary",
         "director"
       ],
       "publishedAt": "2026-12-31T18:30:42+05:30",
@@ -12971,24 +13226,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/texrail/",
       "aiEnhanced": false,
-      "impactScore": 35,
+      "impactScore": 42,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 16,
+          "score": 19,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -13012,10 +13267,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 35/100 from business materiality 16/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 42/100 from business materiality 19/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Leadership or auditor changes may affect governance and execution."
+        "Evidence specificity: detailed disclosure text; direct source filing available"
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -13058,16 +13313,20 @@
       "sentiment": "Neutral",
       "subject": "Change in Management",
       "rawSubject": "Change in Management",
-      "summary": "IndusInd Bank Limited: Change in Management.",
-      "detailsText": "IndusInd Bank Limited has informed the Exchange about Change in Management.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Disclosure of relationships between directors (in case of appointment of a director) Not applicable",
+      "detailsText": "Disclosure of relationships between directors (in case of appointment of a director) Not applicable",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Disclosure of relationships between directors (in case of appointment of a director) Not applicable"
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [],
       "matchedSignals": [
-        "change in management"
+        "appointment",
+        "change in management",
+        "director"
       ],
       "publishedAt": "2026-12-31T18:28:36+05:30",
       "publishedDisplay": "31-Dec-2026 18:28 IST",
@@ -13079,8 +13338,8 @@
       "cmp": 1005.5,
       "changePct": -1.42,
       "indices": [
-        "S&P BSE SENSEX",
         "NIFTY BANK",
+        "S&P BSE SENSEX",
         "NIFTY PVT BANK",
         "NIFTY MIDCAP 50"
       ],
@@ -13089,15 +13348,15 @@
       "profileUrl": "/technical-analysis/indusind-bank-technical-analysis/",
       "triggerUrl": "/stocks/indusindbk/",
       "aiEnhanced": false,
-      "impactScore": 34,
-      "materialityBand": "Informational",
+      "impactScore": 36,
+      "materialityBand": "Low materiality",
       "dataConfidence": 47,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 15,
+          "score": 17,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
@@ -13130,10 +13389,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 34/100 from business materiality 15/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 36/100 from business materiality 17/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Business materiality: Leadership or auditor changes may affect governance and execution."
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -13154,7 +13413,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/indusind-bank-ltd-2026-12-31-a19ada5332a4/"
@@ -13290,16 +13549,24 @@
       "sentiment": "Caution",
       "subject": "Resignation of Mr RAJNISH PATHAK as Non- Executive Independent Director of the company w.e.f. December 31, 2026",
       "rawSubject": "Resignation",
-      "summary": "Vinny Overseas Limited filed an official update titled ‘Resignation of Mr RAJNISH PATHAK as Non- Executive Independent Director of the company w.e.f. December 31, 2026’.",
-      "detailsText": "Vinny Overseas Limited has informed the Exchange regarding Resignation of Mr RAJNISH PATHAK as Non- Executive Independent Director of the company w.e.f. December 31, 2026.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Date: 31/12/2026 To, NATIONAL STOCK EXCHANGE OF INDIA BSE LIMITED, LIMITED, The Corporate Relationship Department, Exchange Plaza, C-1, Block G, Department of Corporate Services, Bandra Kurla Complex, Phiroze Jeejeebhoy Towers, Bandra (E), 25th Floor, P. The requisite disclosures in respect of the aforesaid change in the Board of Directors are provided below: You are requested to take the above information on record. Thanking you, For, Vinny Overseas…",
+      "detailsText": "Date: 31/12/2026 To, NATIONAL STOCK EXCHANGE OF INDIA BSE LIMITED, LIMITED, The Corporate Relationship Department, Exchange Plaza, C-1, Block G, Department of Corporate Services, Bandra Kurla Complex, Phiroze Jeejeebhoy Towers, Bandra (E), 25th Floor, P. The requisite disclosures in respect of the aforesaid change in the Board of Directors are provided below: You are requested to take the above information on record. Thanking you, For, Vinny Overseas Limited HIRALAL JAGDISHCHAND PAREK MANAGING DIRECTOR (DIN: 00257758) Sr.No Particulars Description 1.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Date: 31/12/2026 To, NATIONAL STOCK EXCHANGE OF INDIA BSE LIMITED, LIMITED, The Corporate Relationship Department, Exchange Plaza, C-1, Block G, Department of Corporate Services, Bandra Kurla Complex, Phiroze Jeejeebhoy Towers, Bandra (E), 25th Floor, P.",
+        "The requisite disclosures in respect of the aforesaid change in the Board of Directors are provided below: You are requested to take the above information on record.",
+        "Thanking you, For, Vinny Overseas Limited HIRALAL JAGDISHCHAND PAREK MANAGING DIRECTOR (DIN: 00257758) Sr.No Particulars Description 1."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
-      "highlights": [],
+      "highlights": [
+        "rs,",
+        "31/12"
+      ],
       "matchedSignals": [
         "resignation",
+        "managing director",
         "director"
       ],
       "publishedAt": "2026-12-31T18:26:16+05:30",
@@ -13317,31 +13584,31 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/vinny/",
       "aiEnhanced": false,
-      "impactScore": 37,
+      "impactScore": 44,
       "materialityBand": "Low materiality",
-      "dataConfidence": 57,
+      "dataConfidence": 77,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 16,
+          "score": 17,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 11,
+          "score": 17,
           "max": 20,
-          "reason": "adequate disclosure detail; direct source filing available"
+          "reason": "detailed disclosure text; 2 concrete fact(s) extracted; direct source filing available"
         },
         {
           "id": "financialMagnitude",
           "label": "Financial magnitude",
           "score": 0,
           "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
+          "reason": "corporate action ratio extracted: 31:12"
         },
         {
           "id": "marketConfirmation",
@@ -13358,13 +13625,12 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Low materiality. The score is 37/100 from business materiality 16/35, evidence 11/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 44/100 from business materiality 17/35, evidence 17/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: adequate disclosure detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; 2 concrete fact(s) extracted; direct source filing available"
       ],
       "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
         "No unusual price or volume confirmation was available in the latest scanner data."
       ],
       "extractedFacts": {
@@ -13372,8 +13638,10 @@
         "largestAmountCrore": null,
         "percentages": [],
         "perShareRupees": [],
-        "actionRatios": [],
-        "highlightCount": 0
+        "actionRatios": [
+          "31:12"
+        ],
+        "highlightCount": 2
       },
       "marketContext": {
         "changePct": null,
@@ -13497,7 +13765,7 @@
         "momentumScore": 78.8,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/waaree-energies-ltd-2026-12-31-d4028f2b2b57/"
@@ -13516,18 +13784,25 @@
       "companyName": "Texmaco Rail & Engineering Limited",
       "category": "MANAGEMENT_CHANGE",
       "categoryLabel": "Management / Auditor Change",
-      "sentiment": "Neutral",
+      "sentiment": "Caution",
       "subject": "Change in Director(s)",
       "rawSubject": "Change in Director(s)",
-      "summary": "Texmaco Rail & Engineering Limited filed an official update titled ‘Change in Director(s) of the company’.",
-      "detailsText": "Texmaco Rail & Engineering Limited has informed the Exchange regarding Change in Director(s) of the company.",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
+      "summary": "Accordingly, Shri Vijay will cease to be a Director of the Company with effect from close of business hours on 31st December 2026. Yours faithfully, For Texmaco Rail & Engineering Limited Sandeep Kumar Sultania Company Secretary & Compliance Officer Annexure-A Disclosure of information pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sl. appointment, re-appointment, resignation, removal, death or…",
+      "detailsText": "Accordingly, Shri Vijay will cease to be a Director of the Company with effect from close of business hours on 31st December 2026. Yours faithfully, For Texmaco Rail & Engineering Limited Sandeep Kumar Sultania Company Secretary & Compliance Officer Annexure-A Disclosure of information pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sl. appointment, re-appointment, resignation, removal, death or otherwise The tenure of Shri Ashok Kumar Vijay (DIN: 01103278) as Executive Director of the Company concludes today.",
+      "summaryBasis": "Official filing text",
+      "filingExtracted": true,
+      "filingKeyFacts": [
+        "Accordingly, Shri Vijay will cease to be a Director of the Company with effect from close of business hours on 31st December 2026.",
+        "Yours faithfully, For Texmaco Rail & Engineering Limited Sandeep Kumar Sultania Company Secretary & Compliance Officer Annexure-A Disclosure of information pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sl.",
+        "appointment, re-appointment, resignation, removal, death or otherwise The tenure of Shri Ashok Kumar Vijay (DIN: 01103278) as Executive Director of the Company concludes today."
+      ],
       "whyItMatters": "Leadership or auditor changes can affect governance and execution. Review the reason, replacement and transition timeline.",
       "riskNote": "Unexpected resignations can be a warning, but routine appointments may have limited financial impact.",
       "highlights": [],
       "matchedSignals": [
+        "resignation",
+        "appointment",
+        "company secretary",
         "director"
       ],
       "publishedAt": "2026-12-31T18:25:17+05:30",
@@ -13545,24 +13820,24 @@
       "profileUrl": "/technical-analysis/",
       "triggerUrl": "/stocks/texrail/",
       "aiEnhanced": false,
-      "impactScore": 34,
-      "materialityBand": "Informational",
-      "dataConfidence": 57,
+      "impactScore": 41,
+      "materialityBand": "Low materiality",
+      "dataConfidence": 65,
       "scoreVersion": "2.0",
       "scoreBreakdown": [
         {
           "id": "businessMateriality",
           "label": "Business materiality",
-          "score": 15,
+          "score": 18,
           "max": 35,
           "reason": "Leadership or auditor changes may affect governance and execution."
         },
         {
           "id": "evidenceSpecificity",
           "label": "Evidence specificity",
-          "score": 9,
+          "score": 13,
           "max": 20,
-          "reason": "some supporting detail; direct source filing available"
+          "reason": "detailed disclosure text; direct source filing available"
         },
         {
           "id": "financialMagnitude",
@@ -13586,10 +13861,10 @@
           "reason": "published within the last 24 hours"
         }
       ],
-      "scoreExplanation": "Informational. The score is 34/100 from business materiality 15/35, evidence 9/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
+      "scoreExplanation": "Low materiality. The score is 41/100 from business materiality 18/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
       "scoreDrivers": [
         "Recency / urgency: published within the last 24 hours",
-        "Evidence specificity: some supporting detail; direct source filing available"
+        "Evidence specificity: detailed disclosure text; direct source filing available"
       ],
       "scoreLimitations": [
         "No reliable amount, percentage or reporting period was extracted.",
@@ -14181,7 +14456,7 @@
         "momentumScore": 80.3,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/icici-lombard-general-insurance-company-ltd-2026-12-31-d51a4e4f602e/"
@@ -14297,7 +14572,7 @@
         "momentumScore": 61.8,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/nhpc-ltd-2026-12-31-dbd06b3ef1b7/"
@@ -16108,7 +16383,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vedanta-aluminium-metal-ltd-2026-12-31-03cc20b3f176/"
@@ -16336,7 +16611,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/torrent-pharmaceuticals-ltd-2026-12-31-294d6499c2c9/"
@@ -16784,7 +17059,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vodafone-idea-ltd-2026-12-31-c09103d0b3e8/"
@@ -16827,12 +17102,12 @@
       "cmp": 315.2,
       "changePct": 0.93,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY ENERGY",
-        "NIFTY 100",
+        "NIFTY COMMODITIES",
         "NIFTY INFRA",
-        "NIFTY COMMODITIES"
+        "NIFTY ENERGY",
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -16904,7 +17179,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/ntpc-ltd-2026-12-31-016d271823e7/"
@@ -17130,7 +17405,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/central-bank-of-india-2026-12-31-036b036033e8/"
@@ -17245,7 +17520,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/td-power-systems-ltd-2026-12-31-71ea8b1c9f4d/"
@@ -18870,8 +19145,8 @@
       "changePct": 1.57,
       "indices": [
         "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY 100"
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -18943,7 +19218,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/asian-paints-ltd-2026-12-31-54d60b5718d5/"
@@ -19167,7 +19442,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vodafone-idea-ltd-2026-12-31-356690ce8210/"
@@ -20003,9 +20278,9 @@
       "cmp": 1504.0,
       "changePct": -0.63,
       "indices": [
-        "NIFTY 50",
         "NIFTY PHARMA",
-        "NIFTY 100"
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -20077,7 +20352,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/cipla-ltd-2026-12-31-8d6ca77a7591/"
@@ -20641,7 +20916,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bank-of-india-2026-12-31-e08e3ae294a5/"
@@ -21875,7 +22150,7 @@
         "momentumScore": 80.5,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/adani-energy-solutions-ltd-2026-12-31-e9278d5a35f3/"
@@ -22663,7 +22938,7 @@
         "momentumScore": 80.5,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/adani-energy-solutions-ltd-2026-12-31-4caa4b3e9df3/"
@@ -23118,7 +23393,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/dabur-india-ltd-2026-12-31-2a15f758aa39/"
@@ -23459,7 +23734,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/dabur-india-ltd-2026-12-31-6340d2cae67e/"
@@ -24064,10 +24339,10 @@
       "cmp": 4190.0,
       "changePct": 0.06,
       "indices": [
+        "NIFTY INFRA",
         "S&P BSE SENSEX",
-        "NIFTY 50",
         "NIFTY 100",
-        "NIFTY INFRA"
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -24139,7 +24414,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/larsen-toubro-ltd-2026-12-31-318a230bbef7/"
@@ -24708,7 +24983,7 @@
         "momentumScore": 72.6,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/lloyds-metals-and-energy-ltd-2026-12-31-dcbdee5bdb5f/"
@@ -25512,7 +25787,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/ambuja-cements-ltd-2026-12-31-c11e7c88c10b/"
@@ -26351,11 +26626,11 @@
       "cmp": 11565.0,
       "changePct": -3.58,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY 100",
+        "NIFTY COMMODITIES",
         "NIFTY INFRA",
-        "NIFTY COMMODITIES"
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -26426,7 +26701,7 @@
         "momentumScore": 64.5,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/ultratech-cement-ltd-2026-12-31-611cf55836e5/"
@@ -27143,12 +27418,12 @@
       "cmp": 1226.0,
       "changePct": 0.43,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY ENERGY",
-        "NIFTY 100",
+        "NIFTY COMMODITIES",
         "NIFTY INFRA",
-        "NIFTY COMMODITIES"
+        "NIFTY ENERGY",
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -27220,7 +27495,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/reliance-industries-ltd-2026-12-31-ddfa506819c4/"
@@ -28461,7 +28736,7 @@
         "momentumScore": 61.4,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/max-financial-services-ltd-2026-12-31-219a21eb3bf0/"
@@ -28727,8 +29002,8 @@
       "changePct": 1.57,
       "indices": [
         "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY 100"
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -28799,7 +29074,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/asian-paints-ltd-2026-12-31-87ac6a50dc6c/"
@@ -29369,7 +29644,7 @@
         "momentumScore": 66.2,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/wipro-ltd-2026-12-31-e2e00790b2b6/"
@@ -30043,7 +30318,7 @@
         "momentumScore": 72.9,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Bullish Volume Surge",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/torrent-power-ltd-2026-12-31-d3402bf75597/"
@@ -32079,7 +32354,7 @@
         "momentumScore": 76.8,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/prestige-estates-projects-ltd-2026-12-31-9da4a639c6e1/"
@@ -32191,7 +32466,7 @@
         "momentumScore": 72.5,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/uno-minda-ltd-2026-12-31-e32c32bfebab/"
@@ -32528,7 +32803,7 @@
         "momentumScore": 72.5,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/uno-minda-ltd-2026-12-31-2205298538ba/"
@@ -32642,7 +32917,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/shree-cement-ltd-2026-12-31-3488ce3a24c4/"
@@ -33321,7 +33596,7 @@
         "momentumScore": 83.0,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/dlf-ltd-2026-12-31-70a1737089d0/"
@@ -33660,7 +33935,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vodafone-idea-ltd-2026-12-31-43f4b2a4029c/"
@@ -34041,10 +34316,10 @@
       "cmp": 1960.0,
       "changePct": 0.15,
       "indices": [
+        "NIFTY INFRA",
         "S&P BSE SENSEX",
-        "NIFTY 50",
         "NIFTY 100",
-        "NIFTY INFRA"
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -34116,7 +34391,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/bharti-airtel-ltd-2026-12-31-bd5a95878c1f/"
@@ -34571,7 +34846,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/anant-raj-ltd-2026-12-31-a2992c53938e/"
@@ -35140,7 +35415,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "High Weakness",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/mazagoan-dock-shipbuilders-ltd-2026-12-31-8545ff8a0af7/"
@@ -35366,7 +35641,7 @@
         "momentumScore": 69.8,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/lic-housing-finance-ltd-2026-12-31-a80760abb5d5/"
@@ -35707,7 +35982,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vishal-mega-mart-ltd-2026-12-31-2c11effdfd26/"
@@ -36388,7 +36663,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/rec-ltd-2026-12-31-174094868a5e/"
@@ -36429,10 +36704,10 @@
       "cmp": 581.65,
       "changePct": 0.62,
       "indices": [
-        "NIFTY 50",
-        "FINNIFTY",
         "NIFTY FINANCIAL SERVICES",
-        "NIFTY 100"
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -36504,7 +36779,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/hdfc-life-insurance-company-ltd-2026-12-31-171ce6affb16/"
@@ -38810,11 +39085,11 @@
       "cmp": 11565.0,
       "changePct": -3.58,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY 100",
+        "NIFTY COMMODITIES",
         "NIFTY INFRA",
-        "NIFTY COMMODITIES"
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -38885,7 +39160,7 @@
         "momentumScore": 64.5,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Volume Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/ultratech-cement-ltd-2026-12-31-efc83c120488/"
@@ -41977,10 +42252,10 @@
       "cmp": 1813.9,
       "changePct": 95.6,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
         "NIFTY IT",
-        "NIFTY 100"
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -42051,7 +42326,7 @@
         "momentumScore": 111.1,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/tech-mahindra-ltd-2026-12-31-1f8e1d4aa65c/"
@@ -42611,7 +42886,7 @@
         "momentumScore": 66.1,
         "momentumBias": "Bearish Momentum",
         "strengthSignal": "Bearish Volume Surge",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/yes-bank-ltd-2026-12-31-047ee6326eac/"
@@ -44351,8 +44626,8 @@
       "cmp": 416.15,
       "changePct": 0.64,
       "indices": [
-        "NIFTY 50",
-        "NIFTY 100"
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -44424,7 +44699,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/eternal-ltd-2026-12-31-d10dce6c6f99/"
@@ -45561,7 +45836,7 @@
         "momentumScore": 71.4,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Positive Watchlist",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/brigade-enterprises-ltd-2026-12-31-aace1ef9caab/"
@@ -46240,7 +46515,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/pb-fintech-ltd-2026-12-31-facc5536442a/"
@@ -47936,7 +48211,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/dixon-technologies-india-ltd-2026-12-31-f268db53a7a3/"
@@ -48425,12 +48700,12 @@
       "cmp": 315.2,
       "changePct": 0.93,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY ENERGY",
-        "NIFTY 100",
+        "NIFTY COMMODITIES",
         "NIFTY INFRA",
-        "NIFTY COMMODITIES"
+        "NIFTY ENERGY",
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -48503,7 +48778,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/ntpc-ltd-2026-12-31-da54dd5fba79/"
@@ -49634,7 +49909,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/vedanta-aluminium-metal-ltd-2026-12-31-d4198cccb969/"
@@ -51129,12 +51404,12 @@
       "cmp": 315.2,
       "changePct": 0.93,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
-        "NIFTY ENERGY",
-        "NIFTY 100",
+        "NIFTY COMMODITIES",
         "NIFTY INFRA",
-        "NIFTY COMMODITIES"
+        "NIFTY ENERGY",
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -51207,7 +51482,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/ntpc-ltd-2026-12-31-45041d8139ac/"
@@ -51548,7 +51823,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/info-edge-india-ltd-2026-12-31-ab6f526972c2/"
@@ -52566,7 +52841,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/info-edge-india-ltd-2026-12-31-21451bba3bf1/"
@@ -52609,10 +52884,10 @@
       "cmp": 199.3,
       "changePct": 0.98,
       "indices": [
-        "NIFTY 50",
-        "FINNIFTY",
         "NIFTY FINANCIAL SERVICES",
-        "NIFTY 100"
+        "FINNIFTY",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -52684,7 +52959,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/jio-financial-services-ltd-2026-12-31-7ace94f8c0c2/"
@@ -52800,7 +53075,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/phoenix-mills-ltd-2026-12-31-4295c9a41bfc/"
@@ -53029,7 +53304,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/nazara-technologies-ltd-2026-12-31-b3e4d94ded39/"
@@ -53482,7 +53757,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/srf-ltd-2026-12-31-84a9c3ffcade/"
@@ -53823,7 +54098,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Weak / Corrected",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/sun-tv-network-ltd-2026-12-31-7b49d47e3455/"
@@ -53868,10 +54143,10 @@
       "cmp": 1813.9,
       "changePct": 95.6,
       "indices": [
-        "S&P BSE SENSEX",
-        "NIFTY 50",
         "NIFTY IT",
-        "NIFTY 100"
+        "S&P BSE SENSEX",
+        "NIFTY 100",
+        "NIFTY 50"
       ],
       "isFree": true,
       "accessTier": "free",
@@ -53943,7 +54218,7 @@
         "momentumScore": 111.1,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/tech-mahindra-ltd-2026-12-31-ea3a38d64b4e/"
@@ -54283,7 +54558,7 @@
         "momentumScore": null,
         "momentumBias": "",
         "strengthSignal": "Neutral / Stable",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/oracle-financial-services-software-ltd-2026-12-31-9113baec2748/"
@@ -56756,7 +57031,7 @@
         "momentumScore": 91.9,
         "momentumBias": "Bullish Momentum",
         "strengthSignal": "Strong Momentum",
-        "updatedAt": "31-Dec-2026 20:41 IST"
+        "updatedAt": "31-Dec-2026 23:48 IST"
       },
       "legacyEventUrls": [
         "/stock-triggers/events/lodha-developers-ltd-2026-12-31-e016b9dac9c0/"
@@ -56989,120 +57264,6 @@
       "eventUrl": "/stock-triggers/events/south-west-pinnacle-exploration-limited-2026-12-31-6b2983592473/",
       "stockHubUrl": "/stocks/southwest/",
       "categoryUrl": "/stock-triggers/category/other-material/"
-    },
-    {
-      "id": "4b6fd3e7115d689de8",
-      "exchangeEventId": "106904952",
-      "stableEventId": "c2f44f5f7ac7",
-      "symbol": "RAYMOND",
-      "stockName": "Raymond Limited",
-      "companyName": "Raymond Limited",
-      "category": "ACQUISITION_PARTNERSHIP",
-      "categoryLabel": "Acquisition / Partnership",
-      "sentiment": "Positive",
-      "subject": "Acquisition / Partnership Update",
-      "rawSubject": "Press Release",
-      "summary": "Raymond Limited filed an official update titled ‘press release’.",
-      "detailsText": "Raymond Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \"Raymond Limited (Now known as Raymond Aerospace, Defence & Engineering Limited) through its Subsidiary JK Maini Global Aerospace Limited Strengthens Its Global Aerospace Presence with Acquisition of Germany-Based Deharde GmbH\".",
-      "summaryBasis": "Exchange announcement text",
-      "filingExtracted": false,
-      "filingKeyFacts": [],
-      "whyItMatters": "The transaction may expand products, customers or geography. Valuation, integration and execution risks should be checked.",
-      "riskNote": "Strategic announcements may take time to close and may not produce the expected synergies.",
-      "highlights": [],
-      "matchedSignals": [
-        "acquisition",
-        "partnership"
-      ],
-      "publishedAt": "2026-12-31T09:17:49+05:30",
-      "publishedDisplay": "31-Dec-2026 09:17 IST",
-      "sourceType": "NSE Corporate Announcement",
-      "sourceUrl": "https://nsearchives.nseindia.in/corporate/RAYMOND_31122026091559_RLSEintimationPRsigned.pdf",
-      "sourcePageUrl": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=RAYMOND&tabIndex=equity",
-      "attachmentUrl": "https://nsearchives.nseindia.in/corporate/RAYMOND_31122026091559_RLSEintimationPRsigned.pdf",
-      "sourceLinkType": "original-filing",
-      "cmp": null,
-      "changePct": null,
-      "indices": [],
-      "isFree": false,
-      "accessTier": "premium",
-      "profileUrl": "/technical-analysis/",
-      "triggerUrl": "/stocks/raymond/",
-      "aiEnhanced": false,
-      "impactScore": 49,
-      "materialityBand": "Low materiality",
-      "dataConfidence": 65,
-      "scoreVersion": "2.0",
-      "scoreBreakdown": [
-        {
-          "id": "businessMateriality",
-          "label": "Business materiality",
-          "score": 26,
-          "max": 35,
-          "reason": "Transactions can alter business scale, products or geography."
-        },
-        {
-          "id": "evidenceSpecificity",
-          "label": "Evidence specificity",
-          "score": 13,
-          "max": 20,
-          "reason": "detailed disclosure text; direct source filing available"
-        },
-        {
-          "id": "financialMagnitude",
-          "label": "Financial magnitude",
-          "score": 0,
-          "max": 20,
-          "reason": "no reliable monetary or percentage magnitude was disclosed"
-        },
-        {
-          "id": "marketConfirmation",
-          "label": "Market confirmation",
-          "score": 0,
-          "max": 15,
-          "reason": "no current price/volume confirmation available"
-        },
-        {
-          "id": "recencyUrgency",
-          "label": "Recency / urgency",
-          "score": 10,
-          "max": 10,
-          "reason": "published within the last 24 hours"
-        }
-      ],
-      "scoreExplanation": "Low materiality. The score is 49/100 from business materiality 26/35, evidence 13/20, financial magnitude 0/20, market confirmation 0/15 and recency 10/10.",
-      "scoreDrivers": [
-        "Recency / urgency: published within the last 24 hours",
-        "Business materiality: Transactions can alter business scale, products or geography."
-      ],
-      "scoreLimitations": [
-        "No reliable amount, percentage or reporting period was extracted.",
-        "No unusual price or volume confirmation was available in the latest scanner data."
-      ],
-      "extractedFacts": {
-        "amountsCrore": [],
-        "largestAmountCrore": null,
-        "percentages": [],
-        "perShareRupees": [],
-        "actionRatios": [],
-        "highlightCount": 0
-      },
-      "marketContext": {
-        "changePct": null,
-        "volumeSurgeRatio": null,
-        "strengthScore": null,
-        "momentumScore": null,
-        "momentumBias": "",
-        "strengthSignal": "",
-        "updatedAt": ""
-      },
-      "legacyEventUrls": [
-        "/stock-triggers/events/raymond-limited-2026-12-31-c2f44f5f7ac7/"
-      ],
-      "eventSlug": "raymond-limited-2026-12-31-c2f44f5f7ac7",
-      "eventUrl": "/stock-triggers/events/raymond-limited-2026-12-31-c2f44f5f7ac7/",
-      "stockHubUrl": "/stocks/raymond/",
-      "categoryUrl": "/stock-triggers/category/acquisition-partnership/"
     }
   ]
 }
